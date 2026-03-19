@@ -1,0 +1,55 @@
+# Windows system files
+*.log
+*.tmp
+*.cache
+
+# AppData directories
+AppData/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+.next/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+NTUSER.DAT*
+ntuser.ini
+*.blf
+*.TMContainer*
+*.TM.blf
+
+# Browsers
+chrome_versions.html
+chromedriver*.zip
+
+# RSS specific - only track necessary files
+# Keep: *.xml, piaotia_rss_*.py, piaotia_rss_*.bat, piaotia_rss_*.json, *.md
+
+# Ignore everything else by default, then explicitly include what we want
+/*
+!/piaotia_rss*.xml
+!/piaotia_rss*.py
+!/piaotia_rss*.json
+!/部署到GitHub.md
+!/piaotia_rss_dashboard.html
+!/auto_update_push.bat
+!/start_rss_server.bat
+!/update_rss.bat
+!/create_and_push.bat
+!/.gitignore
