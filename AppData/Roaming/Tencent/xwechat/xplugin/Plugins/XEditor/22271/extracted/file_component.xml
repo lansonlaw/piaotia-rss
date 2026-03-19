@@ -1,0 +1,12 @@
+<file_component checkvalue="51C9CC095A026D73304F861B1DA11E33" signature="MGQCMBlCyDmElNB6WSebbLlJer8uPlc+HSlBFQo4RUesjdn/QsPUkpF9fEwlFdl6I6DZWAIwag/PaEPhUtOUQC+UyEIDbfD3hMQ4s7M1iXRjqZtQfk7GDmho3bt1Ft2DqhOB0jfn">
+	<filters>
+		<filter appClientId="UniWeChatWin" appClientVerMin="0xF2510100" sdkMin="240401" runtimeAbis="x64" deviceAbis="x64" /> 
+	</filters>
+	<depsPlugin name="RadiumWMPF" pluginMin="13000"/>
+	<file md5="9c16d991c79c6330e655aa29ea623492" length="3">x64.config</file>
+	<file md5="8a9da7865483c5fd359f3acef178d26d" length="3">x86.config</file>
+	<file md5="211379db108196b2ae85c456030e63de" length="22169136">xeditor_app.dll</file>
+	<file md5="3722babe11ea15e0c3b673051f2c565d" length="282672">xeditor_module.node</file>
+	<file md5="8c8ec42f1b768c1ae7db311cf36f19ab" length="287788">xeditor_web_resource</file>
+	<file md5="6250dbebbd208b1affc051f3998a00b1" length="256">xeditor_web_resource.sig</file>
+</file_component>

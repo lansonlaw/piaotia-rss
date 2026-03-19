@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<R Id="840003" V="0" DC="SM" EN="Office.Floodgate.ValidCampaignLoaded" ATT="d526a9052e444f1d8706529ef111b101-1a23544e-ef74-4a87-9979-78386cb3c5e6-6762" SP="CriticalBusinessImpact" T="Upload-Medium" DL="N" DCa="PSU" xmlns="">
+  <S>
+    <UTS T="1" Id="52bw0" />
+    <F T="2">
+      <O T="EQ">
+        <L>
+          <S T="1" F="CampaignId" />
+        </L>
+        <R>
+          <V V="dd62fe29-7461-49dc-9c4d-d7d75f08bcfb" T="W" />
+        </R>
+      </O>
+    </F>
+  </S>
+  <C T="TAG" I="0" O="false" N="EventId">
+    <S T="2" F="ULS_Tag" />
+  </C>
+  <C T="W" I="1" O="true" N="CampaignId">
+    <S T="2" F="CampaignId" M="Ignore" />
+  </C>
+  <C T="U32" I="2" O="true" N="GovernedChannel">
+    <S T="2" F="GovernedChannel" M="Ignore" />
+  </C>
+  <C T="U32" I="3" O="true" N="TreatmentType">
+    <S T="2" F="TreatmentType" M="Ignore" />
+  </C>
+  <T>
+    <S T="2" />
+  </T>
+</R>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+	<Box margin="0,0,0,0" valign="center" halign="center" width="stretch" height="stretch">
+		<VBox width="stretch" height="stretch" margin="12,12,12,12" padding="8,8,8,8" bkcolor="white" borderround="8,8" bordersize="1" bordercolor="splitline_level1" mouse="true">
+			<HBox width="stretch" height="320" margin="0,8,0,8" padding="2,2,2,2" bkcolor="white" borderround="8,8" bordersize="1" bordercolor="splitline_level1">
+					<VListBox name="hardware_perf_tab" width="120" height="stretch" vscrollbar="true" defaultdisplayscrollbar="true"/>
+					<Box bkcolor="bk_wnd_white" name="hardware_perf_content" padding="0,1,0,1"/>
+			</HBox>
+			<VBox width="stretch" height="stretch" margin="0,0,0,0" padding="2,4,2,2" bkcolor="white" borderround="8,8" bordersize="1" bordercolor="splitline_level1">
+				<HBox margin="0,0,0,0" padding="1,0,1,0" width="stretch" height="auto" mouse="false">
+					<Button class="proc_info_header_no_btn" name="proc_info_title_name" textid="STRING_TAB_SYSTEM_INFO_PROCESS" width="160" align="left"/>
+					<Button class="proc_info_header" name="proc_info_title_pid" text="PID" width="50"/>
+					<Button class="proc_info_header" name="proc_info_title_cpu" text="CPU" width="85"/>
+					<Button class="proc_info_header" name="proc_info_title_private_bytes" text="Private Bytes" width="145"/>
+					<Button class="proc_info_header" name="proc_info_title_working_set" text="Working Set" width="145"/>
+					<Button class="proc_info_header" name="proc_info_title_page_faults" text="Page Faults" width="80"/>
+					<Button class="proc_info_header" name="proc_info_title_io_rwo_count" text="IO R/W Count" width="90"/>
+					<Button class="proc_info_header" name="proc_info_title_io_rwo_rate" text="IO R/W Rate (KB/s)" width="120"/>
+					<HListBox name="proc_info_title_list_gpu" width="auto"/>
+					<Button class="proc_info_header_no_btn" name="proc_info_title_create_time" textid="STRING_TAB_SYSTEM_INFO_PROCESS_CREATE_TIME" width="100" align="left"/>
+					<Button class="proc_info_header_no_btn" name="proc_info_title_running_time" textid="STRING_TAB_SYSTEM_INFO_PROCESS_RUNNING_TIME" width="100" align="left"/>
+					<Button class="proc_info_header_no_btn" name="proc_info_title_path" textid="STRING_TAB_SYSTEM_INFO_PROCESS_PATH" width="stretch" align="left"/>
+				</HBox>
+				<VListBox name="proc_info_list_brand" padding="1,0,1,0" width="stretch" height="auto"/>
+				<Control class="splitline_hor_level1"/>
+				<VListBox name="proc_info_list_top_n" padding="1,0,1,0" width="stretch" height="stretch" vscrollbar="true" defaultdisplayscrollbar="true"/>
+			</VBox>
+		</VBox>
+	</Box>
+</Window>

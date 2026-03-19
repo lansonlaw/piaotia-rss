@@ -1,0 +1,34 @@
+<record netinfo="wifi_" time="1773882867">
+    <item ip="2409:8c1e:75b0:3000::16" port="80" historyresult="1"/>
+    <item ip="198.18.0.11" port="80" historyresult="0"/>
+    <item ip="2402:4e00:c023:ff00::14" port="80" historyresult="0"/>
+    <item ip="2409:8c20:818:3012::fa" port="80" historyresult="1"/>
+    <item ip="2409:8c1e:75b0:4006::11e" port="80" historyresult="1"/>
+    <item ip="2409:8c20:818:2015::fd" port="80" historyresult="0"/>
+    <item ip="2409:8c1e:75b0:4004::12c" port="80" historyresult="1"/>
+    <item ip="2409:8c20:818:3002::c" port="80" historyresult="0"/>
+    <item ip="2409:8c1e:75b0:78::d1" port="80" historyresult="0"/>
+    <item ip="2409:8c1e:75b0:3019::99" port="80" historyresult="0"/>
+    <item ip="2409:8c1e:75b0:4007::34" port="80" historyresult="0"/>
+    <item ip="2409:8c20:818:2007::f8" port="80" historyresult="0"/>
+    <item ip="2409:8c1e:75b0:4007::68" port="80" historyresult="1"/>
+    <item ip="2409:8c20:818:4ffb::110" port="80" historyresult="1"/>
+    <item ip="2409:8c1e:75b0:1201::7f" port="80" historyresult="1"/>
+    <item ip="2409:8c20:818:11d::c4" port="80" historyresult="1"/>
+    <item ip="120.204.0.113" port="80" historyresult="0"/>
+    <item ip="2409:8c20:818:119::11" port="8080" historyresult="1"/>
+    <item ip="2409:8c20:818:2007::b3" port="80" historyresult="0"/>
+    <item ip="2409:8c20:818:119::11" port="443" historyresult="1"/>
+    <item ip="36.155.182.126" port="80" historyresult="0"/>
+    <item ip="2409:8c20:818:2002::21" port="80" historyresult="1"/>
+    <item ip="2409:8c1e:75b0:3000::16" port="8080" historyresult="1"/>
+    <item ip="2409:8c1e:75b0:1127::2c" port="80" historyresult="1"/>
+    <item ip="2409:8c20:818:3000::9" port="443" historyresult="1"/>
+    <item ip="2409:8c1e:75b0:4002::1f" port="80" historyresult="1"/>
+    <item ip="112.65.193.155" port="80" historyresult="1"/>
+    <item ip="221.181.99.30" port="80" historyresult="1"/>
+    <item ip="2409:8c1e:75b0:1124::8" port="443" historyresult="1"/>
+    <item ip="2409:8c20:818:3002::11" port="443" historyresult="1"/>
+    <item ip="2409:8c20:818:2002::21" port="443" historyresult="1"/>
+    <item ip="2409:8c20:818:2002::21" port="8080" historyresult="0"/>
+</record>

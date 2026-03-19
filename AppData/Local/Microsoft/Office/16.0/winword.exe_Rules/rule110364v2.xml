@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<R Id="110364" V="2" DC="SM" T="Subrule" DCa="PSU" xmlns="">
+  <S>
+    <UCSS T="1" C="Word Three Way Merge" S="Monitorable" />
+    <UCSS T="2" C="Word Touch" S="Monitorable" />
+    <UCSS T="3" C="Word Track Changes" S="Monitorable" />
+    <UCSS T="4" C="Word UIM" S="Monitorable" />
+    <UCSS T="5" C="Word Unit Test" S="Monitorable" />
+    <UCSS T="6" C="Word View" S="Monitorable" />
+    <UCSS T="7" C="WordWebScalingView" S="Monitorable" />
+    <UCSS T="8" C="WordWordMail" S="Monitorable" />
+    <UCSS T="9" C="Word Zoom Scroll" S="Monitorable" />
+    <UCSS T="10" C="Word Text Prediction" S="Monitorable" />
+    <UCSS T="11" C="Word Augmentation Loop" S="Monitorable" />
+    <UCSS T="12" C="Word User Operation" S="Monitorable" />
+    <UCSS T="13" C="Word Document Recovery" S="Monitorable" />
+    <UCSS T="14" C="Word Intelligence" S="Monitorable" />
+    <UCSS T="15" C="Word Attribution" S="Monitorable" />
+    <UCSS T="16" C="Word Canvas Contextual" S="Monitorable" />
+    <UCSS T="17" C="Word Command Router" S="Monitorable" />
+    <UCSS T="18" C="Word Comment Reactions" S="Monitorable" />
+    <UCSS T="19" C="Word Content Filtering" S="Monitorable" />
+    <UCSS T="20" C="Word Conversion" S="Monitorable" />
+    <UCSS T="21" C="Word Copilot" S="Monitorable" />
+    <UCSS T="22" C="Word Copilot AI Cursor" S="Monitorable" />
+    <UCSS T="23" C="Word Copilot In Canvas Critiques" S="Monitorable" />
+    <UCSS T="24" C="Word Fast Coauth Constraints" S="Monitorable" />
+    <UCSS T="25" C="Word Fast Coauth E2o Graphics" S="Monitorable" />
+    <UCSS T="26" C="Word Fast Coauth Fields" S="Monitorable" />
+    <UCSS T="27" C="Word Fast Coauth Lists" S="Monitorable" />
+    <UCSS T="28" C="Word Fast Coauth Styles" S="Monitorable" />
+    <UCSS T="29" C="Word Fast Coauth Tables" S="Monitorable" />
+    <UCSS T="30" C="Word Fluid Transport" S="Monitorable" />
+    <UCSS T="31" C="Word Header Footers" S="Monitorable" />
+    <UCSS T="32" C="Word Inking Stencil" S="Monitorable" />
+    <US T="33">
+      <S T="1" />
+      <S T="2" />
+      <S T="3" />
+      <S T="4" />
+      <S T="5" />
+      <S T="6" />
+      <S T="7" />
+      <S T="8" />
+      <S T="9" />
+      <S T="10" />
+      <S T="11" />
+      <S T="12" />
+      <S T="13" />
+      <S T="14" />
+      <S T="15" />
+      <S T="16" />
+      <S T="17" />
+      <S T="18" />
+      <S T="19" />
+      <S T="20" />
+      <S T="21" />
+      <S T="22" />
+      <S T="23" />
+      <S T="24" />
+      <S T="25" />
+      <S T="26" />
+      <S T="27" />
+      <S T="28" />
+      <S T="29" />
+      <S T="30" />
+      <S T="31" />
+      <S T="32" />
+    </US>
+  </S>
+  <C T="W" I="0" O="false">
+    <S T="33" F="ULS_Category" />
+  </C>
+  <C T="W" I="1" O="false">
+    <S T="33" F="ULS_TagId" />
+  </C>
+  <C T="I32" I="2" O="true">
+    <S T="33" F="SH_ErrorId" M="Ignore" />
+  </C>
+  <C T="I32" I="3" O="true">
+    <S T="33" F="SH_ErrorCode" M="Ignore" />
+  </C>
+  <T>
+    <S T="33" />
+  </T>
+</R>

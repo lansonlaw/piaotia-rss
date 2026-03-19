@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<R Id="224900" V="1" DC="SM" T="Subrule" xmlns="">
+  <S>
+    <UTS T="1" Id="bbr5m" />
+    <UTS T="2" Id="4gj80" />
+    <F T="3">
+      <O T="EQ">
+        <L>
+          <S T="1" F="DoLicValidationMode" />
+        </L>
+        <R>
+          <V V="0" T="I32" />
+        </R>
+      </O>
+    </F>
+    <F T="4">
+      <O T="EQ">
+        <L>
+          <S T="2" F="DoLicValidationMode" />
+        </L>
+        <R>
+          <V V="0" T="I32" />
+        </R>
+      </O>
+    </F>
+  </S>
+  <C T="I32" I="0" O="false">
+    <O T="COALESCE">
+      <L>
+        <S T="3" F="DoLicValidationMode" />
+      </L>
+      <R>
+        <S T="4" F="DoLicValidationMode" />
+      </R>
+    </O>
+  </C>
+  <T>
+    <S T="3" />
+    <S T="4" />
+  </T>
+</R>

@@ -1,0 +1,2397 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Root version="118"> <!--每次更改要加1-->
+	<CardTypes>
+		<!-- card_id顺序不要改变，只能按顺序新增&&不能删除，参考FGCardElemType-->
+		<CardDefine card_id="2" name="K线图表"></CardDefine>
+		<CardDefine card_id="3" name="逐笔"></CardDefine>
+		<CardDefine card_id="4" name="买卖盘"></CardDefine>
+		<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		<CardDefine card_id="6" name="经纪队列"></CardDefine>
+		<CardDefine card_id="7" name="风险披露"></CardDefine>
+		<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+		<CardDefine card_id="9" name="资金分布"></CardDefine>
+		<CardDefine card_id="10" name="成份股"></CardDefine>
+		<CardDefine card_id="11" name="相关指数"></CardDefine>
+		<CardDefine card_id="12" name="正股对比"></CardDefine>
+		<CardDefine card_id="13" name="委托买卖"></CardDefine>
+		<CardDefine card_id="14" name="财报"></CardDefine>
+		<CardDefine card_id="15" name="美股期权无权限"></CardDefine>
+		<CardDefine card_id="16" name="港股做空成交比例"></CardDefine>
+		<CardDefine card_id="17" name="港股通持股比例"></CardDefine>
+		<CardDefine card_id="18" name="港股经纪商持股比例"></CardDefine>
+		<CardDefine card_id="19" name="价格预测（已弃用）"></CardDefine>
+		<CardDefine card_id="20" name="美股做空成交比例"></CardDefine>
+		<CardDefine card_id="21" name="美股ETF成份股"></CardDefine>
+		<CardDefine card_id="22" name="券商追踪"></CardDefine>
+		<CardDefine card_id="23" name="ETF基本资料"></CardDefine>
+		<CardDefine card_id="24" name="个股所属ETF"></CardDefine>
+		<CardDefine card_id="25" name="指数所属ETF"></CardDefine>
+		<CardDefine card_id="26" name="ETF投资风格"></CardDefine>
+		<CardDefine card_id="27" name="ETF占比统计"></CardDefine>
+		<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+		<CardDefine card_id="29" name="评论（已弃用）"></CardDefine>
+		<CardDefine card_id="30" name="指标解读"></CardDefine>
+		<CardDefine card_id="31" name="筹码分布"></CardDefine>
+		<CardDefine card_id="32" name="合约资料"></CardDefine>
+		<CardDefine card_id="33" name="港股期权无权限"></CardDefine>
+		<CardDefine card_id="34" name="公司概况"></CardDefine>
+		<CardDefine card_id="35" name="分红派息"></CardDefine>
+		<CardDefine card_id="36" name="盘前盘后逐笔"></CardDefine>
+		<CardDefine card_id="37" name="估值分析"></CardDefine>
+		<CardDefine card_id="38" name="成分汇率"></CardDefine>
+		<CardDefine card_id="39" name="重要汇率"></CardDefine>
+		<CardDefine card_id="40" name="万元收益"></CardDefine>
+		<CardDefine card_id="41" name="历史净值"></CardDefine>
+		<CardDefine card_id="42" name="历史收益"></CardDefine>
+		<CardDefine card_id="43" name="基金档案"></CardDefine>
+		<CardDefine card_id="44" name="基金文件"></CardDefine>
+		<CardDefine card_id="45" name="基本资料"></CardDefine>
+		<CardDefine card_id="46" name="投资风格（已弃用）"></CardDefine>
+		<CardDefine card_id="47" name="分红派息"></CardDefine>
+		<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+		<CardDefine card_id="49" name="期权损益表"></CardDefine>
+		<CardDefine card_id="50" name="期权行权概率"></CardDefine>
+		<CardDefine card_id="51" name="财务预测"></CardDefine>
+		<CardDefine card_id="52" name="交易规则"></CardDefine>
+		<CardDefine card_id="53" name="基金经理"></CardDefine>
+		<CardDefine card_id="54" name="派息规则"></CardDefine>
+		<CardDefine card_id="55" name="派息记录"></CardDefine>
+		<CardDefine card_id="56" name="关键指标"></CardDefine>
+		<CardDefine card_id="57" name="交易所成交分布"></CardDefine>
+		<CardDefine card_id="58" name="分析师评级"></CardDefine>
+		<CardDefine card_id="59" name="目标价预测"></CardDefine>
+		<CardDefine card_id="60" name="数字货币关联列表"></CardDefine>
+		<CardDefine card_id="61" name="重要國債收益率"></CardDefine>
+		<CardDefine card_id="62" name="组合简介"></CardDefine>
+		<CardDefine card_id="63" name="市场分布"></CardDefine>
+		<CardDefine card_id="64" name="行业分布"></CardDefine>
+		<CardDefine card_id="65" name="最近调仓"></CardDefine>
+		<CardDefine card_id="66" name="相关性分析"></CardDefine>
+		<CardDefine card_id="67" name="期权价格计算器"></CardDefine>
+		<CardDefine card_id="68" name="多空持仓分析"></CardDefine>
+		<CardDefine card_id="69" name="总持仓分析"></CardDefine>
+		<CardDefine card_id="70" name="波动率分析"></CardDefine>
+		<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		<CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+		<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		<CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+		<CardDefine card_id="76" name="期权波动率分析"></CardDefine>
+		<CardDefine card_id="77" name="拆股并股"></CardDefine>
+		<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		<CardDefine card_id="79" name="持仓明细"></CardDefine>
+		<CardDefine card_id="80" name="投资组合"></CardDefine>
+		<CardDefine card_id="81" name="资产规模"></CardDefine>
+		<CardDefine card_id="82" name="股票百科"></CardDefine>
+		<CardDefine card_id="83" name="基金持仓明细"></CardDefine>
+		<CardDefine card_id="84" name="基金投资组合"></CardDefine>
+		<CardDefine card_id="85" name="基金资产规模"></CardDefine>
+		<CardDefine card_id="86" name="债券买卖盘"></CardDefine>
+		<CardDefine card_id="87" name="债券概况"></CardDefine>
+		<CardDefine card_id="88" name="发行人股票概况"></CardDefine>
+		<CardDefine card_id="89" name="投资风格箱"></CardDefine>
+		<CardDefine card_id="90" name="估值及增长率指标"></CardDefine>
+		<CardDefine card_id="91" name="风险指标"></CardDefine>
+		<CardDefine card_id="92" name="经营数据"></CardDefine>
+		<CardDefine card_id="93" name="基金指标"></CardDefine>
+		<CardDefine card_id="94" name="最后一个用于拖拽的伪卡片(如果增加卡片，要把这一个枚举值移到最后)"></CardDefine>
+	</CardTypes>
+	<DetailConfig>
+		<!--markettype参考FGCardMarketType，stocktype参考FGCardStockType，auth参考Quote_Data_Type-->
+		<!--港股/正股/BMP 06918-->
+		<SingleElem markettype="1" stocktype="1" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="16" name="港股做空成交比例"></CardDefine>
+			<CardDefine card_id="18" name="港股经纪商持股比例"></CardDefine>
+			<CardDefine card_id="22" name="券商追踪"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="35" name="分红派息"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="58" name="分析师评级"></CardDefine>
+		    <CardDefine card_id="59" name="目标价预测"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--港股/正股/LV2和SF 06918-->
+		<SingleElem markettype="1" stocktype="1" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="6" name="经纪队列"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="16" name="港股做空成交比例"></CardDefine>
+			<CardDefine card_id="18" name="港股经纪商持股比例"></CardDefine>
+			<CardDefine card_id="22" name="券商追踪"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="35" name="分红派息"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="58" name="分析师评级"></CardDefine>
+		    <CardDefine card_id="59" name="目标价预测"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--港股/权证/BMP 52723-->
+		<SingleElem markettype="1" stocktype="2" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="7" name="风险披露"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+		</SingleElem>
+		<!--港股/权证/LV2和SF 52723-->
+		<SingleElem markettype="1" stocktype="2" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="6" name="经纪队列"></CardDefine>
+			<CardDefine card_id="7" name="风险披露"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+		</SingleElem>
+		<!--港股/特定指数/BMP 800000-->
+		<SingleElem markettype="1" stocktype="3" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--港股/特定指数/LV2和SF 800000-->
+		<SingleElem markettype="1" stocktype="3" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--港股/指数/BMP 800144-->
+		<SingleElem markettype="1" stocktype="4" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="11" name="相关指数"></CardDefine>
+			<CardDefine card_id="29" name="评论（已弃用）"></CardDefine>
+		</SingleElem>
+		<!--港股/指数/LV2和SF 800144-->
+		<SingleElem markettype="1" stocktype="4" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="11" name="相关指数"></CardDefine>
+		</SingleElem>
+		<!--港股/板块/BMP BK1003-->
+		<SingleElem markettype="1" stocktype="5" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--港股/板块/LV2和SF BK1003-->
+		<SingleElem markettype="1" stocktype="5" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--港股/债券/BMP 04215-->
+		<SingleElem markettype="1" stocktype="7" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+		</SingleElem>
+		<!--港股/债券/LV2和SF 04215-->
+		<SingleElem markettype="1" stocktype="7" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="6" name="经纪队列"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+		</SingleElem>
+		<!--港股/基金/BMP 87001-->
+		<SingleElem markettype="1" stocktype="8" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="16" name="港股做空成交比例"></CardDefine>
+		</SingleElem>
+		<!--港股/基金/LV2和SF 87001-->
+		<SingleElem markettype="1" stocktype="8" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="6" name="经纪队列"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="16" name="港股做空成交比例"></CardDefine>
+		</SingleElem>
+		<!--港股/沪深港通/BMP 00700-->
+		<SingleElem markettype="1" stocktype="10" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="16" name="港股做空成交比例"></CardDefine>
+			<CardDefine card_id="17" name="港股通持股比例"></CardDefine>
+			<CardDefine card_id="18" name="港股经纪商持股比例"></CardDefine>
+			<CardDefine card_id="22" name="券商追踪"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="35" name="分红派息"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="58" name="分析师评级"></CardDefine>
+		    <CardDefine card_id="59" name="目标价预测"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--港股/沪深港通/LV2和SF 00700-->
+		<SingleElem markettype="1" stocktype="10" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="6" name="经纪队列"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="16" name="港股做空成交比例"></CardDefine>
+			<CardDefine card_id="17" name="港股通持股比例"></CardDefine>
+			<CardDefine card_id="18" name="港股经纪商持股比例"></CardDefine>
+			<CardDefine card_id="22" name="券商追踪"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="35" name="分红派息"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="58" name="分析师评级"></CardDefine>
+		    <CardDefine card_id="59" name="目标价预测"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--港股/货币基金/BMP HK0000478930-->
+		<SingleElem markettype="1" stocktype="18" auth="1">
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="40" name="万元收益"></CardDefine>
+			<CardDefine card_id="93" name="基金指标"></CardDefine>
+			<CardDefine card_id="42" name="历史收益"></CardDefine>
+			<CardDefine card_id="43" name="基金档案"></CardDefine>
+			<CardDefine card_id="44" name="基金文件"></CardDefine>
+			<CardDefine card_id="52" name="交易规则"></CardDefine>
+			<CardDefine card_id="53" name="基金经理"></CardDefine>
+			<CardDefine card_id="54" name="派息规则"></CardDefine>
+			<CardDefine card_id="55" name="派息记录"></CardDefine>
+			<CardDefine card_id="83" name="基金持仓明细"></CardDefine>
+			<CardDefine card_id="84" name="基金投资组合"></CardDefine>
+			<CardDefine card_id="85" name="基金资产规模"></CardDefine>
+			<CardDefine card_id="89" name="投资风格箱"></CardDefine>
+		</SingleElem>
+		<!--港股/货币基金/LV2和SF HK0000478930-->
+		<SingleElem markettype="1" stocktype="18" auth="3">
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="40" name="万元收益"></CardDefine>
+			<CardDefine card_id="93" name="基金指标"></CardDefine>
+			<CardDefine card_id="42" name="历史收益"></CardDefine>
+			<CardDefine card_id="43" name="基金档案"></CardDefine>
+			<CardDefine card_id="44" name="基金文件"></CardDefine>
+			<CardDefine card_id="52" name="交易规则"></CardDefine>
+			<CardDefine card_id="53" name="基金经理"></CardDefine>
+			<CardDefine card_id="54" name="派息规则"></CardDefine>
+			<CardDefine card_id="55" name="派息记录"></CardDefine>
+			<CardDefine card_id="83" name="基金持仓明细"></CardDefine>
+			<CardDefine card_id="84" name="基金投资组合"></CardDefine>
+			<CardDefine card_id="85" name="基金资产规模"></CardDefine>
+			<CardDefine card_id="89" name="投资风格箱"></CardDefine>
+		</SingleElem>
+		<!--港股/非货币基金/BMP IE00B4JS1V06-->
+		<SingleElem markettype="1" stocktype="19" auth="1">
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="40" name="万元收益"></CardDefine>
+			<CardDefine card_id="42" name="历史收益"></CardDefine>
+			<CardDefine card_id="43" name="基金档案"></CardDefine>
+			<CardDefine card_id="44" name="基金文件"></CardDefine>
+			<CardDefine card_id="52" name="交易规则"></CardDefine>
+			<CardDefine card_id="53" name="基金经理"></CardDefine>
+			<CardDefine card_id="54" name="派息规则"></CardDefine>
+			<CardDefine card_id="55" name="派息记录"></CardDefine>
+			<CardDefine card_id="83" name="基金持仓明细"></CardDefine>
+			<CardDefine card_id="84" name="基金投资组合"></CardDefine>
+			<CardDefine card_id="85" name="基金资产规模"></CardDefine>
+			<CardDefine card_id="89" name="投资风格箱"></CardDefine>
+		</SingleElem>
+		<!--港股/非货币基金/LV2和SF IE00B4JS1V06-->
+		<SingleElem markettype="1" stocktype="19" auth="3">
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="40" name="万元收益"></CardDefine>
+			<CardDefine card_id="42" name="历史收益"></CardDefine>
+			<CardDefine card_id="43" name="基金档案"></CardDefine>
+			<CardDefine card_id="44" name="基金文件"></CardDefine>
+			<CardDefine card_id="52" name="交易规则"></CardDefine>
+			<CardDefine card_id="53" name="基金经理"></CardDefine>
+			<CardDefine card_id="54" name="派息规则"></CardDefine>
+			<CardDefine card_id="55" name="派息记录"></CardDefine>
+			<CardDefine card_id="83" name="基金持仓明细"></CardDefine>
+			<CardDefine card_id="84" name="基金投资组合"></CardDefine>
+			<CardDefine card_id="85" name="基金资产规模"></CardDefine>
+			<CardDefine card_id="89" name="投资风格箱"></CardDefine>
+		</SingleElem>
+		<!--港股/ETF/BMP 07331-->
+		<SingleElem markettype="1" stocktype="20" auth="1">
+      <CardDefine card_id="22" name="券商追踪"></CardDefine>
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="16" name="港股做空成交比例"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>
+		<!--港股/ETF/LV2和SF 07331-->
+		<SingleElem markettype="1" stocktype="20" auth="3">
+      <CardDefine card_id="22" name="券商追踪"></CardDefine>
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="6" name="经纪队列"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="16" name="港股做空成交比例"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>
+		<!--港股/沪深港通/ETF/BMP 02800-->
+		<SingleElem markettype="1" stocktype="36" auth="1">
+      <CardDefine card_id="22" name="券商追踪"></CardDefine>
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="16" name="港股做空成交比例"></CardDefine>
+			<CardDefine card_id="17" name="港股通持股比例"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>
+		<!--港股/沪深港通/ETF/LV2和SF 02800-->
+		<SingleElem markettype="1" stocktype="36" auth="3">
+      <CardDefine card_id="22" name="券商追踪"></CardDefine>
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="6" name="经纪队列"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="16" name="港股做空成交比例"></CardDefine>
+			<CardDefine card_id="17" name="港股通持股比例"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>
+		<!--美股/正股/BMP AAPL-->
+		<SingleElem markettype="2" stocktype="1" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="20" name="美股做空成交比例"></CardDefine>
+			<CardDefine card_id="24" name="个股所属ETF"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="51" name="财务预测"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="57" name="交易所成交分布"></CardDefine>
+			<CardDefine card_id="58" name="分析师评级"></CardDefine>
+		    <CardDefine card_id="59" name="目标价预测"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+		</SingleElem>
+		<!--美股/正股/LV1 AAPL-->
+		<SingleElem markettype="2" stocktype="1" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="20" name="美股做空成交比例"></CardDefine>
+			<CardDefine card_id="24" name="个股所属ETF"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="51" name="财务预测"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="57" name="交易所成交分布"></CardDefine>
+			<CardDefine card_id="58" name="分析师评级"></CardDefine>
+		    <CardDefine card_id="59" name="目标价预测"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+		</SingleElem>
+		<!--美股/正股/LV2 AAPL-->
+		<SingleElem markettype="2" stocktype="1" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="20" name="美股做空成交比例"></CardDefine>
+			<CardDefine card_id="24" name="个股所属ETF"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="51" name="财务预测"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="57" name="交易所成交分布"></CardDefine>
+			<CardDefine card_id="58" name="分析师评级"></CardDefine>
+		    <CardDefine card_id="59" name="目标价预测"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+		</SingleElem>
+		<!--美股/特定指数/BMP .SPX-->
+		<SingleElem markettype="2" stocktype="3" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+			<CardDefine card_id="25" name="指数所属ETF"></CardDefine>
+		</SingleElem>
+		<!--美股/特定指数/LV1 .SPX-->
+		<SingleElem markettype="2" stocktype="3" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+			<CardDefine card_id="25" name="指数所属ETF"></CardDefine>
+		</SingleElem>
+		<!--美股/特定指数/LV2 .SPX-->
+		<SingleElem markettype="2" stocktype="3" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+			<CardDefine card_id="25" name="指数所属ETF"></CardDefine>
+		</SingleElem>
+		<!--美股/指数/BMP .OEX-->
+		<SingleElem markettype="2" stocktype="4" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="11" name="相关指数"></CardDefine>
+		</SingleElem>
+		<!--美股/指数/LV1 .OEX-->
+		<SingleElem markettype="2" stocktype="4" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="11" name="相关指数"></CardDefine>
+		</SingleElem>
+		<!--美股/指数/LV2 .OEX-->
+		<SingleElem markettype="2" stocktype="4" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="11" name="相关指数"></CardDefine>
+		</SingleElem>
+		<!--美股/板块/BMP BK2012-->
+		<SingleElem markettype="2" stocktype="5" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--美股/板块/LV1 BK2012-->
+		<SingleElem markettype="2" stocktype="5" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--美股/板块/LV2 BK2012-->
+		<SingleElem markettype="2" stocktype="5" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--美股/基金/BMP TVIX-->
+		<SingleElem markettype="2" stocktype="8" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="20" name="美股做空成交比例"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="77" name="拆股并股"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>
+		<!--美股/基金/LV1 TVIX-->
+		<SingleElem markettype="2" stocktype="8" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="20" name="美股做空成交比例"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="77" name="拆股并股"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>
+		<!--美股/基金/LV2 TVIX-->
+		<SingleElem markettype="2" stocktype="8" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="20" name="美股做空成交比例"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="77" name="拆股并股"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>
+		<!--美股/基金/其他单位信托/BMP PVL-->
+		<SingleElem markettype="2" stocktype="34" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="20" name="美股做空成交比例"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+		</SingleElem>
+		<!--美股/基金/其他单位信托/LV1 PVL-->
+		<SingleElem markettype="2" stocktype="34" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="20" name="美股做空成交比例"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+		</SingleElem>
+		<!--美股/基金/其他单位信托/LV2 PVL-->
+		<SingleElem markettype="2" stocktype="34" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="20" name="美股做空成交比例"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+		</SingleElem>
+		<!--美股/ADR场外/BMP TCEHY-->
+		<SingleElem markettype="2" stocktype="11" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="51" name="财务预测"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="58" name="分析师评级"></CardDefine>
+		    <CardDefine card_id="59" name="目标价预测"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine> 
+		</SingleElem>
+		<!--美股/ADR场外/LV1 TCEHY-->
+		<SingleElem markettype="2" stocktype="11" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="51" name="财务预测"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="58" name="分析师评级"></CardDefine>
+		    <CardDefine card_id="59" name="目标价预测"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+		</SingleElem>
+		<!--美股/ADR场外/LV2 TCEHY-->
+		<SingleElem markettype="2" stocktype="11" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="51" name="财务预测"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="58" name="分析师评级"></CardDefine>
+		    <CardDefine card_id="59" name="目标价预测"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine> 
+		</SingleElem>
+		<!--美股/ADR场内/BMP BABA-->
+		<SingleElem markettype="2" stocktype="12" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="20" name="美股做空成交比例"></CardDefine>
+			<CardDefine card_id="24" name="个股所属ETF"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="51" name="财务预测"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="57" name="交易所成交分布"></CardDefine>
+			<CardDefine card_id="58" name="分析师评级"></CardDefine>
+		    <CardDefine card_id="59" name="目标价预测"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine> 
+		</SingleElem>
+		<!--美股/ADR场内/LV1 BABA-->
+		<SingleElem markettype="2" stocktype="12" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="20" name="美股做空成交比例"></CardDefine>
+			<CardDefine card_id="24" name="个股所属ETF"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="51" name="财务预测"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="57" name="交易所成交分布"></CardDefine>
+			<CardDefine card_id="58" name="分析师评级"></CardDefine>
+		    <CardDefine card_id="59" name="目标价预测"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine> 
+		</SingleElem>
+		<!--美股/ADR场内/LV2 BABA-->
+		<SingleElem markettype="2" stocktype="12" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="20" name="美股做空成交比例"></CardDefine>
+			<CardDefine card_id="24" name="个股所属ETF"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="51" name="财务预测"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="57" name="交易所成交分布"></CardDefine>
+			<CardDefine card_id="58" name="分析师评级"></CardDefine>
+		    <CardDefine card_id="59" name="目标价预测"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+		</SingleElem>
+		<!--A股/正股/LV1 605123-->
+		<SingleElem markettype="3" stocktype="1" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="35" name="分红派息"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--A股/正股/LV2 605123-->
+		<SingleElem markettype="3" stocktype="1" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="13" name="委托买卖"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="35" name="分红派息"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--A股/特定指数/LV1 000001-->
+		<SingleElem markettype="3" stocktype="3" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--A股/特定指数/LV2 000001-->
+		<SingleElem markettype="3" stocktype="3" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--A股/板块/LV1 BK0366-->
+		<SingleElem markettype="3" stocktype="5" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--A股/板块/LV2 BK0366-->
+		<SingleElem markettype="3" stocktype="5" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--A股/基金/LV1 512480-->
+		<SingleElem markettype="3" stocktype="8" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+		</SingleElem>
+		<!--A股/基金/LV2 512480-->
+		<SingleElem markettype="3" stocktype="8" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="13" name="委托买卖"></CardDefine>
+		</SingleElem>
+		<!--A股/沪深港通/LV1 600519-->
+		<SingleElem markettype="3" stocktype="10" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="17" name="港股通持股比例"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="35" name="分红派息"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--A股/沪深港通/LV2 600519-->
+		<SingleElem markettype="3" stocktype="10" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="13" name="委托买卖"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="17" name="港股通持股比例"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="35" name="分红派息"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--A股/可转债/LV1 -->
+		<SingleElem markettype="3" stocktype="30" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		</SingleElem>
+		<!--A股/可转债/LV2 -->
+		<SingleElem markettype="3" stocktype="30" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		</SingleElem>
+		<!--美股期权/~/无权限 AAPL210416C117500-->
+		<SingleElem markettype="4" stocktype="9" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+      <CardDefine card_id="49" name="期权损益表"></CardDefine>
+      <CardDefine card_id="50" name="期权行权概率"></CardDefine>
+			<CardDefine card_id="57" name="交易所成交分布"></CardDefine>
+			<CardDefine card_id="67" name="期权价格计算器"></CardDefine>
+      <CardDefine card_id="76" name="期权波动率分析"></CardDefine>
+		</SingleElem>
+		<!--美股期权/~/有权限 AAPL210416C117500-->
+		<SingleElem markettype="4" stocktype="9" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="49" name="期权损益表"></CardDefine>
+			<CardDefine card_id="50" name="期权行权概率"></CardDefine>
+			<CardDefine card_id="57" name="交易所成交分布"></CardDefine>
+			<CardDefine card_id="67" name="期权价格计算器"></CardDefine>
+			<CardDefine card_id="76" name="期权波动率分析"></CardDefine>
+		</SingleElem>
+		<!--美股指数期权/~/无权限 VIXW210929P20000-->
+		<SingleElem markettype="4" stocktype="32" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="57" name="交易所成交分布"></CardDefine>
+			<CardDefine card_id="67" name="期权价格计算器"></CardDefine>
+		</SingleElem>
+		<!--美股指数期权/~/有权限 VIXW210929P20000-->
+		<SingleElem markettype="4" stocktype="32" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="57" name="交易所成交分布"></CardDefine>
+			<CardDefine card_id="67" name="期权价格计算器"></CardDefine>
+		</SingleElem>
+		<!--港股期权/股票期权/BMP TCH201230C25000-->
+		<SingleElem markettype="5" stocktype="14" auth="1">
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="33" name="港股期权无权限"></CardDefine>
+			<CardDefine card_id="49" name="期权损益表"></CardDefine>
+			<CardDefine card_id="50" name="期权行权概率"></CardDefine>
+			<CardDefine card_id="67" name="期权价格计算器"></CardDefine>
+			<CardDefine card_id="76" name="期权波动率分析"></CardDefine>
+		</SingleElem>
+		<!--港股期权/股票期权/LV1 TCH201230C25000-->
+		<SingleElem markettype="5" stocktype="14" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+			<CardDefine card_id="49" name="期权损益表"></CardDefine>
+			<CardDefine card_id="50" name="期权行权概率"></CardDefine>
+			<CardDefine card_id="67" name="期权价格计算器"></CardDefine>
+			<CardDefine card_id="76" name="期权波动率分析"></CardDefine>
+		</SingleElem>
+		<!--港股期权/股票期权/LV2 TCH201230C25000-->
+		<SingleElem markettype="5" stocktype="14" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+			<CardDefine card_id="49" name="期权损益表"></CardDefine>
+			<CardDefine card_id="50" name="期权行权概率"></CardDefine>
+			<CardDefine card_id="67" name="期权价格计算器"></CardDefine>
+			<CardDefine card_id="76" name="期权波动率分析"></CardDefine>
+		</SingleElem>
+		<!--港股期权/指数期权/BMP HSI210929C30400-->
+		<SingleElem markettype="5" stocktype="15" auth="1">
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="33" name="港股期权无权限"></CardDefine>
+			<CardDefine card_id="67" name="期权价格计算器"></CardDefine>
+		</SingleElem>
+		<!--港股期权/指数期权/LV1 HSI210929C30400-->
+		<SingleElem markettype="5" stocktype="15" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+			<CardDefine card_id="67" name="期权价格计算器"></CardDefine>
+		</SingleElem>
+		<!--港股期权/指数期权/LV2 HSI210929C30400-->
+		<SingleElem markettype="5" stocktype="15" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+			<CardDefine card_id="67" name="期权价格计算器"></CardDefine>
+		</SingleElem>
+		<!--美股期货/~/无权限 VXMain-->
+		<SingleElem markettype="6" stocktype="13" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="68" name="多空持仓分析"></CardDefine>
+			<CardDefine card_id="69" name="总持仓分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--美股期货/~/有权限 VXMain-->
+		<SingleElem markettype="6" stocktype="13" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="68" name="多空持仓分析"></CardDefine>
+			<CardDefine card_id="69" name="总持仓分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--港股新期货/~/BMP TCHmain-->
+		<SingleElem markettype="7" stocktype="16" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--港股新期货/~/LV1 TCHmain-->
+		<SingleElem markettype="7" stocktype="16" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--港股新期货/~/LV2 TCHmain-->
+		<SingleElem markettype="7" stocktype="16" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--外汇/~/无权限 KRWCNY-->
+		<SingleElem markettype="8" stocktype="17" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="38" name="成分汇率"></CardDefine>
+			<CardDefine card_id="39" name="重要汇率"></CardDefine>
+		</SingleElem>
+		<!--外汇/~/有权限 KRWCNY-->
+		<SingleElem markettype="8" stocktype="17" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="38" name="成分汇率"></CardDefine>
+			<CardDefine card_id="39" name="重要汇率"></CardDefine>
+		</SingleElem>
+		<!--港股旧期货/~/BMP 999001-->
+		<SingleElem markettype="9" stocktype="6" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--港股旧期货/~/LV1 999001-->
+		<SingleElem markettype="9" stocktype="6" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--港股旧期货/~/LV2 999001-->
+		<SingleElem markettype="9" stocktype="6" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--新加坡期货/~/BMP CNmain-->
+		<SingleElem markettype="10" stocktype="21" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--新加坡期货/~/LV1 CNmain-->
+		<SingleElem markettype="10" stocktype="21" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--新加坡期货/~/LV2 CNmain-->
+		<SingleElem markettype="10" stocktype="21" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--环球指数/特定指数/~ .GDAXI-->
+		<SingleElem markettype="11" stocktype="3" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--环球指数/~/~ .GDAXI-->
+		<SingleElem markettype="11" stocktype="22" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="11" name="相关指数"></CardDefine>
+		</SingleElem>
+		<!--新加坡权/权证/BMP OFHW-->
+		<SingleElem markettype="12" stocktype="2" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/权证/LV1 OFHW-->
+		<SingleElem markettype="12" stocktype="2" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/权证/LV2 OFHW-->
+		<SingleElem markettype="12" stocktype="2" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="12" name="正股对比"></CardDefine>
+			<CardDefine card_id="74" name="资金下的正股对比"></CardDefine>
+		    <CardDefine card_id="75" name="异动下的正股对比"></CardDefine>
+		</SingleElem>
+		<!--新加坡/特殊指数/~/BMP STI-->
+		<SingleElem markettype="12" stocktype="3" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--新加坡/特殊指数/~/LV1 STI-->
+		<SingleElem markettype="12" stocktype="3" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--新加坡/特殊指数/~/LV2 STI-->
+		<SingleElem markettype="12" stocktype="3" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--新加坡/指数/~/BMP STI-->
+		<SingleElem markettype="12" stocktype="4" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		</SingleElem>
+		<!--新加坡/指数/~/LV1 STI-->
+		<SingleElem markettype="12" stocktype="4" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		</SingleElem>
+		<!--新加坡/指数/~/LV2 STI-->
+		<SingleElem markettype="12" stocktype="4" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/板块/BMP BK3005-->
+		<SingleElem markettype="12" stocktype="5" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/板块/LV1 BK3005-->
+		<SingleElem markettype="12" stocktype="5" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/板块/LV2 BK3005-->
+		<SingleElem markettype="12" stocktype="5" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/正股/BMP D05-->
+		<SingleElem markettype="12" stocktype="23" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/正股/LV1 D05-->
+		<SingleElem markettype="12" stocktype="23" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/正股/LV2 D05-->
+		<SingleElem markettype="12" stocktype="23" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/非正股/BMP A17U-->
+		<SingleElem markettype="12" stocktype="24" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/非正股/LV1 A17U-->
+		<SingleElem markettype="12" stocktype="24" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/非正股/LV2 A17U-->
+		<SingleElem markettype="12" stocktype="24" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/ETF/BMP G3B-->
+		<SingleElem markettype="12" stocktype="33" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="77" name="拆股并股"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/ETF/LV1 G3B-->
+		<SingleElem markettype="12" stocktype="33" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="77" name="拆股并股"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/ETF/LV2 G3B-->
+		<SingleElem markettype="12" stocktype="33" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="77" name="拆股并股"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>	
+		<!--新加坡股票/信托/BMP A17U-->
+		<SingleElem markettype="12" stocktype="37" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>			
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/信托/LV1 A17U-->
+		<SingleElem markettype="12" stocktype="37" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>			
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+		</SingleElem>
+		<!--新加坡股票/信托/LV2 A17U-->
+		<SingleElem markettype="12" stocktype="37" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>			
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+		</SingleElem>
+		<!--日本期货/~/BMP JTMmain-->
+		<SingleElem markettype="13" stocktype="25" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--日本期货/~/LV1 JTMmain-->
+		<SingleElem markettype="13" stocktype="25" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--日本期货/~/LV2 JTMmain-->
+		<SingleElem markettype="13" stocktype="25" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--数字货币除指数、货币对综合报价以外/~/没权限 BTC/JPY-->
+		<SingleElem markettype="14" stocktype="26" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="60" name="数字货币关联列表"></CardDefine>
+		</SingleElem>
+		<!--数字货币除指数、货币对综合报价以外/~/有权限 BTC/JPY-->
+		<SingleElem markettype="14" stocktype="26" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="60" name="数字货币关联列表"></CardDefine>
+		</SingleElem>
+		<!--数字货币指数/~/没权限 BTC-->
+		<SingleElem markettype="14" stocktype="28" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="60" name="数字货币关联列表"></CardDefine>
+		</SingleElem>
+		<!--数字货币指数/~/有权限 BTC-->
+		<SingleElem markettype="14" stocktype="28" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="60" name="数字货币关联列表"></CardDefine>
+		</SingleElem>
+		<!--数字货币综合报价/~/没权限 BTC/JPY-->
+		<SingleElem markettype="14" stocktype="29" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="60" name="数字货币关联列表"></CardDefine>
+		</SingleElem>
+		<!--数字货币综合报价/~/有权限 BTC/JPY-->
+		<SingleElem markettype="14" stocktype="29" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="60" name="数字货币关联列表"></CardDefine>
+		</SingleElem>
+		<!--债券/~/有权限 -->
+		<SingleElem markettype="15" stocktype="7" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="61" name="重要國債收益率"></CardDefine>
+		</SingleElem>
+		<!--投资组合/~/LV1 -->
+		<SingleElem markettype="16" stocktype="27" auth="1">
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="62" name="组合简介"></CardDefine>
+			<CardDefine card_id="63" name="市场分布"></CardDefine>
+			<CardDefine card_id="64" name="行业分布"></CardDefine>
+			<CardDefine card_id="65" name="最近调仓"></CardDefine>
+		</SingleElem>
+		<!--基金宝/货币基金/有权限 LU0056508442-->
+		<SingleElem markettype="17" stocktype="18" auth="1">
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="40" name="万元收益"></CardDefine>
+			<CardDefine card_id="93" name="基金指标"></CardDefine>
+			<CardDefine card_id="42" name="历史收益"></CardDefine>
+			<CardDefine card_id="43" name="基金档案"></CardDefine>
+			<CardDefine card_id="44" name="基金文件"></CardDefine>
+			<CardDefine card_id="52" name="交易规则"></CardDefine>
+			<CardDefine card_id="53" name="基金经理"></CardDefine>
+			<CardDefine card_id="54" name="派息规则"></CardDefine>
+			<CardDefine card_id="55" name="派息记录"></CardDefine>
+			<CardDefine card_id="83" name="基金持仓明细"></CardDefine>
+			<CardDefine card_id="84" name="基金投资组合"></CardDefine>
+			<CardDefine card_id="85" name="基金资产规模"></CardDefine>
+			<CardDefine card_id="89" name="投资风格箱"></CardDefine>
+		</SingleElem>
+		<!--基金宝/非货币基金/有权限 LU0056508442-->
+		<SingleElem markettype="17" stocktype="19" auth="1">
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="41" name="历史净值"></CardDefine>
+			<CardDefine card_id="42" name="历史收益"></CardDefine>
+			<CardDefine card_id="43" name="基金档案"></CardDefine>
+			<CardDefine card_id="44" name="基金文件"></CardDefine>
+			<CardDefine card_id="52" name="交易规则"></CardDefine>
+			<CardDefine card_id="53" name="基金经理"></CardDefine>
+			<CardDefine card_id="54" name="派息规则"></CardDefine>
+			<CardDefine card_id="55" name="派息记录"></CardDefine>
+			<CardDefine card_id="83" name="基金持仓明细"></CardDefine>
+			<CardDefine card_id="84" name="基金投资组合"></CardDefine>
+			<CardDefine card_id="85" name="基金资产规模"></CardDefine>
+			<CardDefine card_id="89" name="投资风格箱"></CardDefine>
+		</SingleElem>
+		<!--美股期货/~/无权限 QImain-->
+		<SingleElem markettype="18" stocktype="13" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="68" name="多空持仓分析"></CardDefine>
+			<CardDefine card_id="69" name="总持仓分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--美股期货/~/LV1 QImain-->
+		<SingleElem markettype="18" stocktype="13" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="68" name="多空持仓分析"></CardDefine>
+			<CardDefine card_id="69" name="总持仓分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--美股期货/~/LV2 QImain-->
+		<SingleElem markettype="18" stocktype="13" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="68" name="多空持仓分析"></CardDefine>
+			<CardDefine card_id="69" name="总持仓分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--加拿大/股票 -->
+		<SingleElem markettype="19" stocktype="1" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+			<CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+			<CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--加拿大/股票 -->
+		<SingleElem markettype="19" stocktype="1" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--加拿大/特定指数 -->
+		<SingleElem markettype="19" stocktype="3" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--加拿大/特定指数 -->
+		<SingleElem markettype="19" stocktype="3" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--加拿大/指数 -->
+		<SingleElem markettype="19" stocktype="4" auth="1">
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		</SingleElem>
+		<!--加拿大/指数 -->
+		<SingleElem markettype="19" stocktype="4" auth="2">
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		</SingleElem>
+		<!--加拿大/板块 -->
+		<SingleElem markettype="19" stocktype="5" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--加拿大/板块 -->
+		<SingleElem markettype="19" stocktype="5" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--加拿大/ETF -->
+		<SingleElem markettype="19" stocktype="31" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+		</SingleElem>
+		<!--加拿大/ETF -->
+		<SingleElem markettype="19" stocktype="31" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/股票 Delay-->
+		<SingleElem markettype="20" stocktype="1" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/股票 BMP-->
+		<SingleElem markettype="20" stocktype="1" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/股票 LV2-->
+		<SingleElem markettype="20" stocktype="1" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/特定指数 Delay-->
+		<SingleElem markettype="20" stocktype="3" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/特定指数 BMP-->
+		<SingleElem markettype="20" stocktype="3" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/特定指数 LV2-->
+		<SingleElem markettype="20" stocktype="3" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/指数 delay-->
+		<SingleElem markettype="20" stocktype="4" auth="1">
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/指数 BMP-->
+		<SingleElem markettype="20" stocktype="4" auth="2">
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/指数 LV2-->
+		<SingleElem markettype="20" stocktype="4" auth="3">
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/板块 delay--->
+		<SingleElem markettype="20" stocktype="5" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/板块 BMP-->
+		<SingleElem markettype="20" stocktype="5" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/板块 LV2-->
+		<SingleElem markettype="20" stocktype="5" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/ETF delay--->
+		<SingleElem markettype="20" stocktype="31" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="77" name="拆股并股"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/ETF BMP-->
+		<SingleElem markettype="20" stocktype="31" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="77" name="拆股并股"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>
+		<!--澳大利亚/ETF LV2-->
+		<SingleElem markettype="20" stocktype="31" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="77" name="拆股并股"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>
+		<!--债券 -->
+		<SingleElem markettype="21" stocktype="7" auth="1">
+			<CardDefine card_id="86" name="债券买卖盘"></CardDefine>
+			<CardDefine card_id="87" name="债券概况"></CardDefine>
+			<CardDefine card_id="88" name="发行人股票概况"></CardDefine>
+		</SingleElem>
+		<!--A股北交所/正股/15分钟延时 870892-->
+		<SingleElem markettype="22" stocktype="1" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="35" name="分红派息"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--A股北交所/正股/LV1 870892-->
+		<SingleElem markettype="22" stocktype="1" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="30" name="指标解读"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="35" name="分红派息"></CardDefine>
+			<CardDefine card_id="37" name="估值分析"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--美股CBOE期货/~/无权限 QImain-->
+		<SingleElem markettype="23" stocktype="13" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="68" name="多空持仓分析"></CardDefine>
+			<CardDefine card_id="69" name="总持仓分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--美股CBOE期货/~/LV1 QImain-->
+		<SingleElem markettype="23" stocktype="13" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="68" name="多空持仓分析"></CardDefine>
+			<CardDefine card_id="69" name="总持仓分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--美股CBOE期货/~/LV2 QImain-->
+		<SingleElem markettype="23" stocktype="13" auth="3">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="28" name="深度摆盘"></CardDefine>
+			<CardDefine card_id="32" name="合约资料"></CardDefine>
+			<CardDefine card_id="66" name="相关性分析"></CardDefine>
+			<CardDefine card_id="68" name="多空持仓分析"></CardDefine>
+			<CardDefine card_id="69" name="总持仓分析"></CardDefine>
+			<CardDefine card_id="70" name="波动率分析"></CardDefine>
+			<CardDefine card_id="78" name="季节性分析"></CardDefine>
+		</SingleElem>
+		<!--日本东证/正股/延时 D05-->
+		<SingleElem markettype="24" stocktype="1" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--日本东证/正股/LV1 D05-->
+		<SingleElem markettype="24" stocktype="1" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="31" name="筹码分布"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="48" name="个股异动卡片"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+      <CardDefine card_id="51" name="财务预测"></CardDefine>
+		</SingleElem>
+		<!--日本东证/特殊指数/~/延时 STI-->
+		<SingleElem markettype="24" stocktype="3" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--日本东证/特殊指数/~/实时LV1 STI-->
+		<SingleElem markettype="24" stocktype="3" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--日本东证/指数/~/延时 STI-->
+		<SingleElem markettype="24" stocktype="4" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		</SingleElem>
+		<!--日本东证/指数/~/实时LV1 STI-->
+		<SingleElem markettype="24" stocktype="4" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		</SingleElem>
+		<!--日本东证/板块/延时 BK3005-->
+		<SingleElem markettype="24" stocktype="5" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--日本东证/板块/LV1 BK3005-->
+		<SingleElem markettype="24" stocktype="5" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--日本东证/基金/延时 D05-->
+		<SingleElem markettype="24" stocktype="8" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+		</SingleElem>
+		<!--日本东证/基金/LV1 D05-->
+		<SingleElem markettype="24" stocktype="8" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="14" name="财报"></CardDefine>
+			<CardDefine card_id="34" name="公司概况"></CardDefine>
+			<CardDefine card_id="92" name="经营数据"></CardDefine>
+			<CardDefine card_id="56" name="关键指标"></CardDefine>
+			<CardDefine card_id="82" name="股票百科"></CardDefine>
+		</SingleElem>
+		<!--日本东证/ETF/延时 G3B-->
+		<SingleElem markettype="24" stocktype="35" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="77" name="拆股并股"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>
+		<!--日本东证/ETF/实时LV1 G3B-->
+		<SingleElem markettype="24" stocktype="35" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="3" name="逐笔"></CardDefine>
+			<CardDefine card_id="4" name="买卖盘"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="8" name="资金流向趋势"></CardDefine>
+			<CardDefine card_id="9" name="资金分布"></CardDefine>
+			<CardDefine card_id="45" name="基本资料"></CardDefine>
+			<CardDefine card_id="47" name="分红派息"></CardDefine>
+			<CardDefine card_id="77" name="拆股并股"></CardDefine>
+			<CardDefine card_id="79" name="持仓明细"></CardDefine>
+			<CardDefine card_id="80" name="投资组合"></CardDefine>
+			<CardDefine card_id="81" name="资产规模"></CardDefine>
+		</SingleElem>
+		<!--日本日经/特殊指数/~/延时 STI-->
+		<SingleElem markettype="25" stocktype="3" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--日本日经/特殊指数/~/实时 STI-->
+		<SingleElem markettype="25" stocktype="3" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--日本日经/指数/~/延时 STI-->
+		<SingleElem markettype="25" stocktype="4" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		</SingleElem>
+		<!--日本日经/指数/~/实时 STI-->
+		<SingleElem markettype="25" stocktype="4" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+		</SingleElem>
+		<!--日本日经/板块/延时 BK7800-->
+		<SingleElem markettype="25" stocktype="5" auth="1">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+		<!--日本日经/板块/LV1 BK7800-->
+		<SingleElem markettype="25" stocktype="5" auth="2">
+			<CardDefine card_id="2" name="K线图表"></CardDefine>
+			<CardDefine card_id="72" name="资金下的K线图表"></CardDefine>
+		    <CardDefine card_id="73" name="异动下的K线图表"></CardDefine>
+			<CardDefine card_id="5" name="迷你交易"></CardDefine>
+			<CardDefine card_id="10" name="成份股"></CardDefine>
+		</SingleElem>
+	</DetailConfig>
+</Root>

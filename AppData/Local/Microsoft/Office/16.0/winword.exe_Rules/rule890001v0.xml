@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<R Id="890001" V="0" DC="SM" EN="Office.Privacy.UnifiedConsent.API.HttpSendCompleted" ATT="0cc923f8e48042f9b5193007cf34d1ae-def86b84-7392-4e7f-8da6-ecea0a375ec4-7160" DCa="PSP" xmlns="">
+  <S>
+    <UTS T="1" Id="4yvor" />
+  </S>
+  <C T="I32" I="0" O="false" N="ResponseCode">
+    <S T="1" F="ResponseCode" />
+  </C>
+  <C T="U8" I="1" O="false" N="Endpoint">
+    <S T="1" F="Endpoint" />
+  </C>
+  <C T="U8" I="2" O="false" N="Method">
+    <S T="1" F="Method" />
+  </C>
+  <T>
+    <S T="1" />
+  </T>
+</R>

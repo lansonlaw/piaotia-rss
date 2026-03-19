@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Root version="20180801"> <!--版本号-->
+<TabFrames>
+	<!--  /******* 注意：缺省字段，或者字段内容为""空，那么就会取代码中初始化写死的值 *******/
+	WndKey					枚举值"WndKey"  窗口Key（左侧tab的item下的TabFrame）
+	Show					该tab项是否显示出来
+	IsSelected				选中项
+	NameIDS					窗口文案IDS
+	IconID					窗口切图ID
+	TextAlign				文案偏移 "HAlign,VAlign"  【HAlign{HAlign_Left = -1,HAlign_Center = 0,HAlign_Right = 1}, VAlign{VAlign_Top = -1,VAlign_Center = 0,VAlign_Bottom = 1};】
+	IconAlign				切图偏移 "文案偏移"
+	TabItemHeight			TabItem项的高度【暂时没有使用】
+	EpsReportID				曝光事件ID
+	ClickReportID			点击事件ID
+	CanPopup 				是否允许弹出独立窗口
+	CanPopupForce 			是否允许弹出独立窗口 强制执行（覆盖 在用户信息中的保存）【暂时没有使用】
+	HaveSoloDetail 			是否有右侧栏窗口
+	ShowSoloDetail			是否显示右侧栏窗口
+	ShowTabCtrl				是否展示tab控件（只是tab标题栏，而非tab下的窗口）
+	
+	PageType				枚举值"PageObjType"   窗口类型（TabFrame中打开的tab的item下 打开的Page即IPageObj）
+	PageKey					枚举值"PageKey"   窗口Key（TabFrame中打开的tab的item下 打开的Page即IPageObj）
+	IndependentProcessWnd	该窗口是否以独立进程内嵌的形式打开
+	-->
+
+	<!--我的-->
+	<TabFrame WndKey="202011" Show="1" IsSelected="0" NameIDS="149718" IconID="112061" EpsReportID="200018" ClickReportID="" CanPopup="0" HaveSoloDetail="1" ShowSoloDetail="1"><!-- ShowTabCtrl="0"-->
+		<Tab>
+			<TabItem PageKey="211" PageObjType="211" Show="1" IsSelected="1" NameIDS="148151" IconID="116702" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--我的-->
+		</Tab>
+	</TabFrame>
+	
+	<!--个股-->
+	<TabFrame WndKey="202021" Show="1" IsSelected="0" NameIDS="148042" IconID="112063" EpsReportID="200015" ClickReportID="" CanPopup="1" HaveSoloDetail="0" ShowSoloDetail=""><!-- ShowTabCtrl="0"-->
+		<Tab>
+			<TabItem PageKey="401" PageObjType="651" Show="1" IsSelected="1" NameIDS="148133" IconID="116713" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--个股详情-->
+		</Tab>
+	</TabFrame>
+	
+	<!--行情-->
+	<TabFrame WndKey="202025" Show="1" IsSelected="1" NameIDS="148043" IconID="112064" EpsReportID="200022" ClickReportID="" CanPopup="1" HaveSoloDetail="1" ShowSoloDetail="1">
+		<Tab>
+			<TabItem PageKey="201" PageObjType="611" Show="1" IsSelected="1" NameIDS="152009" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="10563" ClickReportID=""></TabItem><!--自选股-->
+			<TabItem PageKey="501" PageObjType="661" Show="1" IsSelected="0" NameIDS="155598" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="200023" ClickReportID=""></TabItem><!--港股-->
+			<TabItem PageKey="503" PageObjType="663" Show="1" IsSelected="0" NameIDS="155597" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="200026" ClickReportID=""></TabItem><!--美股-->
+			<TabItem PageKey="502" PageObjType="662" Show="1" IsSelected="0" NameIDS="153915" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="200025" ClickReportID=""></TabItem><!--沪深-->
+			<TabItem PageKey="523" PageObjType="673" Show="1" IsSelected="0" NameIDS="152871" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="19599" ClickReportID=""></TabItem><!--沪深港通-->
+			<TabItem PageKey="529" PageObjType="679" Show="1" IsSelected="0" NameIDS="154297" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="0" ClickReportID=""></TabItem><!--新加坡-->
+			<TabItem PageKey="536" PageObjType="687" Show="1" IsSelected="0" NameIDS="232136" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="0" ClickReportID=""></TabItem><!--马来西亚-->
+			<TabItem PageKey="535" PageObjType="686" Show="1" IsSelected="0" NameIDS="214563" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="0" ClickReportID=""></TabItem><!--日本-->
+			<TabItem PageKey="532" PageObjType="683" Show="1" IsSelected="0" NameIDS="154760" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="0" ClickReportID=""></TabItem><!--加拿大-->
+			<TabItem PageKey="533" PageObjType="684" Show="1" IsSelected="0" NameIDS="154761" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="0" ClickReportID=""></TabItem><!--澳洲-->
+			<TabItem PageKey="526" PageObjType="676" Show="1" IsSelected="0" NameIDS="154165" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="20556" ClickReportID=""></TabItem><!--期货-->
+			<TabItem PageKey="923" PageObjType="744" Show="1" IsSelected="0" NameIDS="154271" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="19741" ClickReportID=""></TabItem><!--窝轮牛熊-->
+			<TabItem PageKey="528" PageObjType="678" Show="1" IsSelected="0" NameIDS="154270" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="19741" ClickReportID=""></TabItem><!--ETF-->
+			<TabItem PageKey="511" PageObjType="666" Show="1" IsSelected="0" NameIDS="150736" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="200027" ClickReportID=""></TabItem><!--环球指数-->
+			<TabItem PageKey="512" PageObjType="667" Show="1" IsSelected="0" NameIDS="152679" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="200036" ClickReportID=""></TabItem><!--外汇-->
+            <TabItem PageKey="530" PageObjType="680" Show="1" IsSelected="0" NameIDS="154561" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="0" ClickReportID=""></TabItem><!--数字货币-->
+			<TabItem PageKey="534" PageObjType="685" Show="1" IsSelected="0" NameIDS="155596" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="0" ClickReportID=""></TabItem><!--基金-->
+			<TabItem PageKey="531" PageObjType="682" Show="1" IsSelected="0" NameIDS="154639" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="0" ClickReportID=""></TabItem><!--债券-->
+		</Tab>
+	</TabFrame>
+	
+	<!--期权-->
+	<TabFrame WndKey="202130" Show="1" IsSelected="0" NameIDS="154269" IconID="112076" EpsReportID="" ClickReportID="" CanPopup="1" HaveSoloDetail="1" ShowSoloDetail="1">
+		<Tab>
+			<TabItem PageKey="941" PageObjType="630" Show="1" IsSelected="1" NameIDS="183403" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--期权链-->
+			<TabItem PageKey="942" PageObjType="631" Show="1" IsSelected="0" NameIDS="183531" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--期权异动-->
+			<TabItem PageKey="943" PageObjType="632" Show="1" IsSelected="0" NameIDS="183510" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--期权排行-->
+			<TabItem PageKey="944" PageObjType="633" Show="1" IsSelected="0" NameIDS="183444" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--期权分析-->
+		</Tab>
+	</TabFrame>
+	
+	<!--机会-->
+	<TabFrame WndKey="202101" Show="1" IsSelected="0" NameIDS="148053" IconID="112072" EpsReportID="13260" ClickReportID="13242" CanPopup="1" HaveSoloDetail="1" ShowSoloDetail="1"><!-- ShowTabCtrl="1"-->
+		<Tab>
+			<TabItem PageKey="721" PageObjType="621" Show="1" IsSelected="1" NameIDS="148124" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="10749" ClickReportID=""></TabItem><!--市场热点-->
+			<TabItem PageKey="723" PageObjType="623" Show="1" IsSelected="0" NameIDS="151902" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="10749" ClickReportID=""></TabItem><!--策略精选-->
+			<TabItem PageKey="722" PageObjType="681" Show="1" IsSelected="0" NameIDS="151901" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="10749" ClickReportID=""></TabItem><!--条件选股-->
+			<TabItem PageKey="725" PageObjType="625" Show="1" IsSelected="0" NameIDS="189628" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--机构持仓-->
+			<TabItem PageKey="726" PageObjType="626" Show="1" IsSelected="0" NameIDS="211007" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--股东增减持-->
+            <TabItem PageKey="931" PageObjType="742" Show="1" IsSelected="0" NameIDS="154137" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="19741" ClickReportID=""></TabItem><!--经纪商持股-->
+			<TabItem PageKey="922" PageObjType="743" Show="1" IsSelected="0" NameIDS="148168" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="13266" ClickReportID=""></TabItem><!--新股数据-->
+			<TabItem PageKey="920" PageObjType="740" Show="1" IsSelected="0" NameIDS="182974" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="13263" ClickReportID=""></TabItem><!--公告精选-->
+			<TabItem PageKey="921" PageObjType="741" Show="1" IsSelected="0" NameIDS="148167" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="14010" ClickReportID=""></TabItem><!--分红派息-->
+			<TabItem PageKey="724" PageObjType="624" Show="1" IsSelected="0" NameIDS="154724" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--期货分析-->
+		</Tab>
+	</TabFrame>
+	
+	<!--组合-->
+	<TabFrame WndKey="202111" Show="1" IsSelected="0" NameIDS="154520" IconID="112073" EpsReportID="20798" ClickReportID="" CanPopup="1" HaveSoloDetail="0" ShowSoloDetail=""><!-- ShowTabCtrl="0"-->
+		<Tab>
+			<TabItem PageKey="751" PageObjType="641" Show="1" IsSelected="1" NameIDS="154520" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--我的-->
+		</Tab>
+	</TabFrame>
+	
+	<!--交易-->
+	<TabFrame WndKey="202051" Show="1" IsSelected="0" NameIDS="151032" IconID="112067" EpsReportID="200034" ClickReportID="" CanPopup="0" HaveSoloDetail="0" ShowSoloDetail=""><!-- ShowTabCtrl="1"-->
+		<Tab>
+			<TabItem PageKey="811" PageObjType="302" Show="1" IsSelected="1" NameIDS="148079" IconID="116700" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--面板HomePage-->
+		</Tab>
+	</TabFrame>
+	
+	<!--仿真-->
+	
+	<!--资讯-->
+	<TabFrame WndKey="202061" Show="1" IsSelected="0" NameIDS="155600" IconID="112068" EpsReportID="200007" ClickReportID="" CanPopup="1" HaveSoloDetail="0" ShowSoloDetail="0"><!-- ShowTabCtrl="1"-->
+		<Tab>
+			<TabItem PageKey="911" PageObjType="731" Show="1" IsSelected="1" NameIDS="155588" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="400038" ClickReportID=""></TabItem><!--要闻-->
+			<TabItem PageKey="912" PageObjType="732" Show="1" IsSelected="0" NameIDS="183630" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="400040" ClickReportID=""></TabItem><!--快讯-->
+            <TabItem PageKey="917" PageObjType="737" Show="1" IsSelected="0" NameIDS="155590" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="400041" ClickReportID=""></TabItem><!--日历-->
+			<TabItem PageKey="916" PageObjType="736" Show="1" IsSelected="0" NameIDS="155591" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="400039" ClickReportID=""></TabItem><!--自选-->
+			<TabItem PageKey="924" PageObjType="745" Show="1" IsSelected="0" NameIDS="155592" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="16103" ClickReportID=""></TabItem><!--专题-->
+			<TabItem PageKey="915" PageObjType="735" Show="1" IsSelected="0" NameIDS="155601" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="400044" ClickReportID=""></TabItem><!--推送-->
+            <TabItem PageKey="925" PageObjType="746" Show="1" IsSelected="0" NameIDS="155877" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--专栏-->
+			<TabItem PageKey="926" PageObjType="747" Show="1" IsSelected="0" NameIDS="155595" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--新股-->
+            <TabItem PageKey="927" PageObjType="748" Show="1" IsSelected="0" NameIDS="155596" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--基金-->
+			<TabItem PageKey="928" PageObjType="749" Show="1" IsSelected="0" NameIDS="155597" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--美股-->
+			<TabItem PageKey="929" PageObjType="750" Show="1" IsSelected="0" NameIDS="155598" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--港股-->
+			<TabItem PageKey="930" PageObjType="751" Show="1" IsSelected="0" NameIDS="155599" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--异动-->
+		</Tab>
+	</TabFrame>
+	
+	<!--消息-->
+	<TabFrame WndKey="202031" Show="1" IsSelected="0" NameIDS="148297" IconID="112062" EpsReportID="200033" ClickReportID="" CanPopup="1" HaveSoloDetail="1" ShowSoloDetail="1"><!-- ShowTabCtrl="0"-->
+		<Tab>
+			<TabItem PageKey="601" PageObjType="721" Show="1" IsSelected="1" NameIDS="148297" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="" ClickReportID=""></TabItem><!--聊天-->
+		</Tab>
+	</TabFrame>
+	
+	<!--牛牛圈-->
+	<TabFrame WndKey="202071" Show="1" IsSelected="0" NameIDS="155893" IconID="112069" EpsReportID="200035" ClickReportID="" CanPopup="0" HaveSoloDetail="0" ShowSoloDetail="" PopupIndependentWnd="1"><!-- ShowTabCtrl="1"-->
+		<Tab>
+			<TabItem PageKey="605" PageObjType="725" Show="1" IsSelected="1" NameIDS="148164" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="12939" ClickReportID=""></TabItem><!--牛牛圈-->
+			<TabItem PageKey="918" PageObjType="738" Show="1" IsSelected="0" NameIDS="148162" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="400045" ClickReportID=""></TabItem><!--大学-->
+			<TabItem PageKey="608" PageObjType="727" Show="1" IsSelected="0" NameIDS="155878" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="10986" ClickReportID=""></TabItem><!--直播-->
+		</Tab>
+	</TabFrame>
+		<!--模拟交易-->
+	<TabFrame WndKey="202120" Show="1" IsSelected="0" NameIDS="150118" IconID="112074" EpsReportID="200036" ClickReportID="" CanPopup="0" HaveSoloDetail="0" ShowSoloDetail="" PopupIndependentWnd="1"><!-- ShowTabCtrl="1"-->
+		<Tab>
+		</Tab>
+	</TabFrame>
+	<!--量化功能-->
+	<TabFrame WndKey="202140" Show="1" IsSelected="0" NameIDS="188607" IconID="112075" EpsReportID="0" ClickReportID="" CanPopup="0" HaveSoloDetail="0" ShowSoloDetail="0" ShowTabCtrl="0" PopupIndependentWnd="0" IndependentProcessWnd="1">
+		<Tab>
+			<TabItem PageKey="940" PageObjType="1000" Show="1" IsSelected="1" NameIDS="188607" IconID="" TextAlign="0,0" IconAlign="0,0" EpsReportID="0" ClickReportID=""></TabItem><!--量化-->
+		</Tab>
+	</TabFrame>
+</TabFrames>
+</Root>

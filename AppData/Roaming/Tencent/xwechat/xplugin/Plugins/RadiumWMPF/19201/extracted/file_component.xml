@@ -1,0 +1,50 @@
+<file_component checkvalue="EAD58C59FE8F6550FB05F138B4D980A8" signature="MGUCMQCypHl4PcEkusZZAW51g92jMFxuPTZ62a7Hn7kJIlPuSH+ezE1cTzfzCqUo6Jxz8G4CMAx0pK8Bqv4nY8bff0H4EmZApE9/YEHgKZNfEhREvdkk6rxRD7CgdkrjU1Fvs8dJLg==">
+	<filters>
+		<filter appClientId="UniWeChatWin" appClientVerMin="0xF2540001" sdkMin="240401" runtimeAbis="x64" deviceAbis="x64" version="19201" /> 
+	</filters>
+	<depsPlugin name="XEditor" pluginMin="21000" />
+	<subPlugins>
+		<subPlugin name="WMPFDrm" pluginMin="1002" />
+		<subPlugin name="XFilesOfficeReader" pluginMin="6000" />
+		<subPlugin name="PcYybSdk" pluginMin="3000" />
+	</subPlugins>
+	<file md5="6a384ce7b2a9174c841849cb032f2863" length="3706416">host\wmpf_host_export_x64.dll</file>
+	<file md5="f05ce56378d69e8894e33bba01deeeee" length="7707760">runtime\AndrowsInstaller.exe</file>
+	<file md5="1522207ee9c93302d10a748fe11946a0" length="192176">runtime\ComponentVerification.dll</file>
+	<file md5="26f2f54eb6002578524d411bc5c85c40" length="1023072">runtime\ConfSdk.dll</file>
+	<file md5="58b825ee07c40b7e8a9ce930ff212e04" length="4691496">runtime\d3dcompiler_47.dll</file>
+	<file md5="e85bf45292973936f9076610f030753b" length="25782312">runtime\dxcompiler.dll</file>
+	<file md5="26dc204ca90a8c2f17c7dfdb3a229a20" length="1519296">runtime\dxil.dll</file>
+	<file md5="17a27e9d90f7ce66cf76230a7fb9ed50" length="642168">runtime\env_detect.exe</file>
+	<file md5="392dcfdc4b59ea1203f61471ff7d55c1" length="2968624">runtime\ffmpeg.dll</file>
+	<file md5="d73657de45567d890fccf92f1f968003" length="210117168">runtime\flue.dll</file>
+	<file md5="08096770ed3f7020e3214762629daee9" length="10464144">runtime\icudtl.dat</file>
+	<file md5="abed19922344b8963c62b8e5e1c84dd3" length="9988648">runtime\ilink2.dll</file>
+	<file md5="c6240bc07adf3b4a5d3b4c92483814ba" length="1365784">runtime\libamssdk.dll</file>
+	<file md5="285df9c027143948847ab18001b1458a" length="500784">runtime\libEGL.dll</file>
+	<file md5="958d2ca4da581df33d6cc9da5057613f" length="7976488">runtime\libGLESv2.dll</file>
+	<file md5="8c0a43b38a647975c07a1df72f811d4c" length="16258144">runtime\liteav.dll</file>
+	<file md5="175197cad3ebad32711bbf22853d1182" length="2883240">runtime\liteav_nonlinear_extension.dll</file>
+	<file md5="b9588e6c5585bbfe8697f308f7026751" length="192168">runtime\liteav_screen.dll</file>
+	<file md5="20837dbe45bf087963ec90151637d5de" length="2769968">runtime\MSPSDK.dll</file>
+	<file md5="bb99d239f6c9c672bb6e145b13a3381c" length="5793912">runtime\pcyyb_sdk_dll.dll</file>
+	<file md5="7c2907225ebd6a785867c077ea15ebb6" length="823928">runtime\qimei.dll</file>
+	<file md5="8524288a14b5ba51844c6df6ed29a023" length="320614">runtime\snapshot_blob.bin</file>
+	<file md5="4691ec138cf824fea54e78a72e27afb7" length="6838880">runtime\txffmpeg.dll</file>
+	<file md5="b82592ef3c86a73360f53e91a3e1499d" length="138848">runtime\txsoundtouch.dll</file>
+	<file md5="dba7622bddee21e9a83d1a4bd1de1c3e" length="694429">runtime\v8_context_snapshot.bin</file>
+	<file md5="c01bf5e16a6672ad6e1ea5286f56f2e2" length="5330472">runtime\vk_swiftshader.dll</file>
+	<file md5="8642dd3a87e2de6e991fae08458e302b" length="106">runtime\vk_swiftshader_icd.json</file>
+	<file md5="5a3851d218f9b6495a73f7364eebe5ec" length="18308704">runtime\VoipEngine.dll</file>
+	<file md5="c8f71336c1b97480867a96c57bfdc37d" length="889896">runtime\vulkan-1.dll</file>
+	<file md5="b6b85bab92653f83a69b10cb95c91d44" length="1807920">runtime\WeChatAppEx.exe</file>
+	<file md5="f0bf2c688d8d8efc4f4662149c06ddcd" length="286503">runtime\wmpf_100_percent.pak</file>
+	<file md5="4520c6dda6fb1eeba636989040b68034" length="475798">runtime\wmpf_200_percent.pak</file>
+	<file md5="0eb9023889966fafc4cd7739828d7f50" length="23147250">runtime\wmpf_resources.pak</file>
+	<file md5="f13b9cec17c477d08fbc937738178d29" length="2791984">runtime\WxgameDaemon.exe</file>
+	<file md5="faaf6d87cdf1d45a7892aba2a2049290" length="3955248">runtime\wxgame_client.dll</file>
+	<file md5="b3cb22ce733e3a952df15b9f158d81a4" length="1283624">runtime\xweb_elf.dll</file>
+	<file md5="a51398be34502144c73c11a041234d9f" length="227808">runtime\locales\en-US.pak</file>
+	<file md5="36b9e1b2b0fde539f688e1a5492d04c3" length="228057">runtime\locales\zh-CN.pak</file>
+	<file md5="a8930103039b5a354ba02857cad75e26" length="228741">runtime\locales\zh-TW.pak</file>
+</file_component>

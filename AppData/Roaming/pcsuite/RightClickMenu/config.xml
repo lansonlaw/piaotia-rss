@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<root>
+  <menu text="使用vivo办公套件发送到手机/平板" name="initmenu" icon="C:\Program Files (x86)\pcsuite\tjicon.png">
+    <item text="连接设备" name="default" path="C:\Program Files (x86)\pcsuite\pcsuite.exe" arguments="--target=/home" workpath="C:\Program Files (x86)\pcsuite\pcsuite.exe"/>
+  </menu>
+</root>

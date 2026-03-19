@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<R Id="170022" V="2" DC="SM" EN="Office.Graphics.GVisInkLoad" ATT="cfcfdb91c68c4329bb8b7cb7babb3cf7-e082c2f2-ef1d-427a-ac4d-b0b700afe7a7-7655" S="1" DCa="PSU" xmlns="">
+  <S>
+    <UTS T="1" Id="b8ipj" A="anui5" />
+    <A T="2" E="TelemetryShutdown" />
+  </S>
+  <C T="B" I="0" O="false" N="ContainsInkStrokes">
+    <O T="COALESCE">
+      <L>
+        <O T="EQ">
+          <L>
+            <U T="EqualsNull">
+              <S T="1" F="TimeStamp100ns" />
+            </U>
+          </L>
+          <R>
+            <V V="false" T="B" />
+          </R>
+        </O>
+      </L>
+      <R>
+        <V V="false" T="B" />
+      </R>
+    </O>
+  </C>
+  <T>
+    <S T="1" />
+    <S T="2" />
+  </T>
+</R>

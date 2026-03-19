@@ -1,0 +1,556 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Root> 
+	<Columns>
+		<!--基本行情字段 1-1000-->						
+		<Column ctrl_id="1" name="代码" type="基础数据" defwidth="80" stringid="236419"></Column>				
+		<Column ctrl_id="2" name="名称" type="基础数据" defwidth="160" stringid="236418"></Column>				
+		<Column ctrl_id="3" name="最新价" type="基础数据" defwidth="84" stringid="236420"></Column>				
+		<Column ctrl_id="4" name="买入价" type="基础数据" defwidth="84" stringid="236433"></Column>				
+		<Column ctrl_id="5" name="卖出价" type="基础数据" defwidth="84" stringid="236434"></Column>				
+		<Column ctrl_id="6" name="涨跌幅" type="基础数据" defwidth="80" stringid="236422"></Column>				
+		<Column ctrl_id="7" name="涨跌额" type="基础数据" defwidth="88" stringid="236421"></Column>				
+		<Column ctrl_id="8" name="成交额" type="基础数据" defwidth="84" stringid="236280"></Column>				
+		<Column ctrl_id="9" name="成交量" type="基础数据" defwidth="84" stringid="236279"></Column>				
+		<Column ctrl_id="10" name="最高" type="基础数据" defwidth="84" stringid="236263"></Column>				
+		<Column ctrl_id="11" name="最低" type="基础数据" defwidth="84" stringid="236271"></Column>				
+		<Column ctrl_id="12" name="开盘" type="基础数据" defwidth="84" stringid="236264"></Column>				
+		<Column ctrl_id="13" name="昨收" type="基础数据" defwidth="84" stringid="236272"></Column>				
+		<Column ctrl_id="14" name="序号" type="基础数据" defwidth="60" stringid="236417"></Column>
+								
+		<!--板块字段 1001-2000-->						
+		<Column ctrl_id="1001" name="买量" type="基础数据" defwidth="84" stringid="236435"></Column>				
+		<Column ctrl_id="1002" name="卖量" type="基础数据" defwidth="84"  stringid="236436"></Column>				
+		<Column ctrl_id="1003" name="涨跌速率" type="基础数据" defwidth="88" stringid="236438"></Column>				
+		<Column ctrl_id="1004" name="市盈率" type="基础数据" defwidth="88" stringid="244957"></Column>				
+		<Column ctrl_id="1005" name="市值" type="股本数据" defwidth="88" stringid="236281"></Column>				
+		<Column ctrl_id="1006" name="换手率" type="基础数据" defwidth="88" stringid="236265"></Column>				
+		<Column ctrl_id="1007" name="量比" type="基础数据" defwidth="64" stringid="236440"></Column>				
+		<Column ctrl_id="1008" name="委比" type="基础数据" defwidth="72" stringid="236441"></Column>				
+		<Column ctrl_id="1009" name="振幅" type="基础数据" defwidth="68" stringid="236439"></Column>				
+		<Column ctrl_id="1010" name="融券保证金率" type="基础数据" stringid=""></Column>				
+		<Column ctrl_id="1011" name="持股数" type="基础数据" defwidth="80" stringid="161601"></Column>
+		<Column ctrl_id="1012" name="持股比例" type="基础数据" defwidth="80" stringid="161519"></Column>
+		<Column ctrl_id="1013" name="5日涨跌幅" type="区间涨跌幅" defwidth="88" stringid="236448"></Column>				
+		<Column ctrl_id="1014" name="10日涨跌幅" type="区间涨跌幅" defwidth="88" stringid="236449"></Column>				
+		<Column ctrl_id="1015" name="20日涨跌幅" type="区间涨跌幅" defwidth="88" stringid="236450"></Column>				
+		<Column ctrl_id="1016" name="60日涨跌幅" type="区间涨跌幅" defwidth="88" stringid="236451"></Column>				
+		<Column ctrl_id="1017" name="120日涨跌幅" type="区间涨跌幅" defwidth="88" stringid="236452"></Column>				
+		<Column ctrl_id="1018" name="250日涨跌幅" type="区间涨跌幅" defwidth="88" stringid="236453"></Column>				
+		<Column ctrl_id="1019" name="年涨跌幅" type="区间涨跌幅" defwidth="88" stringid="236454"></Column>				
+		<Column ctrl_id="1020" name="近三年涨跌幅" type="基础数据" defwidth="88" stringid=""></Column>				
+		<Column ctrl_id="1021" name="TTM市盈率" type="基础数据" defwidth="88" stringid="236273"></Column>				
+		<Column ctrl_id="1022" name="静态市盈率" type="基础数据" defwidth="88" stringid="236274"></Column>				
+		<Column ctrl_id="1023" name="贡献" type="基础数据" defwidth="80" stringid="278654"></Column>				
+		<Column ctrl_id="1024" name="5分钟涨跌幅" type="区间涨跌幅" defwidth="88" stringid="241851"></Column>				
+		<Column ctrl_id="1025" name="流通值" type="股本数据" defwidth="90" stringid="236283"></Column>				
+		<Column ctrl_id="1026" name="总股本" type="股本数据" defwidth="90" stringid="236282"></Column>				
+		<Column ctrl_id="1027" name="流通股" type="股本数据" defwidth="90" stringid="236284"></Column>				
+		<Column ctrl_id="1028" name="股息率TTM" type="基础数据" defwidth="100" stringid="236277"></Column>				
+		<Column ctrl_id="1029" name="股息率LFY" type="基础数据" defwidth="100" stringid="236310"></Column>				
+		<Column ctrl_id="1030" name="大市成交_认股证总额" type="基础数据" defwidth="116" stringid=""></Column>				
+		<Column ctrl_id="1031" name="大市成交_认购总额" type="基础数据" defwidth="116" stringid=""></Column>				
+		<Column ctrl_id="1032" name="所属行业" type="基础数据" stringid="236442"></Column>				
+		<Column ctrl_id="1033" name="净买卖股数" type="基础数据" stringid=""></Column>				
+		<Column ctrl_id="1034" name="资金净流向" type="基础数据" stringid=""></Column>				
+		<Column ctrl_id="1035" name="买入金额" type="基础数据" stringid=""></Column>				
+		<Column ctrl_id="1036" name="卖出金额" type="基础数据" stringid=""></Column>				
+		<Column ctrl_id="1037" name="买卖总额" type="基础数据" stringid=""></Column>				
+		<Column ctrl_id="1038" name="市净率" type="基础数据" defwidth="88" stringid="236275"></Column>				
+		<Column ctrl_id="1039" name="月初至今涨跌幅" type="基础数据" defwidth="88" stringid=""></Column>				
+		<Column ctrl_id="1040" name="权重" type="基础数据" defwidth="80" stringid="278655"></Column>				
+		<Column ctrl_id="1041" name="资产规模" type="基础数据" defwidth="88" stringid="236312"></Column>				
+		<Column ctrl_id="1042" name="费用占比" type="基础数据" defwidth="88" stringid=""></Column>				
+		<Column ctrl_id="1043" name="DLC货币" type="基础数据" defwidth="90" stringid=""></Column>				
+		<Column ctrl_id="1044" name="DLC到期日" type="基础数据" defwidth="90" stringid=""></Column>				
+		<Column ctrl_id="1045" name="板块最后交易日" type="基础数据" defwidth="100" stringid=""></Column>
+		<Column ctrl_id="1048" name="杠杆" type="基础数据" defwidth="96" stringid="240498"></Column>
+		<Column ctrl_id="1049" name="板块股息TTM" type="基础数据" defwidth="90" stringid="279982"></Column>				
+		<Column ctrl_id="1050" name="股息LFY" type="基础数据" defwidth="120" stringid="253418"></Column>	
+		<Column ctrl_id="1051" name="派息频率" type="基础数据" defwidth="134" stringid="271110"></Column>				
+		<Column ctrl_id="1052" name="连续增长" type="基础数据" defwidth="140" stringid="271299"></Column>				
+		<Column ctrl_id="1053" name="股息增长率" type="基础数据" defwidth="134" stringid="271834"></Column>
+		<Column ctrl_id="1054" name="近5年平均股息率" type="基础数据" defwidth="134" stringid="271300"></Column>
+		<Column ctrl_id="1055" name="持仓额" type="基础数据" defwidth="96" stringid="168353"></Column>
+		<Column ctrl_id="1056" name="相关权重" type="基础数据" defwidth="96" stringid="278655"></Column>
+		
+		<!--融资融券字段 2001-3000-->						
+		<Column ctrl_id="2001" name="支持融资" type="融资融券" stringid=""></Column>				
+		<Column ctrl_id="2002" name="融资抵押率" type="融资融券" stringid=""></Column>				
+		<Column ctrl_id="2003" name="支持卖空" type="融资融券" stringid=""></Column>				
+		<Column ctrl_id="2004" name="卖空参考利率" type="融资融券" defwidth="100" stringid=""></Column>				
+		<Column ctrl_id="2005" name="融资保证金率" type="融资融券" defwidth="96" stringid=""></Column>				
+								
+								
+		<!--新股字段 3001-4000-->						
+		<Column ctrl_id="3001" name="发行价" type="新股数据" defwidth="80" stringid="260560"></Column>
+		<Column ctrl_id="3002" name="预计发行量" type="新股数据" defwidth="88" stringid="260567"></Column>
+		<Column ctrl_id="3003" name="发行量" type="新股数据" defwidth="80" stringid="261422"></Column>
+		<Column ctrl_id="3004" name="发行市盈率" type="新股数据" defwidth="80" stringid=""></Column>
+		<Column ctrl_id="3005" name="每手股数" type="新股数据" defwidth="96" stringid="260561"></Column>
+		<Column ctrl_id="3006" name="入场费" type="新股数据" defwidth="88" stringid="260562"></Column>
+		<Column ctrl_id="3007" name="招股书链接" type="新股数据" defwidth="80" stringid="260563"></Column>
+		<Column ctrl_id="3008" name="中签缴款日期" type="新股数据" defwidth="80" stringid="260564"></Column>
+		<Column ctrl_id="3009" name="上市日"  type="新股数据" defwidth="80" stringid="260566"></Column>
+		<Column ctrl_id="3010" name="暗盘时间" type="新股数据" defwidth="80" stringid="260565"></Column>
+		<Column ctrl_id="3011" name="暗盘涨跌额" type="新股数据" defwidth="80" stringid="260572"></Column>
+		<Column ctrl_id="3012" name="暗盘涨跌幅" type="新股数据" defwidth="96 " stringid="260573"></Column>
+		<Column ctrl_id="3013" name="首日涨幅" type="新股数据" defwidth="96" stringid="260571"></Column>
+		<Column ctrl_id="3014" name="首日实际涨幅" type="新股数据" defwidth="80" stringid=""></Column>
+		<Column ctrl_id="3015" name="累计涨幅" type="新股数据" defwidth="80" stringid="260574"></Column>
+		<Column ctrl_id="3016" name="连涨天数" type="新股数据" defwidth="120" stringid="260580"></Column>
+
+								
+		<!-- 期权字段 4001-5000-->
+		<Column ctrl_id="4001" name="行权价" type="基础数据" defwidth="160" stringid=""></Column>
+		<Column ctrl_id="4002" name="期权买入价" type="基础数据" defwidth="72" stringid="235974"></Column>
+		<Column ctrl_id="4003" name="期权卖出价" type="基础数据" defwidth="72" stringid="235975"></Column>
+		<Column ctrl_id="4004" name="期权中间价" type="基础数据" defwidth="72" stringid="235976"></Column>
+		<Column ctrl_id="4005" name="期权最新价" type="基础数据" defwidth="72" stringid="235977"></Column>
+		<Column ctrl_id="4006" name="期权涨跌额" type="基础数据" defwidth="72" stringid="235978"></Column>
+		<Column ctrl_id="4007" name="期权涨跌幅" type="基础数据" defwidth="72" stringid="235979"></Column>
+		<Column ctrl_id="4008" name="期权买量" type="基础数据" defwidth="72" stringid="235980"></Column>
+		<Column ctrl_id="4009" name="期权卖量" type="基础数据" defwidth="72" stringid="235981"></Column>
+		<Column ctrl_id="4010" name="期权成交量" type="基础数据" defwidth="72" stringid="235982"></Column>
+		<Column ctrl_id="4011" name="期权成交额" type="基础数据" defwidth="72" stringid="235983"></Column>
+		<Column ctrl_id="4012" name="期权未平仓数" type="基础数据" defwidth="72" stringid="235984"></Column>
+		<Column ctrl_id="4013" name="期权最高" type="基础数据" defwidth="72" stringid="235985"></Column>
+		<Column ctrl_id="4014" name="期权最低" type="基础数据" defwidth="72" stringid="235986"></Column>
+		<Column ctrl_id="4015" name="期权今开" type="基础数据" defwidth="72" stringid="235987"></Column>
+		<Column ctrl_id="4016" name="期权昨收" type="基础数据" defwidth="72" stringid="235988"></Column>
+		<Column ctrl_id="4017" name="期权隐含波动率" type="分析" defwidth="72" stringid="235990"></Column>
+		<Column ctrl_id="4018" name="期权Delta" type="分析" defwidth="72" stringid="235991"></Column>
+		<Column ctrl_id="4019" name="期权Gamma" type="分析" defwidth="72" stringid="235992"></Column>
+		<Column ctrl_id="4020" name="期权Theta" type="分析" defwidth="72" stringid="235993"></Column>
+		<Column ctrl_id="4021" name="期权Vega" type="分析" defwidth="72" stringid="235994"></Column>
+		<Column ctrl_id="4022" name="期权Rho" type="分析" defwidth="72" stringid="235995"></Column>
+		<Column ctrl_id="4023" name="期权内在价值" type="分析" defwidth="72" stringid="235996"></Column>
+		<Column ctrl_id="4024" name="期权时间价值" type="分析" defwidth="72" stringid="235997"></Column>
+		<Column ctrl_id="4025" name="期权溢价" type="分析" defwidth="72" stringid="235998"></Column>
+		<Column ctrl_id="4026" name="期权盈亏平衡点" type="分析" defwidth="72" stringid="235999"></Column>
+		<Column ctrl_id="4027" name="期权到盈亏平衡" type="分析" defwidth="72" stringid="236000"></Column>
+		<Column ctrl_id="4028" name="期权盈利概率" type="分析" defwidth="72" stringid="236001"></Column>
+		<Column ctrl_id="4029" name="期权卖方回报率" type="分析" defwidth="72" stringid="264893"></Column>
+		<Column ctrl_id="4030" name="标记价格" type="基础数据" defwidth="72" stringid="282681" tips_url_id="202011666"></Column>
+								
+		<!-- 期权排行 5001-5016-->
+		<Column ctrl_id="5001" name="期权排行逐笔类型" type="期权" defwidth="90" stringid="236571"></Column>
+		<Column ctrl_id="5002" name="期权排行逐笔时间" type="期权" defwidth="80" stringid="236566"></Column>
+		<Column ctrl_id="5003" name="期权排行成交价" type="期权" defwidth="90" stringid="236568"></Column>
+		<Column ctrl_id="5004" name="期权排行成交量" type="期权" defwidth="84" stringid="236569"></Column>
+		<Column ctrl_id="5005" name="期权排行成交额" type="期权" defwidth="84" stringid="236570"></Column>
+		<Column ctrl_id="5006" name="期权排行标的价格" type="期权" defwidth="110" stringid="236573"></Column>
+		
+		<Column ctrl_id="5007" name="期权排行今日量" type="期权" defwidth="140" stringid="236569"></Column>
+		<Column ctrl_id="5008" name="期权排行今日额" type="期权" defwidth="140" stringid="236570"></Column>
+		<Column ctrl_id="5009" name="期权排行持仓量" type="期权" defwidth="108" stringid="236548"></Column>
+		<Column ctrl_id="5010" name="期权排行增仓量" type="期权" defwidth="108" stringid="236550"></Column>
+		<Column ctrl_id="5011" name="期权排行减仓量" type="期权" defwidth="108" stringid="236551"></Column>
+		<Column ctrl_id="5012" name="期权排行持仓市值" type="期权" defwidth="108" stringid="276545"></Column>
+		<Column ctrl_id="5013" name="期权排行增仓市值" type="期权" defwidth="108" stringid="276546"></Column>
+		<Column ctrl_id="5014" name="期权排行减仓市值" type="期权" defwidth="108" stringid="276547"></Column>
+		<Column ctrl_id="5015" name="期权排行期权名称" type="期权" defwidth="200" stringid="236567"></Column>
+		<Column ctrl_id="5016" name="期权排行中间价" type="期权" defwidth="90" stringid="236574"></Column>
+
+		<!-- 热门标的 5018-5500-->
+		<Column ctrl_id="5018" name="热门标的期权成交量" type="期权" defwidth="130" stringid="236557"></Column>
+		<Column ctrl_id="5019" name="热门标的期权持仓量" type="期权" defwidth="110" stringid="236559"></Column>
+		<Column ctrl_id="5020" name="热门标的隐含波动率" type="期权" defwidth="80" stringid="236561"></Column>
+		<Column ctrl_id="5021" name="热门标的隐含波动率变化率" type="期权" defwidth="80" stringid="236564"></Column>
+		<Column ctrl_id="5022" name="热门标的历史波动率" type="期权" defwidth="80" stringid="236565"></Column>
+		<Column ctrl_id="5023" name="热门标的历史波动率变化率" type="期权" defwidth="80" stringid="252776"></Column>
+		<Column ctrl_id="5024" name="热门标的Put/Call成交量比" type="期权" defwidth="130" stringid="236558"></Column>
+		<Column ctrl_id="5025" name="热门标的Put/Call持仓量比" type="期权" defwidth="110" stringid="236560"></Column>
+		<Column ctrl_id="5026" name="热门标的IV等级" type="期权" defwidth="88" stringid="254253"></Column>
+		<Column ctrl_id="5027" name="热门标的IV百分位数" type="期权" defwidth="88" stringid="254254"></Column>
+		<Column ctrl_id="5028" name="热门标的最新价" type="期权" defwidth="84" stringid="283957"></Column>
+		<Column ctrl_id="5029" name="热门标的市值" type="期权" defwidth="106" stringid="264518"></Column>
+		
+		<!-- 期权左侧栏 5501-5600-->
+		<Column ctrl_id="5501" name="期权左侧栏名称代码" type="期权" defwidth="110" stringid="235862"></Column>
+		<Column ctrl_id="5502" name="期权左侧栏成交量" type="期权" defwidth="110" stringid="235866"></Column>
+		<Column ctrl_id="5503" name="期权左侧栏持仓量" type="期权" defwidth="110" stringid="235863"></Column>
+		<Column ctrl_id="5504" name="期权左侧栏隐含波动率" type="期权" defwidth="110" stringid="236561"></Column>
+		<Column ctrl_id="5505" name="期权左侧栏最新价" type="期权" defwidth="110" stringid="235864"></Column>
+		<Column ctrl_id="5506" name="期权左侧栏涨跌幅" type="期权" defwidth="110" stringid="235865"></Column>
+		
+		<!-- 期权排行新增字段 5601-6000-->
+		<Column ctrl_id="5601" name="期权排行最新价" type="期权" defwidth="84" stringid="283957"></Column>
+		<Column ctrl_id="5602" name="期权排行买量" type="期权" defwidth="84" stringid="236435"></Column>
+		<Column ctrl_id="5603" name="期权排行卖量" type="期权" defwidth="84" stringid="236436"></Column>
+		<Column ctrl_id="5604" name="期权排行隐含波动率" type="期权" defwidth="80" stringid="236561"></Column>
+		<Column ctrl_id="5605" name="期权排行Delta" type="期权" defwidth="80" stringid="265376"></Column>
+		<Column ctrl_id="5606" name="期权排行Gamma" type="期权" defwidth="80" stringid="265377"></Column>
+		<Column ctrl_id="5607" name="期权排行Theta" type="期权" defwidth="80" stringid="265379"></Column>
+		<Column ctrl_id="5608" name="期权排行Vega" type="期权" defwidth="80" stringid="265378"></Column>
+		<Column ctrl_id="5609" name="期权排行Rho" type="期权" defwidth="80" stringid="265380"></Column>
+								
+		<!-- 延迟交易时段字段  6001-7000-->						
+		<Column ctrl_id="6001" name="盘前最新价" type="延迟交易时段" defwidth="84" stringid="236455"></Column>				
+		<Column ctrl_id="6002" name="盘后最新价" type="延迟交易时段" defwidth="84" stringid="236458"></Column>				
+		<Column ctrl_id="6003" name="盘前涨跌幅" type="延迟交易时段" defwidth="80" stringid="236456"></Column>				
+		<Column ctrl_id="6004" name="盘后涨跌幅" type="延迟交易时段" defwidth="80" stringid="236459"></Column>				
+		<Column ctrl_id="6005" name="盘前涨跌额" type="延迟交易时段" defwidth="84" stringid="241866"></Column>				
+		<Column ctrl_id="6006" name="盘后涨跌额" type="延迟交易时段" defwidth="84" stringid="241867"></Column>				
+		<Column ctrl_id="6007" name="盘前振幅" type="延迟交易时段" defwidth="68" stringid="241864"></Column>				
+		<Column ctrl_id="6008" name="盘后振幅" type="延迟交易时段" defwidth="68" stringid="241865"></Column>				
+		<Column ctrl_id="6009" name="盘前成交额" type="延迟交易时段" defwidth="88" stringid="241937"></Column>				
+		<Column ctrl_id="6010" name="盘后成交额" type="延迟交易时段" defwidth="88" stringid="241869"></Column>				
+		<Column ctrl_id="6011" name="盘前成交量" type="延迟交易时段" defwidth="84" stringid="241936"></Column>				
+		<Column ctrl_id="6012" name="盘后成交量" type="延迟交易时段" defwidth="84" stringid="241868"></Column>				
+		<Column ctrl_id="6013" name="夜盘价格" type="延迟交易时段" defwidth="108" stringid="241870"></Column>				
+		<Column ctrl_id="6014" name="夜盘涨跌幅" type="延迟交易时段" defwidth="108" stringid="241871"></Column>				
+		<Column ctrl_id="6015" name="夜盘涨跌额" type="延迟交易时段" defwidth="108" stringid="241872"></Column>				
+		<Column ctrl_id="6016" name="夜盘成交量" type="延迟交易时段" defwidth="96" stringid="241873"></Column>				
+		<Column ctrl_id="6017" name="夜盘成交额" type="延迟交易时段" defwidth="116" stringid="241874"></Column>				
+		<Column ctrl_id="6018" name="夜盘振幅" type="延迟交易时段" defwidth="144" stringid="241875"></Column>				
+								
+		<!-- AH字段 7001-8000-->						
+		<Column ctrl_id="7001" name="关联代码//访问时间" type="AH" stringid=""></Column>				
+		<Column ctrl_id="7002" name="关联最新价" type="AH" stringid=""></Column>				
+		<Column ctrl_id="7003" name="关联涨跌额" type="AH" stringid=""></Column>				
+		<Column ctrl_id="7004" name="关联涨跌幅" type="AH" stringid=""></Column>				
+		<Column ctrl_id="7005" name="关联比对溢价" type="AH" stringid=""></Column>				
+								
+		<!-- 自选字段 8001-9000-->						
+		<Column ctrl_id="8001" name="自选名称代码" type="自选字段" defwidth="96" stringid="241928"></Column>
+		<Column ctrl_id="8002" name="自选价格和涨跌幅" type="自选字段" defwidth="96" stringid="241930"></Column>
+		<Column ctrl_id="8003" name="自选最新价" type="自选字段" defwidth="96" stringid="236420"></Column>
+		<Column ctrl_id="8004" name="自选火花图" type="自选字段" defwidth="96" stringid="241929"></Column>
+		<Column ctrl_id="8005" name="自选涨跌额" type="自选字段" defwidth="96" stringid="236421"></Column>
+		<Column ctrl_id="8006" name="自选涨跌幅" type="自选字段" defwidth="96" stringid="236422"></Column>		
+		<Column ctrl_id="8007" name="自选年涨跌幅" type="自选字段" defwidth="96" stringid="236454"></Column>				
+		<Column ctrl_id="8008" name="自选表格火花图" type="自选字段" defwidth="96" stringid="241929"></Column>							
+		<!--期权标的分类 8100-8199-->
+		<Column ctrl_id="8100" name="标的期权总成交" type="期权标的" defwidth="158" stringid="254249"></Column>				
+		<Column ctrl_id="8101" name="标的期权总持仓" type="期权标的" defwidth="132" stringid="254250"></Column>	
+		<Column ctrl_id="8102" name="标的期权正股IV" type="期权标的" defwidth="90" stringid="254251"></Column>				
+		<Column ctrl_id="8103" name="标的期权正股HV" type="期权标的" defwidth="95" stringid="254252"></Column>
+		<Column ctrl_id="8104" name="标的期权正股IV-HV" type="期权标的" defwidth="117" stringid="266335"></Column>				
+		<Column ctrl_id="8105" name="标的期权IVRank" type="期权标的" defwidth="69" stringid="270124"></Column>				
+		<Column ctrl_id="8106" name="标的期权IVPercentile" type="期权标的" defwidth="113" stringid="270125"></Column>
+		<!-- 指数相关性 8200 - 8299-->
+		<Column ctrl_id="8200" name="道琼斯指数相关性" type="基础数据" defwidth="114" stringid="278139"></Column>
+		<Column ctrl_id="8201" name="纳斯达克100相关性" type="基础数据" defwidth="142" stringid="266337"></Column>
+		<Column ctrl_id="8202" name="标普500相关性" type="基础数据" defwidth="124" stringid="266336"></Column>
+		<Column ctrl_id="8203" name="罗素2000相关性" type="基础数据" defwidth="145" stringid="266338"></Column>
+		<Column ctrl_id="8204" name="费城半导体指数相关性" type="基础数据" defwidth="136" stringid="278128"></Column>
+		<Column ctrl_id="8205" name="VIX指数相关性" type="基础数据" defwidth="106" stringid="278129"></Column>		
+		<Column ctrl_id="8206" name="恒生指数相关性" type="基础数据" defwidth="109" stringid="266520"></Column>				
+		<Column ctrl_id="8207" name="恒生科技指数相关性" type="基础数据" defwidth="133" stringid="266521"></Column>	
+		<Column ctrl_id="8208" name="富时中国50指数相关性" type="基础数据" defwidth="157" stringid="278130"></Column>
+		<Column ctrl_id="8209" name="沪深300相关性" type="基础数据" defwidth="120" stringid="278131"></Column>
+		<Column ctrl_id="8210" name="富时中国A50指数相关性" type="基础数据" defwidth="145" stringid="278132"></Column>
+		<Column ctrl_id="8211" name="日经225相关性" type="基础数据" defwidth="134" stringid="278133"></Column>
+		<Column ctrl_id="8212" name="TOPIX指数相关性" type="基础数据" defwidth="114" stringid="278134"></Column>
+		<Column ctrl_id="8213" name="富时海峡指数相关性" type="基础数据" defwidth="127" stringid="278135"></Column>		
+		<Column ctrl_id="8214" name="大马综合指数相关性" type="基础数据" defwidth="125" stringid="278136"></Column>				
+		<Column ctrl_id="8215" name="TSX相关性" type="基础数据" defwidth="134" stringid="278137"></Column>		
+		<Column ctrl_id="8216" name="ASX200相关性" type="基础数据" defwidth="126" stringid="278138"></Column>
+		<!-- 非期权链期权字段 8300- 8399 -->
+		<Column ctrl_id="8300" name="非期权链行权价" type="期权" defwidth="96" stringid="265371"></Column>			
+		<Column ctrl_id="8301" name="非期权链到期日" type="期权" defwidth="96" stringid="265372"></Column>	
+		<Column ctrl_id="8302" name="非期权链未平仓数" type="期权" defwidth="96" stringid="265373"></Column>			
+		<Column ctrl_id="8303" name="非期权链溢价" type="期权" defwidth="96" stringid="265374"></Column>		
+		<Column ctrl_id="8304" name="非期权链内在价值" type="期权" defwidth="102" stringid="265381"></Column>
+		<Column ctrl_id="8305" name="非期权链时间价值" type="期权" defwidth="102" stringid="265382"></Column>
+		<Column ctrl_id="8307" name="非期权链盈亏平衡点" type="期权" defwidth="92" stringid="265385"></Column>
+		<Column ctrl_id="8308" name="非期权链到盈亏平衡" type="期权" defwidth="112" stringid="163236"></Column>
+		<Column ctrl_id="8309" name="非期权链盈利概率" type="期权" defwidth="102" stringid="265386"></Column>
+		<Column ctrl_id="8310" name="非期权链隐含波动率" type="期权" defwidth="82" stringid="265375"></Column>
+		<Column ctrl_id="8311" name="非期权链Delta" type="期权" defwidth="72" stringid="265376"></Column>
+		<Column ctrl_id="8312" name="非期权链Gamma" type="期权" defwidth="72" stringid="265377"></Column>	
+		<Column ctrl_id="8313" name="非期权链Vega" type="期权" defwidth="72" stringid="265378"></Column>
+		<Column ctrl_id="8314" name="非期权链Theta" type="期权" defwidth="72" stringid="265379"></Column>
+		<Column ctrl_id="8315" name="非期权链Rho" type="期权" defwidth="72" stringid="265380"></Column>
+		<Column ctrl_id="8316" name="非期权链距到期日" type="期权" defwidth="102" stringid="264509"></Column>
+		<Column ctrl_id="8317" name="非期权链杠杆倍数" type="期权" defwidth="102" stringid="265383"></Column>		
+		<Column ctrl_id="8318" name="非期权链有效杠杆" type="期权" defwidth="122" stringid="265384"></Column>				
+		<!-- ADR字段 9001-10000-->						
+		<Column ctrl_id="9001" name="ADR代码" type="ADR" defwidth="84" stringid="241876"></Column>				
+		<Column ctrl_id="9002" name="ADR换算价(HKD)" type="ADR" defwidth="112" stringid="241877"></Column>				
+		<Column ctrl_id="9003" name="较港股升跌" type="ADR" defwidth="88" stringid="241878"></Column>				
+		<Column ctrl_id="9004" name="较港股升跌%" type="ADR" defwidth="88" stringid="241879"></Column>				
+		<Column ctrl_id="9005" name="ADR最新价" type="ADR" defwidth="116" stringid="241880"></Column>				
+		<Column ctrl_id="9006" name="ADR涨跌幅" type="ADR" defwidth="88" stringid="241881"></Column>				
+		<Column ctrl_id="9007" name="ADR成交量" type="ADR" defwidth="88" stringid="241882"></Column>				
+		<Column ctrl_id="9008" name="ADR换股比率" type="ADR" defwidth="88" stringid="241883"></Column>				
+								
+		<!-- 窝轮王字段 10001-11000-->						
+		<Column ctrl_id="10001" name="状态" type="窝轮牛熊" defwidth="56" stringid="239196"></Column>				
+		<Column ctrl_id="10002" name="溢价%" type="窝轮牛熊" defwidth="80" stringid="239197"></Column>				
+		<Column ctrl_id="10003" name="街货量" type="窝轮牛熊" defwidth="80" stringid="236333"></Column>				
+		<Column ctrl_id="10004" name="发行人" type="窝轮牛熊" defwidth="60" stringid="239216"></Column>				
+		<Column ctrl_id="10005" name="上市日期" type="窝轮牛熊" defwidth="100" stringid="239205"></Column>				
+		<Column ctrl_id="10006" name="窝轮行使总成本" type="窝轮牛熊" defwidth="100" stringid=""></Column>				
+		<Column ctrl_id="10007" name="每手" type="基础数据" defwidth="68" stringid="236278"></Column>				
+		<Column ctrl_id="10008" name="窝轮发行量" type="窝轮牛熊" defwidth="68" stringid="239217"></Column>				
+		<Column ctrl_id="10009" name="窝轮发行价" type="窝轮牛熊" defwidth="68" stringid=""></Column>				
+		<Column ctrl_id="10010" name="正股" type="窝轮牛熊" defwidth="148" stringid=""></Column>				
+		<Column ctrl_id="10011" name="大市成交_认沽总额" type="窝轮牛熊" defwidth="116" stringid=""></Column>				
+		<Column ctrl_id="10012" name="大市成交_认购认沽" type="窝轮牛熊" defwidth="136" stringid=""></Column>				
+		<Column ctrl_id="10013" name="大市成交_牛熊总额" type="窝轮牛熊" defwidth="116" stringid=""></Column>				
+		<Column ctrl_id="10014" name="大市成交_牛证总额" type="窝轮牛熊" defwidth="116" stringid=""></Column>				
+		<Column ctrl_id="10015" name="大市成交_熊证总额" type="窝轮牛熊" defwidth="116" stringid=""></Column>				
+		<Column ctrl_id="10016" name="大市成交_牛证熊证" type="窝轮牛熊" defwidth="136" stringid=""></Column>				
+		<Column ctrl_id="10017" name="大市成交_正股成交额" type="窝轮牛熊" defwidth="116" stringid=""></Column>				
+		<Column ctrl_id="10018" name="敏感度" type="窝轮牛熊" defwidth="88" stringid="239198"></Column>				
+		<Column ctrl_id="10019" name="上限价" type="窝轮牛熊" defwidth="72" stringid="239191"></Column>				
+		<Column ctrl_id="10020" name="下限价" type="窝轮牛熊" defwidth="72" stringid="239192"></Column>				
+		<Column ctrl_id="10021" name="有效杠杆" type="窝轮牛熊" defwidth="72" stringid="236306"></Column>
+		<Column ctrl_id="10022" name="对冲值" type="窝轮牛熊" defwidth="72" stringid="239203"></Column>				
+		<Column ctrl_id="10023" name="引申波幅" type="窝轮牛熊" defwidth="76" stringid="236322"></Column>				
+		<Column ctrl_id="10024" name="类型" type="窝轮牛熊" defwidth="48" stringid="236466"></Column>				
+		<Column ctrl_id="10025" name="行使价" type="窝轮牛熊" defwidth="84" stringid="239190"></Column>				
+		<Column ctrl_id="10026" name="打和点" type="窝轮牛熊" defwidth="84" stringid="236334"></Column>				
+		<Column ctrl_id="10027" name="到期日" type="窝轮牛熊" defwidth="100" stringid="236302"></Column>				
+		<Column ctrl_id="10028" name="杠杆比率" type="窝轮牛熊" defwidth="94" stringid="239188"></Column>				
+		<Column ctrl_id="10029" name="价内价外" type="窝轮牛熊" defwidth="82" stringid="236335"></Column>				
+		<Column ctrl_id="10030" name="收回价" type="窝轮牛熊" defwidth="84" stringid="236337"></Column>				
+		<Column ctrl_id="10031" name="正股价距收回价%" type="窝轮牛熊" defwidth="100" stringid="239199"></Column>				
+		<Column ctrl_id="10032" name="换股价" type="窝轮牛熊" defwidth="80" stringid="239213"></Column>				
+		<Column ctrl_id="10033" name="换股比率" type="窝轮牛熊" defwidth="84" stringid="239214"></Column>				
+		<Column ctrl_id="10034" name="街货比%" type="窝轮牛熊" defwidth="84" stringid="236332"></Column>				
+		<Column ctrl_id="10035" name="最后交易日" type="窝轮牛熊" defwidth="100" stringid="236363"></Column>				
+		<Column ctrl_id="10036" name="综合评分" type="窝轮牛熊" defwidth="80" stringid="239201"></Column>				
+					
+		<!-- 期货字段 11001-12000-->								
+		<Column ctrl_id="11019" name="期货到期日" type="期货" defwidth="100" stringid="236302"></Column>				
+		<Column ctrl_id="11020" name="持仓量" type="期货" defwidth="80" stringid="236317"></Column>				
+		<Column ctrl_id="11021" name="日增仓" type="期货" defwidth="80" stringid="236318"></Column>				
+		<Column ctrl_id="11022" name="昨结" type="期货" defwidth="80" stringid="236308"></Column>				
+								
+		<!--智能盯盘字段 12001-13000-->						
+		<Column ctrl_id="12001" name="时间" type="智能盯盘" defwidth="70" stringid=""></Column>				
+		<Column ctrl_id="12002" name="异动类型" type="智能盯盘" defwidth="102" stringid=""></Column>				
+		<Column ctrl_id="12003" name="异动数据" type="智能盯盘" defwidth="119" stringid=""></Column>				
+		<Column ctrl_id="12004" name="异动股票代码" type="智能盯盘" defwidth="65" stringid=""></Column>				
+		<Column ctrl_id="12005" name="异动股票名称" type="智能盯盘" defwidth="95" stringid=""></Column>				
+								
+		<!--策略精选字段 13001-14000-->						
+		<Column ctrl_id="13001" name="入选价" type="策略精选" defwidth="84" stringid=""></Column>				
+		<Column ctrl_id="13002" name="入选日期" type="策略精选" defwidth="95" stringid="153907"></Column>				
+		<Column ctrl_id="13003" name="选出日期" type="策略精选" defwidth="95" stringid=""></Column>				
+		<Column ctrl_id="13004" name="累计涨跌幅" type="策略精选" defwidth="88" stringid="268605"></Column>				
+								
+		<!--债券字段 14001-15000-->						
+		<Column ctrl_id="14001" name="转股溢价率" type="债券" defwidth="110" stringid=""></Column>				
+		<Column ctrl_id="14002" name="纯债溢价率" type="债券" defwidth="110" stringid=""></Column>				
+		<Column ctrl_id="14003" name="回售触发价" type="债券" defwidth="110" stringid="236355"></Column>				
+		<Column ctrl_id="14004" name="强赎触发价" type="债券" defwidth="110" stringid="236356"></Column>				
+		<Column ctrl_id="14005" name="纯债价值" type="债券" defwidth="110" stringid="236348"></Column>				
+		<Column ctrl_id="14006" name="转股价值" type="债券" defwidth="110" stringid="236357"></Column>				
+		<Column ctrl_id="14007" name="到期收益率" type="债券" defwidth="110" stringid="158757"></Column>				
+		<Column ctrl_id="14008" name="债券中间价" type="债券" defwidth="110" stringid="166320"></Column>
+		<Column ctrl_id="14009" name="息票率" type="债券" defwidth="110" stringid="168273"></Column>
+		<Column ctrl_id="14010" name="到期日期" type="债券" defwidth="110" stringid="157042"></Column>
+		<Column ctrl_id="14011" name="剩余年期" type="债券" defwidth="110" stringid="260384"></Column>
+		<Column ctrl_id="14012" name="债券类型" type="债券" defwidth="110" stringid="260381"></Column>
+		<Column ctrl_id="14013" name="风险等级" type="债券" defwidth="110" stringid="260378"></Column>
+		<Column ctrl_id="14014" name="风险所在地" type="债券" defwidth="110" stringid="170064"></Column>
+		<Column ctrl_id="14015" name="交易货币" type="债券" defwidth="110" stringid="168503"></Column>
+		<Column ctrl_id="14016" name="起购金额" type="债券" defwidth="110" stringid="158097"></Column>
+								
+		<!--数字货币字段 15001-16000-->						
+		<Column ctrl_id="15001" name="交易对" type="基础数据" defwidth="110" stringid="260536"></Column>
+		<Column ctrl_id="15002" name="24H成交额" type="基础数据" defwidth="96" stringid="262144"></Column>
+		<Column ctrl_id="15003" name="货币对" type="基础数据" defwidth="96" stringid="262149"></Column>	
+		<Column ctrl_id="15004" name="交易所" type="基础数据" defwidth="160" stringid="260539"></Column>
+		<Column ctrl_id="15005" name="交易所简称" type="基础数据" defwidth="80" stringid="260540"></Column>
+		<Column ctrl_id="15006" name="交易所名称" type="基础数据" defwidth="160" stringid="262150"></Column>
+		<Column ctrl_id="15007" name="24H涨跌幅" type="基础数据" defwidth="96" stringid="262148"></Column>
+								
+		<!--基金字段 16001-17000-->						
+		<Column ctrl_id="16001" name="基金代码" type="基础数据" defwidth="100" stringid="270151"></Column>				
+		<Column ctrl_id="16002" name="基金名称" type="基础数据" defwidth="120" stringid="292268"></Column>				
+		<Column ctrl_id="16003" name="近一月" type="基础数据" defwidth="80" stringid="164782"></Column>				
+		<Column ctrl_id="16004" name="近三月" type="基础数据" defwidth="80" stringid="160725"></Column>				
+		<Column ctrl_id="16005" name="近六月" type="基础数据" defwidth="80" stringid="165709"></Column>				
+		<Column ctrl_id="16006" name="近一年" type="基础数据" defwidth="80" stringid="168497"></Column>				
+		<Column ctrl_id="16007" name="近三年" type="基础数据" defwidth="80" stringid="166665"></Column>				
+		<Column ctrl_id="16008" name="成立至今" type="基础数据" defwidth="104" stringid="156640"></Column>				
+		<Column ctrl_id="16009" name="年初至今" type="基础数据" defwidth="80" stringid="185654"></Column>				
+		<Column ctrl_id="16010" name="季初至今" type="基础数据" defwidth="80" stringid="236377"></Column>			
+		<Column ctrl_id="16011" name="月初至今" type="基础数据" defwidth="80" stringid="236377"></Column>				
+		<Column ctrl_id="16012" name="起购金额" type="基础数据" defwidth="80" stringid="185820"></Column>				
+		<Column ctrl_id="16013" name="货币单位" type="基础数据" defwidth="80" stringid="292269"></Column>				
+		<Column ctrl_id="16014" name="夏普比率" type="基础数据" defwidth="80" stringid="163446"></Column>				
+		<Column ctrl_id="16015" name="年度管理费" type="基础数据" defwidth="80" stringid="165638"></Column>				
+		<Column ctrl_id="16016" name="日均万元收益" type="基础数据" defwidth="80" stringid="236377"></Column>	
+		<Column ctrl_id="16017" name="七日年化" type="基础数据" defwidth="80" stringid="165872"></Column>				
+		<Column ctrl_id="16018" name="单位净值" type="基础数据" defwidth="80" stringid="162603"></Column>			
+								
+		<!--经纪商持股 17001-18000-->						
+		<Column ctrl_id="17001" name="经纪商名称" type="经纪商持股" defwidth="90" stringid=""></Column>				
+		<Column ctrl_id="17002" name="持股市值变化" type="经纪商持股" defwidth="90" stringid=""></Column>				
+		<Column ctrl_id="17003" name="持股量变化" type="经纪商持股" defwidth="90" stringid=""></Column>				
+		<Column ctrl_id="17004" name="持股分布代码" type="经纪商持股" defwidth="90" stringid=""></Column>				
+		<Column ctrl_id="17005" name="持股分布名称" type="经纪商持股" defwidth="90" stringid=""></Column>				
+		<Column ctrl_id="17006" name="近一日持股变化" type="经纪商持股" defwidth="90" stringid=""></Column>				
+		<Column ctrl_id="17007" name="市值占比" type="经纪商持股" defwidth="90" stringid=""></Column>				
+								
+		<!--机构字段 18001-19000-->		
+		<Column ctrl_id="18001" name="机构持股持仓占比" type="机构持股" defwidth="122" stringid="277700"></Column>				
+		<Column ctrl_id="18002" name="机构持股变动股份" type="机构持股" defwidth="106" stringid="271390"></Column>				
+		<Column ctrl_id="18003" name="机构持股变动比例" type="机构持股" defwidth="106" stringid="271391"></Column>				
+		<Column ctrl_id="18004" name="机构持股持仓市值" type="机构持股" defwidth="106" stringid="271359"></Column>				
+		<Column ctrl_id="18005" name="机构持股持股比例" type="机构持股" defwidth="106" stringid="271393"></Column>				
+		<Column ctrl_id="18006" name="机构持股行业" type="机构持股" defwidth="122" stringid="271395"></Column>				
+		<Column ctrl_id="18007" name="机构持股持仓日期" type="机构持股" defwidth="106" stringid="271399"></Column>	
+		<Column ctrl_id="18008" name="机构持股文件来源" type="机构持股" defwidth="106" stringid="271397"></Column>	
+
+		<!--高股息榜字段 19001-19100-->
+		<Column ctrl_id="19001" name="股息TTM" type="基础数据" defwidth="110" stringid="248944"></Column>
+		<Column ctrl_id="19002" name="预测股息率" type="基础数据" defwidth="110" stringid="265364"></Column>
+
+		<!--热度榜字段 19101-19200-->
+		<Column ctrl_id="19101" name="综合热度" type="基础数据" defwidth="110" stringid="248942"></Column>
+		<Column ctrl_id="19102" name="较上次增减" type="基础数据" defwidth="110" stringid="248943"></Column>
+        
+        <!--期权筛选 20001-21000-->
+        <Column ctrl_id="20001" name="期权筛选隐含波动率" type="期权" defwidth="72" stringid="254266"></Column>
+        <Column ctrl_id="20002" name="期权筛选中间价" type="期权" defwidth="84" stringid="254260"></Column>
+        <Column ctrl_id="20003" name="期权筛选成交额" type="期权" defwidth="84" stringid="254268"></Column>
+        <Column ctrl_id="20004" name="期权筛选Delta" type="期权" defwidth="72" stringid="254271"></Column>
+        <Column ctrl_id="20005" name="期权筛选Gamma" type="期权" defwidth="72" stringid="254272"></Column>
+        <Column ctrl_id="20006" name="期权筛选Theta" type="期权" defwidth="72" stringid="254273"></Column>
+        <Column ctrl_id="20007" name="期权筛选Vega" type="期权" defwidth="72" stringid="254274"></Column>
+        <Column ctrl_id="20008" name="期权筛选Rho" type="期权" defwidth="72" stringid="254275"></Column>
+        <Column ctrl_id="20009" name="期权筛选杠杆倍数" type="期权" defwidth="94" stringid="254276"></Column>
+        <Column ctrl_id="20010" name="期权筛选有效杠杆" type="期权" defwidth="72" stringid="254277"></Column>
+        <Column ctrl_id="20011" name="期权筛选期权名称" type="期权" defwidth="160" stringid="236567"></Column>
+        <Column ctrl_id="20012" name="期权筛选买价" type="期权" defwidth="84" stringid="254261"></Column>
+        <Column ctrl_id="20013" name="期权筛选卖价" type="期权" defwidth="84" stringid="254262"></Column>
+        <Column ctrl_id="20014" name="期权筛选成交量" type="期权" defwidth="84" stringid="254267"></Column>
+        <Column ctrl_id="20015" name="期权筛选最新价" type="期权" defwidth="84" stringid="254259"></Column>
+        <Column ctrl_id="20016" name="期权筛选涨跌幅" type="期权" defwidth="80" stringid="254265"></Column>
+        <Column ctrl_id="20017" name="期权筛选买量" type="期权" defwidth="84" stringid="254263"></Column>
+        <Column ctrl_id="20018" name="期权筛选卖量" type="期权" defwidth="84" stringid="254264"></Column>
+        <Column ctrl_id="20019" name="期权筛选昨收" type="期权" defwidth="84" stringid="236272"></Column>
+		<Column ctrl_id="20020" name="期权筛选距离到期日" type="期权" defwidth="84" stringid="256935"></Column>
+		<Column ctrl_id="20021" name="期权筛选买卖价差" type="期权" defwidth="84" stringid="265160"></Column>
+		<Column ctrl_id="20022" name="期权筛选买卖量比" type="期权" defwidth="84" stringid="265161"></Column>
+
+		<!--期权异动字段 50001-50100-->
+		<Column ctrl_id="50001" name="期权异动成交时间" type="期权" defwidth="160" stringid="256948"></Column>
+		<Column ctrl_id="50002" name="期权异动期权符号" type="期权" defwidth="72" stringid="256955"></Column>
+		<Column ctrl_id="50003" name="期权异动成交方向" type="期权" defwidth="72" stringid="256933"></Column>
+		<Column ctrl_id="50004" name="期权异动期权方向" type="期权" defwidth="72" stringid="256934"></Column>
+		<Column ctrl_id="50005" name="期权异动行权价" type="期权" defwidth="96" stringid="254255"></Column>
+		<Column ctrl_id="50006" name="期权异动到期日" type="期权" defwidth="104" stringid="236069"></Column>
+		<Column ctrl_id="50007" name="期权异动距到期日" type="期权" defwidth="72" stringid="256935"></Column>
+		<Column ctrl_id="50008" name="期权异动标的价格" type="标的资产" defwidth="96" stringid="256956"></Column>
+		<Column ctrl_id="50009" name="期权异动价外程度" type="期权" defwidth="96" stringid="256946"></Column>
+		<Column ctrl_id="50010" name="期权异动买一价" type="期权" defwidth="104" stringid="256954"></Column>
+		<Column ctrl_id="50011" name="期权异动卖一价" type="期权" defwidth="104" stringid="256953"></Column>
+		<Column ctrl_id="50012" name="期权异动成交价" type="期权" defwidth="96" stringid="256939"></Column>
+		<Column ctrl_id="50013" name="期权异动成交量" type="期权" defwidth="96" stringid="256940"></Column>
+		<Column ctrl_id="50014" name="期权异动成交额" type="期权" defwidth="96" stringid="256938"></Column>
+		<Column ctrl_id="50015" name="期权异动期权成交量" type="期权" defwidth="96" stringid="256942"></Column>
+		<Column ctrl_id="50016" name="期权异动期权持仓量" type="期权" defwidth="96" stringid="256941"></Column>
+		<Column ctrl_id="50017" name="期权成交量/持仓量" type="期权" defwidth="96" stringid="256949"></Column>
+		<Column ctrl_id="50018" name="期权异动隐含波动率" type="期权" defwidth="96" stringid="256937"></Column>
+		<Column ctrl_id="50019" name="期权异动Delta" type="期权" defwidth="96" stringid="254271"></Column>
+		<Column ctrl_id="50020" name="期权异动Theta" type="期权" defwidth="96" stringid="254273"></Column>
+		<Column ctrl_id="50021" name="期权异动Gamma" type="期权" defwidth="96" stringid="254272"></Column>
+		<Column ctrl_id="50022" name="期权异动Vega" type="期权" defwidth="96" stringid="254274"></Column>
+		<Column ctrl_id="50023" name="期权异动Rho" type="期权" defwidth="96" stringid="254275"></Column>
+		<Column ctrl_id="50024" name="期权异动财报发布" type="标的资产" defwidth="104" stringid="256936"></Column>
+		<Column ctrl_id="50025" name="期权异动公司行动" type="标的资产" defwidth="132" stringid="256945"></Column>
+		<Column ctrl_id="50026" name="期权异动所属行业" type="标的资产" defwidth="104" stringid="256951"></Column>
+		<Column ctrl_id="50027" name="期权异动所属概念" type="标的资产" defwidth="104" stringid="256950"></Column>
+		<Column ctrl_id="50028" name="期权异动市场情绪" type="期权" defwidth="128" stringid="256952"></Column>
+		<Column ctrl_id="50029" name="期权异动订单类型" type="期权" defwidth="96" stringid="256932"></Column>
+		<Column ctrl_id="50030" name="期权异动策略类型" type="期权" defwidth="96" stringid="256943"></Column>
+		<Column ctrl_id="50031" name="期权异动成交类型" type="期权" defwidth="96" stringid="256944"></Column>
+		<Column ctrl_id="50032" name="期权异动交易所" type="期权" defwidth="96" stringid="256947"></Column>
+
+		<!--股票筛选字段 30001-31000-->
+
+		<!--内部人字段 50101-50200-->
+		<Column ctrl_id="50101" name="内部人名称" type="基础数据" defwidth="136" stringid="267243"></Column>
+		<Column ctrl_id="50102" name="内部人职位" type="基础数据" defwidth="162" stringid="267244"></Column>
+		<Column ctrl_id="50103" name="内部人持股周期" type="基础数据" defwidth="84" stringid="267258"></Column>
+		<Column ctrl_id="50104" name="内部人持股数量" type="基础数据" defwidth="120" stringid="267246"></Column>
+		<Column ctrl_id="50105" name="内部人持股比例" type="基础数据" defwidth="120" stringid="267245"></Column>
+		<Column ctrl_id="50106" name="内部人变动股数" type="基础数据" defwidth="120" stringid="267261"></Column>
+		<Column ctrl_id="50107" name="内部人变动比例" type="基础数据" defwidth="120" stringid="267262"></Column>
+		<Column ctrl_id="50108" name="内部人交易日期" type="基础数据" defwidth="120" stringid="267248"></Column>
+		<Column ctrl_id="50109" name="内部人交易股数" type="基础数据" defwidth="120" stringid="267249"></Column>
+		<Column ctrl_id="50110" name="内部人交易价格" type="基础数据" defwidth="120" stringid="267250"></Column>
+		<Column ctrl_id="50111" name="内部人交易类型" type="基础数据" defwidth="168" stringid="267251"></Column>
+		<Column ctrl_id="50112" name="内部人交易证券类型" type="基础数据" defwidth="120" stringid="267252"></Column>
+		<Column ctrl_id="50113" name="内部人交易后股数" type="基础数据" defwidth="160" stringid="267254"></Column>
+		<Column ctrl_id="50114" name="内部人交易相关披露文件" type="基础数据" defwidth="120" stringid="267253"></Column>
+		<Column ctrl_id="50115" name="内部人占总股本比例" type="基础数据" defwidth="120" stringid="267260"></Column>
+		<Column ctrl_id="50116" name="内部人详情交易日期" type="基础数据" defwidth="120" stringid="267248"></Column>
+
+		<!--财报日历列表字段 50201-50300-->
+		<Column ctrl_id="50201" name="财报日历公司名称" type="基础数据" defwidth="240" stringid="270111"></Column>
+		<Column ctrl_id="50202" name="财报日历公司代码" type="基础数据" defwidth="96" stringid="236419"></Column>
+		<Column ctrl_id="50203" name="财报日历财年周期" type="基础数据" defwidth="96" stringid="270112"></Column>
+		<Column ctrl_id="50204" name="财报日历市值" type="基础数据" defwidth="96" stringid="270113"></Column>
+		<Column ctrl_id="50205" name="财报日历价格" type="基础数据" defwidth="96" stringid="270114"></Column>
+		<Column ctrl_id="50206" name="财报日历P/E(TTM)" type="基础数据" defwidth="96" stringid="270115"></Column>
+		<Column ctrl_id="50207" name="财报日历Revenue实际值" type="基础数据" defwidth="96" stringid="270117"></Column>
+		<Column ctrl_id="50208" name="财报日历Revenue预测值" type="基础数据" defwidth="96" stringid="270116"></Column>
+		<Column ctrl_id="50209" name="财报日历EPS实际值" type="基础数据" defwidth="96" stringid="270119"></Column>
+		<Column ctrl_id="50210" name="财报日历EPS预测值" type="基础数据" defwidth="96" stringid="270118"></Column>
+		<Column ctrl_id="50211" name="财报日历EBIT实际值" type="基础数据" defwidth="104" stringid="270120"></Column>
+		<Column ctrl_id="50212" name="财报日历EBIT预测值" type="基础数据" defwidth="104" stringid="270121"></Column>
+		<Column ctrl_id="50213" name="财报日历期权成交量" type="基础数据" defwidth="96" stringid="270122"></Column>
+		<Column ctrl_id="50214" name="财报日历IV" type="基础数据" defwidth="96" stringid="270123"></Column>
+		<Column ctrl_id="50215" name="财报日历IVRank" type="基础数据" defwidth="96" stringid="270124"></Column>
+		<Column ctrl_id="50216" name="财报日历IVPercentile" type="基础数据" defwidth="96" stringid="270125"></Column>
+		<Column ctrl_id="50217" name="财报日历日期" type="基础数据" defwidth="96" stringid=""></Column>
+		
+		 <!--股票筛选字段 30001-31000-->
+		<Column ctrl_id="30001" name="股票筛选最高" type="基础数据" defwidth="84" stringid="236263"></Column>				
+		<Column ctrl_id="30002" name="股票筛选最低" type="基础数据" defwidth="84" stringid="236271"></Column>	
+		
+		<!--末日期权筛选字段 50301-50400-->
+		<Column ctrl_id="50301" name="末日期权期权成交量" type="期权" defwidth="80" stringid="235982"></Column>
+		<Column ctrl_id="50302" name="末日期权期权持仓量" type="期权" defwidth="96" stringid="235984"></Column>
+		<Column ctrl_id="50303" name="末日期权隐含波动率" type="期权" defwidth="80" stringid="235990"></Column>
+		<Column ctrl_id="50304" name="末日期权Delta" type="期权" defwidth="80" stringid="235991"></Column>
+		<Column ctrl_id="50305" name="末日期权Gamma" type="期权" defwidth="80" stringid="235992"></Column>		
+		<Column ctrl_id="50306" name="末日期权Theta" type="期权" defwidth="80" stringid="235993"></Column>
+		<Column ctrl_id="50307" name="末日期权Vega" type="期权" defwidth="80" stringid="235994"></Column>
+		<Column ctrl_id="50308" name="末日期权Rho" type="期权" defwidth="80" stringid="235995"></Column>
+		<Column ctrl_id="50309" name="末日期权买入盈亏平衡点" type="期权" defwidth="80" stringid="235999"></Column>
+		<Column ctrl_id="50310" name="末日期权买入到盈亏平衡" type="期权" defwidth="80" stringid="265173"></Column>
+		<Column ctrl_id="50311" name="末日期权买入盈利概率" type="期权" defwidth="80" stringid="265170"></Column>
+		<Column ctrl_id="50312" name="末日期权卖出盈利概率" type="期权" defwidth="80" stringid="265171"></Column>
+		
+		<!--财报期权列表字段 50401-50500-->
+		<Column ctrl_id="50401" name="财报期权标的名称" type="期权" defwidth="200" stringid="267428"></Column>
+		<Column ctrl_id="50402" name="财报期权财报时间" type="期权" defwidth="90" stringid="256936"></Column>
+		<Column ctrl_id="50403" name="财报期权IV" type="期权" defwidth="88" stringid="256937"></Column>
+		<Column ctrl_id="50404" name="财报期权上次IV Crush" type="期权" defwidth="112" stringid="266406"></Column>
+		<Column ctrl_id="50405" name="财报期权历史IV Crush" type="期权" defwidth="138" stringid="266407"></Column>		
+		<Column ctrl_id="50406" name="财报期权IV排位" type="期权" defwidth="88" stringid="254253"></Column>
+		<Column ctrl_id="50407" name="财报期权IV百分比" type="期权" defwidth="88" stringid="254254"></Column>
+		<Column ctrl_id="50408" name="财报期权预测波动" type="期权" defwidth="88" stringid="276177"></Column>
+		<Column ctrl_id="50409" name="财报期权上次财报日涨跌幅" type="期权" defwidth="149" stringid="266408"></Column>
+		<Column ctrl_id="50410" name="财报期权历史财报日涨跌幅" type="期权" defwidth="170" stringid="266409"></Column>
+		<Column ctrl_id="50411" name="财报期权预测营收同比" type="期权" defwidth="158" stringid="266324"></Column>
+		<Column ctrl_id="50412" name="财报期权预测EPS同比" type="期权" defwidth="106" stringid="266323"></Column>
+		<Column ctrl_id="50413" name="财报期权财报周期" type="期权" defwidth="106" stringid="264904"></Column>
+		<Column ctrl_id="50414" name="财报期权期权成交量" type="期权" defwidth="106" stringid="265676"></Column>
+		<Column ctrl_id="50415" name="财报期权期权持仓量" type="期权" defwidth="106" stringid="265677"></Column>
+		<Column ctrl_id="50416" name="财报期权市值" type="期权" defwidth="106" stringid="264518"></Column>
+
+		<!--个股ETF字段 50501-50600-->
+		<Column ctrl_id="50501" name="ETF近3年总回报" type="基础数据" defwidth="80" stringid="277142"></Column>
+		<Column ctrl_id="50502" name="ETF总费用率" type="基础数据" defwidth="80" stringid="267838"></Column>
+		<Column ctrl_id="50503" name="ETF股息率TTM" type="基础数据" defwidth="80" stringid="267848"></Column>
+        <Column ctrl_id="50504" name="ETF股息率LFY" type="基础数据" defwidth="80" stringid="267849"></Column>
+		<Column ctrl_id="50505" name="ETF最近派息日" type="基础数据" defwidth="80" stringid="264379"></Column>
+		<Column ctrl_id="50506" name="ETF最近除息日" type="基础数据" defwidth="80" stringid="264378"></Column>
+		<Column ctrl_id="50507" name="ETF近3年夏普比率" type="基础数据" defwidth="80" stringid="277144"></Column>
+        <Column ctrl_id="50508" name="ETF杠杆" type="基础数据" defwidth="80" stringid="264356"></Column>
+        <Column ctrl_id="50509" name="ETF派息频率" type="基础数据" defwidth="80" stringid="264132"></Column>
+        <Column ctrl_id="505010" name="ETF历史波动率" type="基础数据" defwidth="80" stringid="277143"></Column>
+        <Column ctrl_id="505011" name="MER" type="基础数据" defwidth="80" stringid="267839"></Column>
+        <Column ctrl_id="505012" name="管理费" type="基础数据" defwidth="80" stringid="267840"></Column>
+	</Columns>
+</Root>

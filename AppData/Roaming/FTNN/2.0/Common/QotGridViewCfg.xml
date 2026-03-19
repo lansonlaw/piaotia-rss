@@ -1,0 +1,1012 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Root version="2">
+<!--cloud_id用于云同步，基础行情分配区间为1-99， 可自增使用， 有重复也会弹断言，超过限制后会弹断言，超过限制后需自行到云同步平台申请itemID，
+ support_cloud_sync用于配置是否保存云同步跟本地， 为1则会检查cloud_id, 为0不会检测 -->
+	<GridViews>
+		<GridView support_min_version = "2" id= "1" def_fixed_count="2" cloud_id="1"><!--"自选"-->
+			<Column name="代码" ></Column>
+			<Column name="名称" ></Column>
+			<Column name="最新价" ></Column>
+			<Column name="自选表格火花图" ></Column>
+			<Column name="涨跌额" ></Column>
+			<Column name="涨跌幅" ></Column>
+			<Column name="5分钟涨跌幅" ></Column>
+			<Column name="60日涨跌幅" ></Column>
+			<Column name="年涨跌幅" ></Column>
+			<Column name="买入价" ></Column>
+			<Column name="卖出价" ></Column>
+			<Column name="买量" ></Column>
+			<Column name="卖量" ></Column>
+			<Column name="成交量" ></Column>
+			<Column name="成交额" ></Column>
+			<Column name="股息率TTM" ></Column>
+			<Column name="开盘" ></Column>
+			<Column name="昨收" ></Column>
+			<Column name="最高" ></Column>
+			<Column name="最低" ></Column>
+			<Column name="换手率" ></Column>
+			<Column name="涨跌速率" ></Column>
+			<Column name="振幅" ></Column>
+			<Column name="TTM市盈率" ></Column>
+			<Column name="静态市盈率" ></Column>
+			<Column name="市净率" ></Column>
+			<Column name="量比" ></Column>
+			<Column name="委比" ></Column>
+			<Column name="盘前最新价" ></Column>
+			<Column name="盘后最新价" ></Column>
+			<Column name="盘前涨跌幅" ></Column>
+			<Column name="盘后涨跌幅" ></Column>
+			<Column name="盘前成交额" ></Column>
+			<Column name="盘后成交额" ></Column>
+			<Column name="盘前振幅" ></Column>
+			<Column name="盘后振幅" ></Column>
+			<Column name="盘前涨跌额" ></Column>
+			<Column name="盘后涨跌额" ></Column>
+			<Column name="市值" ></Column>
+			<Column name="流通值" ></Column>
+			<Column name="总股本" ></Column>
+			<Column name="流通股" ></Column>
+			<Column name="5日涨跌幅" ></Column>
+			<Column name="10日涨跌幅" ></Column>
+			<Column name="20日涨跌幅" ></Column>
+			<Column name="120日涨跌幅" ></Column>
+			<Column name="250日涨跌幅" ></Column>
+			<Column name="所属行业" ></Column>
+			<Column name="道琼斯指数相关性" ></Column>
+			<Column name="纳斯达克100相关性" ></Column>
+			<Column name="标普500相关性" ></Column>
+			<Column name="罗素2000相关性" ></Column>
+			<Column name="费城半导体指数相关性" ></Column>
+			<Column name="VIX指数相关性" ></Column>
+			<Column name="恒生指数相关性" ></Column>
+			<Column name="恒生科技指数相关性" ></Column>
+			<Column name="富时中国50指数相关性" ></Column>
+			<Column name="沪深300相关性" ></Column>
+			<Column name="富时中国A50指数相关性" ></Column>
+			<Column name="日经225相关性" ></Column>
+			<Column name="TOPIX指数相关性" ></Column>
+			<Column name="富时海峡指数相关性" ></Column>
+			<Column name="大马综合指数相关性" ></Column>
+			<Column name="TSX相关性" ></Column>
+			<Column name="ASX200相关性" ></Column>
+			<Column name="标的期权总成交" ></Column>
+			<Column name="标的期权总持仓" ></Column>
+			<Column name="标的期权正股IV" ></Column>
+			<Column name="标的期权正股HV" ></Column>
+			<Column name="标的期权正股IV-HV" ></Column>
+			<Column name="标的期权IVRank" ></Column>
+			<Column name="标的期权IVPercentile" ></Column>
+			<Column name="非期权链行权价" ></Column>
+			<Column name="非期权链到期日" ></Column>
+			<Column name="非期权链未平仓数" ></Column>
+			<Column name="非期权链溢价" ></Column>
+			<Column name="非期权链隐含波动率" ></Column>
+			<Column name="非期权链Delta" ></Column>
+			<Column name="非期权链Gamma" ></Column>
+			<Column name="非期权链Theta" ></Column>
+			<Column name="非期权链Vega" ></Column>
+			<Column name="非期权链Rho" ></Column>
+			<Column name="非期权链距到期日" ></Column>
+			<Column name="非期权链内在价值" ></Column>
+			<Column name="非期权链时间价值" ></Column>
+			<Column name="非期权链杠杆倍数" ></Column>
+			<Column name="非期权链有效杠杆" ></Column>
+			<Column name="非期权链盈亏平衡点" ></Column>
+			<Column name="非期权链到盈亏平衡" ></Column>
+			<Column name="非期权链盈利概率" ></Column>
+		</GridView>
+		<GridView support_min_version="2" id="2" cloud_id="2"><!--港股通沪深普通股票-->
+			<Column name="序号"></Column>
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="5分钟涨跌幅"></Column>
+			<Column name="60日涨跌幅"></Column>
+			<Column name="年涨跌幅"></Column>
+			<Column name="买入价"></Column>
+			<Column name="卖出价"></Column>
+			<Column name="买量"></Column>
+			<Column name="卖量"></Column>
+			<Column name="成交量"></Column>
+			<Column name="成交额"></Column>
+			<Column name="股息率TTM"></Column>
+			<Column name="板块股息TTM"></Column>
+			<Column name="股息LFY"></Column>
+			<Column name="派息频率"></Column>
+			<Column name="连续增长"></Column>
+			<Column name="股息增长率"></Column>
+			<Column name="近5年平均股息率"></Column>
+			<Column name="股息率LFY"></Column>
+			<Column name="开盘"></Column>
+			<Column name="昨收"></Column>
+			<Column name="最高"></Column>
+			<Column name="最低"></Column>
+			<Column name="换手率"></Column>
+			<Column name="涨跌速率"></Column>
+			<Column name="振幅"></Column>
+			<Column name="TTM市盈率"></Column>
+			<Column name="静态市盈率"></Column>
+			<Column name="市净率"></Column>
+			<Column name="量比"></Column>
+			<Column name="委比"></Column>
+			<Column name="市值"></Column>
+			<Column name="流通值"></Column>
+			<Column name="总股本"></Column>
+			<Column name="流通股"></Column>
+			<Column name="5日涨跌幅"></Column>
+			<Column name="10日涨跌幅"></Column>
+			<Column name="20日涨跌幅"></Column>
+			<Column name="120日涨跌幅"></Column>
+			<Column name="250日涨跌幅"></Column>
+			<Column name="所属行业"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="3" cloud_id="3"> <!--"港股ADR股票"-->
+			<Column name="序号"></Column>
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="ADR代码"></Column>
+			<Column name="ADR换算价(HKD)"></Column>
+			<Column name="较港股升跌"></Column>
+			<Column name="较港股升跌%"></Column>
+			<Column name="ADR最新价"></Column>
+			<Column name="ADR涨跌幅"></Column>
+			<Column name="ADR成交量"></Column>
+			<Column name="ADR换股比率"></Column>
+			<Column name="市值"></Column>
+			<Column name="总股本"></Column>
+			<Column name="流通股"></Column>
+			<Column name="股息率TTM"></Column>
+			<Column name="股息率LFY"></Column>
+			<Column name="所属行业"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="4" cloud_id="4"><!--"沪港通AH股"-->
+			<Column name="序号"></Column>
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="涨跌幅"></Column>	
+			<Column name="5分钟涨跌幅"></Column>
+			<Column name="60日涨跌幅"></Column>
+			<Column name="年涨跌幅"></Column>
+			<Column name="5日涨跌幅"></Column>
+			<Column name="10日涨跌幅"></Column>
+			<Column name="20日涨跌幅"></Column>
+			<Column name="120日涨跌幅"></Column>
+			<Column name="250日涨跌幅"></Column>
+			<Column name="关联代码//访问时间"></Column>
+			<Column name="关联最新价"></Column>
+			<Column name="关联涨跌额"></Column>
+			<Column name="关联涨跌幅"></Column>
+			<Column name="关联比对溢价"></Column>
+			<Column name="流通值"></Column>
+			<Column name="总股本"></Column>
+			<Column name="流通股"></Column>
+			<Column name="股息率TTM"></Column>
+			<Column name="股息率LFY"></Column>
+			<Column name="所属行业"></Column>
+		</GridView>
+		<GridView support_min_version="2" id="5" cloud_id="5"><!--澳洲板块-->
+			<Column name="序号"></Column>
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="60日涨跌幅"></Column>
+			<Column name="年涨跌幅"></Column>
+			<Column name="成交量"></Column>
+			<Column name="成交额"></Column>
+			<Column name="股息率TTM"></Column>
+			<Column name="板块股息TTM"></Column>
+			<Column name="股息LFY"></Column>
+			<Column name="派息频率"></Column>
+			<Column name="连续增长"></Column>
+			<Column name="股息增长率"></Column>
+			<Column name="近5年平均股息率"></Column>
+			<Column name="开盘"></Column>
+			<Column name="昨收"></Column>
+			<Column name="最高"></Column>
+			<Column name="最低"></Column>
+			<Column name="换手率"></Column>
+			<Column name="涨跌速率"></Column>
+			<Column name="振幅"></Column>
+			<Column name="TTM市盈率"></Column>
+			<Column name="静态市盈率"></Column>
+			<Column name="市净率"></Column>
+			<Column name="量比"></Column>
+			<Column name="委比"></Column>
+			<Column name="市值"></Column>
+			<Column name="流通值"></Column>
+			<Column name="总股本"></Column>
+			<Column name="流通股"></Column>
+			<Column name="5日涨跌幅"></Column>
+			<Column name="10日涨跌幅"></Column>
+			<Column name="20日涨跌幅"></Column>
+			<Column name="120日涨跌幅"></Column>
+			<Column name="250日涨跌幅"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="6" cloud_id="6"><!--相关收益率-->
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="开盘"></Column>
+			<Column name="昨收"></Column>
+			<Column name="最高"></Column>
+			<Column name="最低"></Column>
+		</GridView>
+		<GridView support_min_version="2" id="7" cloud_id="7"><!--美股成分股-->
+			<Column name="序号" ></Column>
+			<Column name="代码" ></Column>
+			<Column name="名称" ></Column>
+			<Column name="最新价" ></Column>
+			<Column name="涨跌额" ></Column>
+			<Column name="涨跌幅" ></Column>
+			<Column name="成交量" ></Column>
+			<Column name="成交额" ></Column>
+			<Column name="TTM市盈率" ></Column>
+			<Column name="静态市盈率" ></Column>
+			<Column name="股息率TTM" ></Column>
+			<Column name="板块股息TTM"></Column>
+			<Column name="股息LFY"></Column>
+			<Column name="派息频率"></Column>
+			<Column name="连续增长"></Column>
+			<Column name="股息增长率"></Column>
+			<Column name="近5年平均股息率"></Column>
+			<Column name="市净率" ></Column>
+			<Column name="开盘" ></Column>
+			<Column name="昨收" ></Column>
+			<Column name="最高" ></Column>
+			<Column name="最低" ></Column>
+			<Column name="买入价" ></Column>
+			<Column name="卖出价" ></Column>
+			<Column name="买量" ></Column>
+			<Column name="卖量" ></Column>
+			<Column name="换手率" ></Column>
+			<Column name="涨跌速率" ></Column>
+			<Column name="振幅" ></Column>
+			<Column name="量比" ></Column>
+			<Column name="委比" ></Column>
+			<Column name="所属行业" ></Column>
+			<Column name="市值" ></Column>
+			<Column name="流通值" ></Column>
+			<Column name="总股本" ></Column>
+			<Column name="流通股" ></Column>
+			<Column name="5日涨跌幅" ></Column>
+			<Column name="10日涨跌幅" ></Column>
+			<Column name="20日涨跌幅" ></Column>
+			<Column name="60日涨跌幅" ></Column>
+			<Column name="120日涨跌幅" ></Column>
+			<Column name="250日涨跌幅" ></Column>
+			<Column name="年涨跌幅" ></Column>
+			<Column name="盘前最新价" ></Column>
+			<Column name="盘前涨跌幅" ></Column>
+			<Column name="盘前涨跌额" ></Column>
+			<Column name="盘后最新价" ></Column>
+			<Column name="盘后涨跌幅" ></Column>
+			<Column name="盘后涨跌额" ></Column>
+		</GridView>
+			<GridView support_min_version="1" id="8" cloud_id="8"><!--相关期货-->
+			<Column name="序号"></Column>
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价" ></Column>
+			<Column name="涨跌幅" ></Column>
+			<Column name="涨跌额" ></Column>
+			<Column name="买入价" ></Column>
+			<Column name="卖出价" ></Column>
+			<Column name="买量" ></Column>
+			<Column name="卖量" ></Column>
+			<Column name="成交量" ></Column>
+			<Column name="持仓量" ></Column>
+			<Column name="日增仓" ></Column>
+			<Column name="开盘" ></Column>
+			<Column name="最高" ></Column>
+			<Column name="最低" ></Column>
+			<Column name="期货到期日" ></Column>
+			<Column name="昨结" ></Column>
+			<Column name="昨收" ></Column>
+		</GridView>
+		<GridView support_min_version="2" id="9" cloud_id="9"><!--其它成分股-->
+			<Column name="序号" ></Column>
+			<Column name="代码" ></Column>
+			<Column name="名称" ></Column>
+			<Column name="最新价" ></Column>
+			<Column name="涨跌额" ></Column>
+			<Column name="涨跌幅" ></Column>
+			<Column name="成交量" ></Column>
+			<Column name="成交额" ></Column>
+			<Column name="TTM市盈率" ></Column>
+			<Column name="静态市盈率" ></Column>
+			<Column name="股息率TTM" ></Column>
+			<Column name="板块股息TTM"></Column>
+			<Column name="股息LFY"></Column>
+			<Column name="派息频率"></Column>
+			<Column name="连续增长"></Column>
+			<Column name="股息增长率"></Column>
+			<Column name="近5年平均股息率"></Column>
+			<Column name="市净率" ></Column>
+			<Column name="开盘" ></Column>
+			<Column name="昨收" ></Column>
+			<Column name="最高" ></Column>
+			<Column name="最低" ></Column>
+			<Column name="买入价" ></Column>
+			<Column name="卖出价" ></Column>
+			<Column name="买量" ></Column>
+			<Column name="卖量" ></Column>
+			<Column name="换手率" ></Column>
+			<Column name="涨跌速率" ></Column>
+			<Column name="振幅" ></Column>
+			<Column name="量比" ></Column>
+			<Column name="委比" ></Column>
+			<Column name="所属行业" ></Column>
+			<Column name="市值" ></Column>
+			<Column name="流通值" ></Column>
+			<Column name="总股本" ></Column>
+			<Column name="流通股" ></Column>
+			<Column name="5日涨跌幅" ></Column>
+			<Column name="10日涨跌幅" ></Column>
+			<Column name="20日涨跌幅" ></Column>
+			<Column name="60日涨跌幅" ></Column>
+			<Column name="120日涨跌幅" ></Column>
+			<Column name="250日涨跌幅" ></Column>
+			<Column name="年涨跌幅" ></Column>
+		</GridView>
+		<GridView support_min_version = "2" id= "10" def_fixed_count="2" cloud_id="10"><!--"最近浏览"-->
+			<Column name="代码" ></Column>
+			<Column name="名称" ></Column>
+			<Column name="最新价" ></Column>
+			<Column name="自选表格火花图" ></Column>
+			<Column name="涨跌额" ></Column>
+			<Column name="涨跌幅" ></Column>
+			<Column name="5分钟涨跌幅" ></Column>
+			<Column name="60日涨跌幅" ></Column>
+			<Column name="年涨跌幅" ></Column>
+			<Column name="买入价" ></Column>
+			<Column name="卖出价" ></Column>
+			<Column name="买量" ></Column>
+			<Column name="卖量" ></Column>
+			<Column name="成交量" ></Column>
+			<Column name="成交额" ></Column>
+			<Column name="股息率TTM" ></Column>
+			<Column name="开盘" ></Column>
+			<Column name="昨收" ></Column>
+			<Column name="最高" ></Column>
+			<Column name="最低" ></Column>
+			<Column name="换手率" ></Column>
+			<Column name="涨跌速率" ></Column>
+			<Column name="振幅" ></Column>
+			<Column name="TTM市盈率" ></Column>
+			<Column name="静态市盈率" ></Column>
+			<Column name="市净率" ></Column>
+			<Column name="量比" ></Column>
+			<Column name="委比" ></Column>
+			<Column name="盘前最新价" ></Column>
+			<Column name="盘后最新价" ></Column>
+			<Column name="盘前涨跌幅" ></Column>
+			<Column name="盘后涨跌幅" ></Column>
+			<Column name="盘前成交额" ></Column>
+			<Column name="盘后成交额" ></Column>
+			<Column name="盘前振幅" ></Column>
+			<Column name="盘后振幅" ></Column>
+			<Column name="盘前涨跌额" ></Column>
+			<Column name="盘后涨跌额" ></Column>
+			<Column name="市值" ></Column>
+			<Column name="流通值" ></Column>
+			<Column name="总股本" ></Column>
+			<Column name="流通股" ></Column>
+			<Column name="5日涨跌幅" ></Column>
+			<Column name="10日涨跌幅" ></Column>
+			<Column name="20日涨跌幅" ></Column>
+			<Column name="120日涨跌幅" ></Column>
+			<Column name="250日涨跌幅" ></Column>
+			<Column name="所属行业" ></Column>
+			<Column name="道琼斯指数相关性" ></Column>
+			<Column name="纳斯达克100相关性" ></Column>
+			<Column name="标普500相关性" ></Column>
+			<Column name="罗素2000相关性" ></Column>
+			<Column name="费城半导体指数相关性" ></Column>
+			<Column name="VIX指数相关性" ></Column>
+			<Column name="恒生指数相关性" ></Column>
+			<Column name="恒生科技指数相关性" ></Column>
+			<Column name="富时中国50指数相关性" ></Column>
+			<Column name="沪深300相关性" ></Column>
+			<Column name="富时中国A50指数相关性" ></Column>
+			<Column name="日经225相关性" ></Column>
+			<Column name="TOPIX指数相关性" ></Column>
+			<Column name="富时海峡指数相关性" ></Column>
+			<Column name="大马综合指数相关性" ></Column>
+			<Column name="TSX相关性" ></Column>
+			<Column name="ASX200相关性" ></Column>
+			<Column name="标的期权总成交" ></Column>
+			<Column name="标的期权总持仓" ></Column>
+			<Column name="标的期权正股IV" ></Column>
+			<Column name="标的期权正股HV" ></Column>
+			<Column name="标的期权正股IV-HV" ></Column>
+			<Column name="标的期权IVRank" ></Column>
+			<Column name="标的期权IVPercentile" ></Column>
+			<Column name="非期权链行权价" ></Column>
+			<Column name="非期权链到期日" ></Column>
+			<Column name="非期权链未平仓数" ></Column>
+			<Column name="非期权链溢价" ></Column>
+			<Column name="非期权链隐含波动率" ></Column>
+			<Column name="非期权链Delta" ></Column>
+			<Column name="非期权链Gamma" ></Column>
+			<Column name="非期权链Theta" ></Column>
+			<Column name="非期权链Vega" ></Column>
+			<Column name="非期权链Rho" ></Column>
+			<Column name="非期权链距到期日" ></Column>
+			<Column name="非期权链内在价值" ></Column>
+			<Column name="非期权链时间价值" ></Column>
+			<Column name="非期权链杠杆倍数" ></Column>
+			<Column name="非期权链有效杠杆" ></Column>
+			<Column name="非期权链盈亏平衡点" ></Column>
+			<Column name="非期权链到盈亏平衡" ></Column>
+			<Column name="非期权链盈利概率" ></Column>
+		</GridView>
+		<GridView support_min_version="1" id="11" def_fixed_count="2" cloud_id="11"><!--OverView指数-->
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="开盘"></Column>
+			<Column name="昨收"></Column>
+			<Column name="最高"></Column>
+			<Column name="最低"></Column>
+			<Column name="振幅"></Column>
+		</GridView>
+		<GridView support_min_version="2" id="12" cloud_id="12"><!--概念板块美股成分股-->
+			<Column name="序号"></Column>
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="成交量"></Column>
+			<Column name="成交额"></Column>
+			<Column name="TTM市盈率"></Column>
+			<Column name="静态市盈率"></Column>
+			<Column name="股息率TTM"></Column>
+			<Column name="板块股息TTM"></Column>
+			<Column name="股息LFY"></Column>
+			<Column name="派息频率"></Column>
+			<Column name="连续增长"></Column>
+			<Column name="股息增长率"></Column>
+			<Column name="近5年平均股息率"></Column>
+			<Column name="市净率"></Column>
+			<Column name="开盘"></Column>
+			<Column name="昨收"></Column>
+			<Column name="最高"></Column>
+			<Column name="最低"></Column>
+			<Column name="买入价"></Column>
+			<Column name="卖出价"></Column>
+			<Column name="买量"></Column>
+			<Column name="卖量"></Column>
+			<Column name="换手率"></Column>
+			<Column name="涨跌速率"></Column>
+			<Column name="振幅"></Column>
+			<Column name="量比"></Column>
+			<Column name="委比"></Column>
+			<Column name="所属行业"></Column>
+			<Column name="市值"></Column>
+			<Column name="流通值"></Column>
+			<Column name="总股本"></Column>
+			<Column name="流通股"></Column>
+			<Column name="5日涨跌幅"></Column>
+			<Column name="10日涨跌幅"></Column>
+			<Column name="20日涨跌幅"></Column>
+			<Column name="60日涨跌幅"></Column>
+			<Column name="120日涨跌幅"></Column>
+			<Column name="250日涨跌幅"></Column>
+			<Column name="年涨跌幅"></Column>
+			<Column name="盘前最新价"></Column>
+			<Column name="盘前涨跌幅"></Column>
+		    <Column name="盘前涨跌额"></Column>
+			<Column name="盘后最新价"></Column>
+			<Column name="盘后涨跌幅"></Column>
+			<Column name="盘后涨跌额"></Column>
+		</GridView>
+		<GridView support_min_version="2" id="13" cloud_id="13"><!--概念板块其他市场成分股-->
+			<Column name="序号"></Column>
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="成交量"></Column>
+			<Column name="成交额"></Column>
+			<Column name="TTM市盈率"></Column>
+			<Column name="静态市盈率"></Column>
+			<Column name="股息率TTM"></Column>
+			<Column name="板块股息TTM"></Column>
+			<Column name="股息LFY"></Column>
+			<Column name="派息频率"></Column>
+			<Column name="连续增长"></Column>
+			<Column name="股息增长率"></Column>
+			<Column name="近5年平均股息率"></Column>
+			<Column name="市净率"></Column>
+			<Column name="开盘"></Column>
+			<Column name="昨收"></Column>
+			<Column name="最高"></Column>
+			<Column name="最低"></Column>
+			<Column name="买入价"></Column>
+			<Column name="卖出价"></Column>
+			<Column name="买量"></Column>
+			<Column name="卖量"></Column>
+			<Column name="换手率"></Column>
+			<Column name="涨跌速率"></Column>
+			<Column name="振幅"></Column>
+			<Column name="量比"></Column>
+			<Column name="委比"></Column>
+			<Column name="所属行业"></Column>
+			<Column name="市值"></Column>
+			<Column name="流通值"></Column>
+			<Column name="总股本"></Column>
+			<Column name="流通股"></Column>
+			<Column name="5日涨跌幅"></Column>
+			<Column name="10日涨跌幅"></Column>
+			<Column name="20日涨跌幅"></Column>
+			<Column name="60日涨跌幅"></Column>
+			<Column name="120日涨跌幅"></Column>
+			<Column name="250日涨跌幅"></Column>
+			<Column name="年涨跌幅"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="14" cloud_id="14"><!--相关ETF-->
+			<Column name="序号"></Column>
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="成交量"></Column>
+			<Column name="成交额"></Column>
+			<Column name="TTM市盈率"></Column>
+			<Column name="静态市盈率"></Column>
+			<Column name="股息率TTM"></Column>
+			<Column name="市净率"></Column>
+			<Column name="开盘"></Column>
+			<Column name="昨收"></Column>
+			<Column name="最高"></Column>
+			<Column name="最低"></Column>
+			<Column name="买入价"></Column>
+			<Column name="卖出价"></Column>
+			<Column name="买量"></Column>
+			<Column name="卖量"></Column>
+			<Column name="换手率"></Column>
+			<Column name="涨跌速率"></Column>
+			<Column name="振幅"></Column>
+			<Column name="量比"></Column>
+			<Column name="委比"></Column>
+			<Column name="所属行业"></Column>
+			<Column name="市值"></Column>
+			<Column name="流通值"></Column>
+			<Column name="总股本"></Column>
+			<Column name="流通股"></Column>
+			<Column name="5日涨跌幅"></Column>
+			<Column name="10日涨跌幅"></Column>
+			<Column name="20日涨跌幅"></Column>
+			<Column name="60日涨跌幅"></Column>
+			<Column name="120日涨跌幅"></Column>
+			<Column name="250日涨跌幅"></Column>
+			<Column name="年涨跌幅"></Column>
+			<Column name="盘前最新价"></Column>
+			<Column name="盘前涨跌幅"></Column>
+		    <Column name="盘前涨跌额"></Column>
+			<Column name="盘后最新价"></Column>
+			<Column name="盘后涨跌幅"></Column>
+			<Column name="盘后涨跌额"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="15" cloud_id="15"><!--数字货币相关报价-->
+			<Column name="序号"></Column>
+			<Column name="货币对"></Column>
+			<Column name="交易所名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌幅"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="16" cloud_id="16"><!--外汇相关汇率-->
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="开盘"></Column>
+			<Column name="昨收"></Column>
+			<Column name="最高"></Column>
+			<Column name="最低"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="17" cloud_id="17"><!--外汇成分汇率-->
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="开盘"></Column>
+			<Column name="昨收"></Column>
+			<Column name="最高"></Column>
+			<Column name="最低"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="18" def_fixed_count="1" support_cloud_sync="0"><!--右侧栏展示名称成分股-->
+			<Column name="名称" width="88"></Column>
+			<Column name="最新价" width="100"></Column>
+			<Column name="涨跌幅" width="100"></Column>
+			<Column name="涨跌额" width="100"></Column>
+			<Column name="成交量" width="100"></Column>
+			<Column name="成交额" width="100"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="20" def_fixed_count="1" support_cloud_sync="0"> <!--右侧栏展示名称相关ETF-->
+			<Column name="名称" width="88"></Column>
+			<Column name="最新价" width="100"></Column>
+			<Column name="涨跌幅" width="100"></Column>
+			<Column name="涨跌额" width="100"></Column>
+			<Column name="成交量" width="100"></Column>
+			<Column name="成交额" width="100"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="21" def_fixed_count="1" support_cloud_sync="0"><!--右侧栏展示相关报价-->
+			<Column name="货币对" width="88"></Column>
+			<Column name="交易所名称" width="112"></Column>
+			<Column name="最新价" width="88"></Column>
+			<Column name="涨跌幅" width="88"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="22" def_fixed_count="1" support_cloud_sync="0"><!--右侧栏展示代码成分股-->
+			<Column name="名称" width="88"></Column>
+			<Column name="最新价" width="100"></Column>
+			<Column name="涨跌幅" width="100"></Column>
+			<Column name="涨跌额" width="100"></Column>
+			<Column name="成交量" width="100"></Column>
+			<Column name="成交额" width="100"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="23" def_fixed_count="1" support_cloud_sync="0"> <!--右侧栏展示代码相关ETF-->
+			<Column name="名称" width="88"></Column>
+			<Column name="最新价" width="100"></Column>
+			<Column name="涨跌幅" width="100"></Column>
+			<Column name="涨跌额" width="100"></Column>
+			<Column name="成交量" width="100"></Column>
+			<Column name="成交额" width="100"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="24" def_fixed_count="2" cloud_id="24"><!--新股待上市列表（HK）-->
+			<Column name="序号" width="40"></Column>
+			<Column name="代码"></Column>
+			<Column name="名称" width="96"></Column>
+			<Column name="发行价" width="120"></Column>
+			<Column name="每手股数"></Column>	
+			<Column name="入场费"></Column>  <!--最小申购金额-->
+			<Column name="招股书链接"></Column>
+			<Column name="中签缴款日期" width="104"></Column> <!--中签时间-->
+			<Column name="暗盘时间" width="104"></Column>
+			<Column name="上市日" width="104"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="25" def_fixed_count="2" cloud_id="25"><!--新股待上市列表（US&SG)-->
+			<Column name="序号" width="40"></Column>
+			<Column name="代码"></Column>
+			<Column name="名称" width="96"></Column>
+			<Column name="发行价" width="120"></Column>
+			<Column name="预计发行量"></Column>
+			<Column name="上市日" width="104"></Column>	
+		</GridView>
+		<GridView support_min_version="1" id="26" def_fixed_count="2" cloud_id="26"><!--新股已上市列表（HK）-->
+			<Column name="序号" width="40"></Column>
+			<Column name="代码"></Column>
+			<Column name="名称" width="96"></Column>
+			<Column name="最新价" width="80"></Column>
+			<Column name="首日涨幅"></Column>
+			<Column name="暗盘涨跌额"></Column>
+			<Column name="暗盘涨跌幅"></Column>
+			<Column name="累计涨幅"></Column>
+			<Column name="发行价"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="上市日" width="96"></Column>
+			<Column name="连涨天数"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="27" def_fixed_count="2" cloud_id="27"><!--新股已上市列表（US&SG）-->
+			<Column name="序号" width="40"></Column>
+			<Column name="代码"></Column>
+			<Column name="名称" width="96"></Column>
+			<Column name="最新价" width="80"></Column>
+			<Column name="首日涨幅"></Column>
+			<Column name="累计涨幅"></Column>
+			<Column name="发行价"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="上市日" width="96" ></Column>
+			<Column name="连涨天数"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="28" def_fixed_count="1" cloud_id="28"> <!--外汇列表-->
+			<Column name="代码" width="96"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价" width="96"></Column>
+			<Column name="涨跌幅" width="96"></Column>
+			<Column name="涨跌额" width="96"></Column>
+			<Column name="开盘" width="96"></Column>
+			<Column name="昨收" width="96"></Column>
+			<Column name="最高" width="96"></Column>
+			<Column name="最低" width="96"></Column>
+			<Column name="振幅" width="96"></Column>
+		</GridView>
+		<GridView support_min_version="1" id="29" def_fixed_count="2" cloud_id="29"> <!--债券列表-->
+			<Column name="代码" width="96"></Column>
+			<Column name="名称" width="240"></Column>
+			<Column name="最新价" width="96"></Column>
+			<Column name="涨跌幅" width="96"></Column>
+			<Column name="涨跌额" width="96"></Column>
+			<Column name="开盘" width="96"></Column>
+			<Column name="昨收" width="96"></Column>
+			<Column name="最高" width="96"></Column>
+			<Column name="最低" width="96"></Column>
+			<Column name="振幅" width="96"></Column>
+		</GridView>
+		<GridView support_min_version="2" id="30" cloud_id="30"> <!--"交易对"-->
+			<Column name="序号"></Column>
+			<Column name="货币对"></Column>
+			<Column name="交易所名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="成交量"></Column>
+			<Column name="成交额"></Column>
+			<Column name="开盘"></Column>
+			<Column name="昨收"></Column>
+			<Column name="最高"></Column>
+			<Column name="最低"></Column>
+			<Column name="振幅"></Column>
+		</GridView>
+		<GridView support_min_version="2" id="31" cloud_id="31" def_fixed_count="2"><!--数字货币概念板块-->
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="开盘"></Column>
+			<Column name="昨收"></Column>
+			<Column name="最高"></Column>
+			<Column name="最低"></Column>
+			<Column name="振幅"></Column>
+		</GridView>
+		<GridView support_min_version="2" id="32" cloud_id="32" def_fixed_count="2"><!--数字货币24H涨幅榜-->
+			<Column name="代码" width="80"></Column>
+			<Column name="名称" width="102"></Column>
+			<Column name="最新价" width="96"></Column>
+			<Column name="24H涨跌幅" width="96"></Column>
+			<Column name="成交量" width="96"></Column>
+			<Column name="成交额" width="96"></Column>
+			<Column name="振幅" width="96"></Column>
+			<Column name="5日涨跌幅" width="96"></Column>
+			<Column name="10日涨跌幅" width="96"></Column>
+			<Column name="20日涨跌幅" width="96"></Column>
+			<Column name="60日涨跌幅" width="96"></Column>
+			<Column name="120日涨跌幅" width="96"></Column>
+			<Column name="250日涨跌幅" width="96"></Column>
+		</GridView>
+		<GridView support_min_version="2" id="33" cloud_id="33" def_fixed_count="2"><!--数字货币24H成交额榜-->
+			<Column name="代码" width="80"></Column>
+			<Column name="名称" width="102"></Column>
+			<Column name="最新价" width="96"></Column>
+			<Column name="24H成交额" width="96"></Column>
+			<Column name="成交量" width="96"></Column>
+			<Column name="成交额" width="96"></Column>
+			<Column name="振幅" width="96"></Column>
+			<Column name="5日涨跌幅" width="96"></Column>
+			<Column name="10日涨跌幅" width="96"></Column>
+			<Column name="20日涨跌幅" width="96"></Column>
+			<Column name="60日涨跌幅" width="96"></Column>
+			<Column name="120日涨跌幅" width="96"></Column>
+			<Column name="250日涨跌幅" width="96"></Column>
+		</GridView>
+		<GridView support_min_version="2" id="34" cloud_id="34"><!--数字货币热力图列表-->
+			<Column name="序号"></Column>
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="开盘"></Column>
+			<Column name="昨收"></Column>
+			<Column name="最高"></Column>
+			<Column name="最低"></Column>
+			<Column name="振幅"></Column>
+		</GridView>
+		
+		<GridView support_min_version="2" id="35" cloud_id="35"> <!--ETF概念板块-->
+			<Column name="序号"></Column>
+			<Column name="代码"></Column>
+			<Column name="名称"></Column>
+			<Column name="涨跌幅"></Column>
+			<Column name="最新价"></Column>
+			<Column name="涨跌额"></Column>
+			<Column name="成交量"></Column>
+			<Column name="成交额"></Column>
+			<Column name="资产规模"></Column>
+			<Column name="杠杆"></Column>
+			<Column name="开盘"></Column>
+			<Column name="昨收"></Column>
+			<Column name="最高"></Column>
+			<Column name="最低"></Column>
+			<Column name="买入价"></Column>
+			<Column name="卖出价"></Column>
+			<Column name="买量"></Column>
+			<Column name="卖量"></Column>
+			<Column name="换手率"></Column>
+			<Column name="振幅"></Column>
+			<Column name="量比"></Column>
+			<Column name="委比"></Column>
+			<Column name="5日涨跌幅"></Column>
+			<Column name="10日涨跌幅"></Column>
+			<Column name="20日涨跌幅"></Column>
+			<Column name="60日涨跌幅"></Column>
+			<Column name="120日涨跌幅"></Column>
+			<Column name="250日涨跌幅"></Column>
+		</GridView>
+		
+		<GridView support_min_version="2" id="36" cloud_id="36"><!--港股指数成分股-->
+			<Column name="序号" ></Column>
+			<Column name="代码" ></Column>
+			<Column name="名称" ></Column>
+			<Column name="最新价" ></Column>
+			<Column name="涨跌额" ></Column>
+			<Column name="涨跌幅" ></Column>
+			<Column name="贡献" ></Column>
+			<Column name="权重" ></Column>
+			<Column name="成交量" ></Column>
+			<Column name="成交额" ></Column>
+			<Column name="TTM市盈率" ></Column>
+			<Column name="静态市盈率" ></Column>
+			<Column name="股息率TTM" ></Column>
+			<Column name="市净率" ></Column>
+			<Column name="开盘" ></Column>
+			<Column name="昨收" ></Column>
+			<Column name="最高" ></Column>
+			<Column name="最低" ></Column>
+			<Column name="买入价" ></Column>
+			<Column name="卖出价" ></Column>
+			<Column name="买量" ></Column>
+			<Column name="卖量" ></Column>
+			<Column name="换手率" ></Column>
+			<Column name="涨跌速率" ></Column>
+			<Column name="振幅" ></Column>
+			<Column name="量比" ></Column>
+			<Column name="委比" ></Column>
+			<Column name="所属行业" ></Column>
+			<Column name="市值" ></Column>
+			<Column name="流通值" ></Column>
+			<Column name="总股本" ></Column>
+			<Column name="流通股" ></Column>
+			<Column name="5日涨跌幅" ></Column>
+			<Column name="10日涨跌幅" ></Column>
+			<Column name="20日涨跌幅" ></Column>
+			<Column name="60日涨跌幅" ></Column>
+			<Column name="120日涨跌幅" ></Column>
+			<Column name="250日涨跌幅" ></Column>
+			<Column name="年涨跌幅" ></Column>
+		</GridView>
+
+		<GridView support_min_version="1" id="37" cloud_id="37"><!--港股通(沪)-->
+			<Column name="序号" ></Column>
+			<Column name="代码" ></Column>
+			<Column name="名称" ></Column>
+			<Column name="最新价" ></Column>
+			<Column name="涨跌幅" ></Column>
+			<Column name="涨跌额" ></Column>
+			<Column name="持股数" ></Column>
+			<Column name="持股比例" ></Column>
+			<Column name="持仓额" ></Column>
+			<Column name="成交量" ></Column>
+			<Column name="成交额" ></Column>
+			<Column name="股息率TTM"></Column>
+			<Column name="板块股息TTM"></Column>
+			<Column name="股息LFY"></Column>
+			<Column name="连续增长" ></Column>
+			<Column name="股息增长率" ></Column>
+			<Column name="近5年平均股息率" ></Column>
+			<Column name="5分钟涨跌幅" ></Column>
+			<Column name="60日涨跌幅" ></Column>
+			<Column name="年涨跌幅" ></Column>
+			<Column name="上市日" ></Column>
+			<Column name="首日涨幅" ></Column>
+			<Column name="累计涨幅"></Column>
+			<Column name="换手率" ></Column>
+			<Column name="静态市盈率" ></Column>
+			<Column name="振幅" ></Column>
+			<Column name="市值" ></Column>
+			<Column name="所属行业" ></Column>
+		</GridView>
+
+		<GridView support_min_version="1" id="38" cloud_id="38"><!--港股通(深)-->
+			<Column name="序号" ></Column>
+			<Column name="代码" ></Column>
+			<Column name="名称" ></Column>
+			<Column name="最新价" ></Column>
+			<Column name="涨跌幅" ></Column>
+			<Column name="涨跌额" ></Column>
+			<Column name="持股数" ></Column>
+			<Column name="持股比例" ></Column>
+			<Column name="持仓额" ></Column>
+			<Column name="成交量" ></Column>
+			<Column name="成交额" ></Column>
+			<Column name="股息率TTM"></Column>
+			<Column name="板块股息TTM"></Column>
+			<Column name="股息LFY"></Column>
+			<Column name="连续增长" ></Column>
+			<Column name="股息增长率" ></Column>
+			<Column name="近5年平均股息率" ></Column>
+			<Column name="5分钟涨跌幅" ></Column>
+			<Column name="60日涨跌幅" ></Column>
+			<Column name="年涨跌幅" ></Column>
+			<Column name="上市日" ></Column>
+			<Column name="首日涨幅" ></Column>
+			<Column name="累计涨幅"></Column>
+			<Column name="换手率" ></Column>
+			<Column name="静态市盈率" ></Column>
+			<Column name="振幅" ></Column>
+			<Column name="市值" ></Column>
+			<Column name="所属行业" ></Column>
+		</GridView>
+
+		<GridView support_min_version="1" id="39" cloud_id="39"><!--沪股通-->
+			<Column name="序号" ></Column>
+			<Column name="代码" ></Column>
+			<Column name="名称" ></Column>
+			<Column name="最新价" ></Column>
+			<Column name="涨跌幅" ></Column>
+			<Column name="涨跌额" ></Column>
+			<Column name="持股数" ></Column>
+			<Column name="持股比例" ></Column>
+			<Column name="持仓额" ></Column>
+			<Column name="成交量" ></Column>
+			<Column name="成交额" ></Column>
+			<Column name="股息率TTM"></Column>
+			<Column name="板块股息TTM"></Column>
+			<Column name="股息LFY"></Column>
+			<Column name="连续增长" ></Column>
+			<Column name="股息增长率" ></Column>
+			<Column name="近5年平均股息率" ></Column>
+			<Column name="5分钟涨跌幅" ></Column>
+			<Column name="60日涨跌幅" ></Column>
+			<Column name="年涨跌幅" ></Column>
+			<Column name="上市日" ></Column>
+			<Column name="首日涨幅" ></Column>
+			<Column name="累计涨幅"></Column>
+			<Column name="换手率" ></Column>
+			<Column name="静态市盈率" ></Column>
+			<Column name="振幅" ></Column>
+			<Column name="市值" ></Column>
+			<Column name="所属行业" ></Column>
+		</GridView>
+
+		<GridView support_min_version="1" id="40" cloud_id="40"><!--深股通-->
+			<Column name="序号" ></Column>
+			<Column name="代码" ></Column>
+			<Column name="名称" ></Column>
+			<Column name="最新价" ></Column>
+			<Column name="涨跌幅" ></Column>
+			<Column name="涨跌额" ></Column>
+			<Column name="持股数" ></Column>
+			<Column name="持股比例" ></Column>
+			<Column name="持仓额" ></Column>
+			<Column name="成交量" ></Column>
+			<Column name="成交额" ></Column>
+			<Column name="股息率TTM"></Column>
+			<Column name="板块股息TTM"></Column>
+			<Column name="股息LFY"></Column>
+			<Column name="连续增长" ></Column>
+			<Column name="股息增长率" ></Column>
+			<Column name="近5年平均股息率" ></Column>
+			<Column name="5分钟涨跌幅" ></Column>
+			<Column name="60日涨跌幅" ></Column>
+			<Column name="年涨跌幅" ></Column>
+			<Column name="上市日" ></Column>
+			<Column name="首日涨幅" ></Column>
+			<Column name="累计涨幅"></Column>
+			<Column name="换手率" ></Column>
+			<Column name="静态市盈率" ></Column>
+			<Column name="振幅" ></Column>
+			<Column name="市值" ></Column>
+			<Column name="所属行业" ></Column>
+		</GridView>
+	</GridViews>
+</Root>

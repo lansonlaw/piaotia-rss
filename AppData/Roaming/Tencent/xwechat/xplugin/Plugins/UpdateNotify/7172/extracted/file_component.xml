@@ -1,0 +1,7 @@
+<file_component checkvalue="11E3EF8E185AE62240B5BCD462440C6B" signature="MGUCMQDseEmWwHTu+YYQEr85seTKCEOvEziRoeaFnH+tU4ZYElVggwIpX8VvSVnXIyaO5MoCMEwp8jhAM3Xbdvuzs42FPj1sahaVJIEdjcygIRAHLIh276XQnOrZ034DFMJLv+LqFg==">
+	<filters>
+		<filter appClientId="UniWeChatWin" appClientVerMin="0xF2540001" sdkMin="240401" runtimeAbis="x64" deviceAbis="x64" version="7172" /> 
+	</filters>
+	<file md5="813f303c18dd65dc970eac58202d9818" length="1488">update.dat</file>
+	<file md5="9c16d991c79c6330e655aa29ea623492" length="3">x64.config</file>
+</file_component>

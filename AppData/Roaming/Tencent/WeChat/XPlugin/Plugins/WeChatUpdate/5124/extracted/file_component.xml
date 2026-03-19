@@ -1,0 +1,8 @@
+<file_component checkvalue="BCB9FEFDDDF88FC4D558ABD946D6BB19" signature="MGQCMA+ZzW2JLH4Z0JntSXpKWhta9RjX8a22Mz8CpzFubIamDglJ+/yGjF/wAsAqXYJ3JgIwYdWx26L9hpa7PkRp3B/39dz8g8XcOVN9RRpFmbLS5tPkx3umSMVRhh8qr/eFyBn5">
+	<filters>
+		<filter appClientId="WeChatWin" appClientVerMin="0x63050001" sdkMin="210501" runtimeAbis="x64|x86" deviceAbis="x64|x86" /> 
+	</filters>
+	<file md5="5c5e3afd499e5146fef1da5ef8a23205" length="1080656">dbghelp.dll</file>
+	<file md5="1bcd714888b408cfca23c84b464be347" length="2599008">WeChatUpdate.exe</file>
+	<file md5="8a9da7865483c5fd359f3acef178d26d" length="3">x86.config</file>
+</file_component>

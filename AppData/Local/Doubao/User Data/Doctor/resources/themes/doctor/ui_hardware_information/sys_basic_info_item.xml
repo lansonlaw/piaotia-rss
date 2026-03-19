@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+	<VBox margin="0,0,0,0" valign="center" halign="center" width="stretch" height="auto">
+		<HBox width="auto" height="auto">
+			<Label name="label_icon" width="24" height="24"/>
+			<Label class="text_path" name="label_device_name" margin="5,3,0,0" font="system_bold_12"/>
+		</HBox>
+		<VListBox class="list" name="list_box_text" mousechild="false" width="stretch" height="auto" vscrollbar="true"/>
+		<Control height="5" bkcolor="white"/>
+	</VBox>
+</Window>

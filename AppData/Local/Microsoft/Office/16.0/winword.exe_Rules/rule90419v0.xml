@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<R Id="90419" V="0" DC="SM" EN="Office.Telemetry.EcsAdvanceToNextRuleFailed" ATT="f998cc5ba4d448d6a1e8e913ff18be94-dd122e0a-fcf8-4dc5-9dbb-6afac5325183-7405" DCa="PSU" xmlns="">
+  <S>
+    <UTS T="1" Id="5skcr" />
+  </S>
+  <C T="U32" I="0" O="false" N="ErrorCode">
+    <S T="1" F="ErrorCode" />
+  </C>
+  <T>
+    <S T="1" />
+  </T>
+</R>

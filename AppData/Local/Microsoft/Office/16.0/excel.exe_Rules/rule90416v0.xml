@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<R Id="90416" V="0" DC="SM" EN="Office.Telemetry.EcsRulesXmlFileWriteFailed" ATT="f998cc5ba4d448d6a1e8e913ff18be94-dd122e0a-fcf8-4dc5-9dbb-6afac5325183-7405" DCa="PSU" xmlns="">
+  <S>
+    <UTS T="1" Id="5skdf" />
+  </S>
+  <C T="U32" I="0" O="false" N="LoadedRuleId">
+    <S T="1" F="RuleId" />
+  </C>
+  <C T="U32" I="1" O="false" N="LoadedRulesVersion">
+    <S T="1" F="RuleVersion" />
+  </C>
+  <C T="U64" I="2" O="false" N="ExpectedBytes">
+    <S T="1" F="ExpectedBytes" />
+  </C>
+  <C T="U32" I="3" O="false" N="WrittenBytes">
+    <S T="1" F="WrittenBytes" />
+  </C>
+  <C T="U32" I="4" O="false" N="ErrorCode">
+    <S T="1" F="ErrorCode" />
+  </C>
+  <T>
+    <S T="1" />
+  </T>
+</R>

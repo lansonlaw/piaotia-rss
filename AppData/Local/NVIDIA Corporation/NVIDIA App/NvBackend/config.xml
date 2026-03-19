@@ -1,0 +1,22 @@
+<BackendConfiguration version='1.0'>
+  <Setting name='EnableUpdateTypeOPS' value='1' />
+  <Setting name='EnableAutomaticDriverDownload' value='1' />
+  <Setting name='EnableAutomaticApplicationScan' value='1' />
+  <Setting name='ShownBBDesktopNotification' value='1' />
+  <Setting name='EnableAutomaticApplyOPS' value='1' />
+  <Setting name='OOTBStatus' value='2' />
+  <Setting name='UserDriverTypePreference' value='0' />
+  <Setting name='PreviousInstalledDriverType' value='0' />
+  <Setting name='CurrentVersion' value='43.3.0.0' />
+  <Setting name='CurrentNvAppVersion' value='11.0.6.383' />
+  <Setting name='ApplicationScanPaths'>
+    <String>C:\Program Files</String>
+    <String>C:\Program Files (x86)</String>
+    <String>C:\game</String>
+    <String>D:\Games</String>
+    <String>D:\Program Files</String>
+    <String>D:\Program Files (x86)</String>
+    <String>D:\SteamLibrary</String>
+    <String>D:\epic game</String>
+  </Setting>
+</BackendConfiguration>

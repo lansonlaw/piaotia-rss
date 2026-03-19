@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<R Id="90421" V="0" DC="SM" EN="Office.Telemetry.EcsSendRequestError" ATT="f998cc5ba4d448d6a1e8e913ff18be94-dd122e0a-fcf8-4dc5-9dbb-6afac5325183-7405" DCa="PSU" xmlns="">
+  <S>
+    <UTS T="1" Id="5nw2z" />
+  </S>
+  <C T="B" I="0" O="false" N="IsAsyncRequest">
+    <S T="1" F="IsAsyncRequest" />
+  </C>
+  <C T="U8" I="1" O="false" N="ResultBase">
+    <S T="1" F="ResultBase" />
+  </C>
+  <C T="U32" I="2" O="false" N="PayloadSize">
+    <S T="1" F="PayloadSize" />
+  </C>
+  <C T="U64" I="3" O="false" N="RequestTimeoutMilliseconds">
+    <S T="1" F="RequestTimeoutMilliseconds" />
+  </C>
+  <T>
+    <S T="1" />
+  </T>
+</R>

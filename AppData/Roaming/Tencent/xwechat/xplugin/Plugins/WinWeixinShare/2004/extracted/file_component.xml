@@ -1,0 +1,11 @@
+<file_component checkvalue="BD9F785EF645257578B97CB10D877CB6" signature="MGUCMQDJQexg+bgGzTRAvexihavisdE0fK1JszsODmjJdJXYqFYq8vRi0+0d4RvgqyhP9R4CMAEoHfcFGGiG2WM65530Rf4xeIQpGVo4SxcpXsZbFC3YcXvjRKVOCTe5WTywiPJNnA==">
+	<filters>
+		<filter appClientId="UniWeChatWin" appClientVerMin="0xF2541801" sdkMin="240401" runtimeAbis="x64" deviceAbis="x64" version="2004" /> 
+	</filters>
+	<file md5="6a915e2dae037427f8b24fc28b4081bb" length="1202736">WeixinShare.exe</file>
+	<file md5="d58e4cbd56164c33d76d146eb946f015" length="10124">WeixinShare.msix</file>
+	<file md5="9c16d991c79c6330e655aa29ea623492" length="3">x64.config</file>
+	<file md5="7af712f5f0d02b51a649ff17226f5108" length="1999">Assets\WeChat150.png</file>
+	<file md5="78ef25cef3ac30ceee031936f289a528" length="2007">Assets\WeChat24.png</file>
+	<file md5="2a5797a8db14e948faa3070a2db8a14f" length="1096">Assets\WeChat44.png</file>
+</file_component>

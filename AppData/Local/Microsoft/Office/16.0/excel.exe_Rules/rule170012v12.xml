@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<R Id="170012" V="12" DC="SM" EN="Office.Graphics.GVizInkStroke" ATT="cfcfdb91c68c4329bb8b7cb7babb3cf7-e082c2f2-ef1d-427a-ac4d-b0b700afe7a7-7655" SP="CriticalBusinessImpact" DCa="PSU" xmlns="">
+  <S>
+    <UTS T="1" Id="bgwr8" A="aqxmg" />
+    <F T="2">
+      <O T="EQ">
+        <L>
+          <S T="1" F="InkAction" />
+        </L>
+        <R>
+          <V V="StylusUp" T="W" />
+        </R>
+      </O>
+    </F>
+  </S>
+  <C T="W" I="0" O="false" N="InputType">
+    <S T="2" F="InputType" />
+  </C>
+  <C T="W" I="1" O="true" N="PenTip">
+    <S T="2" F="PenTip" M="Ignore" />
+  </C>
+  <C T="B" I="2" O="true" N="IsDirectInk">
+    <S T="2" F="IsDirectInk" M="Ignore" />
+  </C>
+  <C T="B" I="3" O="true" N="UsingTrackpadMode">
+    <S T="2" F="UsingTrackpadMode" M="Ignore" />
+  </C>
+  <C T="B" I="4" O="true" N="IsAnimated">
+    <S T="2" F="IsAnimated" M="Ignore" />
+  </C>
+  <C T="W" I="5" O="true" N="AnimationName">
+    <S T="2" F="AnimationName" M="Ignore" />
+  </C>
+  <C T="I32" I="6" O="true" N="PenIndex">
+    <S T="2" F="PenIndex" M="Ignore" />
+  </C>
+  <C T="F" I="7" O="true" N="Width">
+    <S T="2" F="Width" M="Ignore" />
+  </C>
+  <C T="B" I="8" O="true" N="IsTouchDevice">
+    <S T="2" F="IsTouchDevice" M="Ignore" />
+  </C>
+  <T>
+    <S T="2" />
+  </T>
+</R>

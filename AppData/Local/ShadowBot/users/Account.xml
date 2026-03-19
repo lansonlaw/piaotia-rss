@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfAccountInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <AccountInfo>
+    <Name>lansonlaw</Name>
+    <UserName>lansonlaw</UserName>
+    <Password>Cykx6PpYpdcyOZH1hi7vAaVOFXeEE216A/8DTH6kIXQ=</Password>
+    <Autologin>true</Autologin>
+    <EnterpriseName />
+    <UserGradeKind>free</UserGradeKind>
+    <UserInfoDisplayName>lansonlaw</UserInfoDisplayName>
+  </AccountInfo>
+</ArrayOfAccountInfo>

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<repository xmlns:x="rpa://selector/core" xmlns:regex="rpa://selector/operator/regex" xmlns:wildcard="rpa://selector/operator/wildcard" xmlns:contains="rpa://selector/operator/contains" xmlns:notContains="rpa://selector/operator/notContains" xmlns:startsWith="rpa://selector/operator/startsWith" xmlns:notStartsWith="rpa://selector/operator/notStartsWith" xmlns:endsWith="rpa://selector/operator/endsWith" xmlns:notEndsWith="rpa://selector/operator/notEndsWith" xmlns:notEquals="rpa://selector/operator/notEquals" xmlns:greaterThan="rpa://selector/operator/greaterThan" xmlns:greaterThanOrEqual="rpa://selector/operator/greaterThanOrEqual" xmlns:lessThan="rpa://selector/operator/lessThan" xmlns:lessThanOrEqual="rpa://selector/operator/lessThanOrEqual">
+  <group id="53a3462d-e632-46ce-8671-33ad4c5cea2f" name="Playground" type="Web" processName="msedge" icon=".dev\icon\a7f92e55-2c7f-4360-adcd-12693ce89f67.png" criteria="https://shop.yingdao.com">
+    <selector id="850a96e7-25d1-4281-9e2e-e1fa11d4c8c1" name="输入框_username" type="simple" framework="edge" processName="msedge" productName="Microsoft Edge" winTitle="Playground" screenshot=".dev\screenshot\60b2b6a0-5225-40f0-a6e0-05754a5f3058.jpg" version="2">
+      <web x:name="div" x:selected="false">
+        <optional id="app" index-of-type="0" index="1" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional id="userLayout" class="user-layout-wrapper" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="container" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="user-layout-content" index-of-type="1" index="1" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="main" index-of-type="1" index="1" />
+      </web>
+      <web x:name="form">
+        <optional id="formLogin" class="user-layout-login ant-form ant-form-horizontal" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-tabs ant-tabs-top ant-tabs-line" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional innerText="获取凭证" class="ant-tabs-content ant-tabs-content-animated ant-tabs-top-content" index-of-type="2" index="2" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional role="tabpanel" innerText="获取凭证" class="ant-tabs-tabpane ant-tabs-tabpane-active" index-of-type="0" aria-hidden="false" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-row ant-form-item" index-of-type="1" index="1" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-col ant-form-item-control-wrapper" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-form-item-control" index-of-type="0" index="0" />
+      </web>
+      <web x:name="span">
+        <optional class="ant-form-item-children" index-of-type="0" index="0" />
+      </web>
+      <web x:name="span">
+        <optional class="ant-input-affix-wrapper ant-input-affix-wrapper-lg" index-of-type="0" index="0" />
+      </web>
+      <web x:name="input" contains:class="ant-input">
+        <optional type="text" id="username" index-of-type="0" placeholder="账户: admin" data-__meta="[object Object]" data-__field="[object Object]" index="1" />
+      </web>
+    </selector>
+    <selector id="7d3e0531-0651-4969-8b50-32708f235c60" name="密码框" type="simple" framework="edge" processName="msedge" productName="Microsoft Edge" winTitle="Playground" screenshot=".dev\screenshot\2d307f64-65c5-4862-879c-009c98e64143.jpg" version="2">
+      <web x:name="div" x:selected="false">
+        <optional id="app" index-of-type="0" index="1" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional id="userLayout" class="user-layout-wrapper" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="container" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="user-layout-content" index-of-type="1" index="1" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="main" index-of-type="1" index="1" />
+      </web>
+      <web x:name="form">
+        <optional id="formLogin" class="user-layout-login ant-form ant-form-horizontal" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-tabs ant-tabs-top ant-tabs-line" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional innerText="获取凭证" class="ant-tabs-content ant-tabs-content-animated ant-tabs-top-content" index-of-type="2" index="2" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional role="tabpanel" innerText="获取凭证" class="ant-tabs-tabpane ant-tabs-tabpane-active" index-of-type="0" aria-hidden="false" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional innerText="获取凭证" class="ant-row ant-form-item" index-of-type="2" index="2" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional innerText="获取凭证" class="ant-col ant-form-item-control-wrapper" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional innerText="获取凭证" class="ant-form-item-control" index-of-type="0" index="0" />
+      </web>
+      <web x:name="span" x:selected="false">
+        <optional innerText="获取凭证" class="ant-form-item-children" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional innerText="获取凭证" class="password-input-wrapper" index-of-type="0" index="0" />
+      </web>
+      <web x:name="span" x:selected="false">
+        <optional class="password-input ant-input-affix-wrapper ant-input-affix-wrapper-lg ant-input-password ant-input-password-large" index-of-type="0" index="0" />
+      </web>
+      <web x:name="input" contains:class="ant-input" placeholder="密码">
+        <optional type="password" id="password" index-of-type="0" data-__meta="[object Object]" data-__field="[object Object]" index="1" />
+      </web>
+    </selector>
+    <selector id="cb01a677-64b0-470c-97ba-228bd7dad771" name="登 录" type="simple" framework="edge" processName="msedge" productName="Microsoft Edge" winTitle="Playground" screenshot=".dev\screenshot\eac95797-29a5-4b01-9531-bdf87429574f.jpg" version="2">
+      <web x:name="div" x:selected="false">
+        <optional id="app" index-of-type="0" index="1" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional id="userLayout" class="user-layout-wrapper" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="container" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="user-layout-content" index-of-type="1" index="1" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="main" index-of-type="1" index="1" />
+      </web>
+      <web x:name="form">
+        <optional id="formLogin" class="user-layout-login ant-form ant-form-horizontal" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional innerText="登 录" class="ant-row ant-form-item" index-of-type="2" index="2" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional innerText="登 录" class="ant-col ant-form-item-control-wrapper" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional innerText="登 录" class="ant-form-item-control" index-of-type="0" index="0" />
+      </web>
+      <web x:name="span" x:selected="false">
+        <optional innerText="登 录" class="ant-form-item-children" index-of-type="0" index="0" />
+      </web>
+      <web x:name="button">
+        <optional innerText="登 录" type="submit" class="login-button ant-btn ant-btn-primary ant-btn-lg" index-of-type="0" ant-click-animating-without-extra-node="false" index="0" />
+      </web>
+      <anchor text="登 录" targetRectangle="[666,408,368,40]" anchorRectangle="[831,416,36,24]" version="1" threshold="0.6" />
+    </selector>
+    <selector id="4ad4a9e5-4ce9-4dc8-88f1-0e816c6ca1a8" name="订单管理" type="simple" framework="edge" processName="msedge" productName="Microsoft Edge" winTitle="订单管理 - title" screenshot=".dev\screenshot\20d32555-9974-47b5-8deb-080f81281b80.jpg" version="2">
+      <web x:name="div" x:selected="false">
+        <optional id="app" index-of-type="0" index="1" />
+      </web>
+      <web x:name="section" x:selected="false">
+        <optional class="ant-layout ant-layout-has-sider ant-pro-basicLayout screen-xxl" index-of-type="0" index="0" />
+      </web>
+      <web x:name="aside" x:selected="false">
+        <optional class="ant-layout-sider ant-layout-sider-dark ant-pro-sider-menu-sider ant-pro-sider-menu" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-layout-sider-children" index-of-type="0" index="0" />
+      </web>
+      <web x:name="ul">
+        <optional role="menu" class="ant-menu ant-menu-inline ant-menu-root ant-menu-dark" index-of-type="0" index="1" />
+      </web>
+      <web x:name="li">
+        <optional innerText="订单管理" class="ant-menu-item ant-menu-item-selected" index-of-type="1" role="menuitem" index="1" />
+      </web>
+      <web x:name="a">
+        <optional href="/list/table-list" innerText="订单管理" class="router-link-exact-active router-link-active" index-of-type="0" aria-current="page" index="0" />
+      </web>
+      <anchor text="订单管理" targetRectangle="[24,116,216,40]" anchorRectangle="[24,127,56,19]" version="1" threshold="0.6" />
+    </selector>
+    <selector id="4dedf61f-a2f7-4183-a0ce-77f0f6572ed9" name="商品名称" type="simple" framework="edge" processName="msedge" productName="Microsoft Edge" winTitle="订单管理 - title" screenshot=".dev\screenshot\cae84024-3fd1-48a4-9fe4-fd8915038065.jpg" version="2">
+      <web x:name="div" x:selected="false">
+        <optional id="app" index-of-type="0" index="1" />
+      </web>
+      <web x:name="section" x:selected="false">
+        <optional class="ant-layout ant-layout-has-sider ant-pro-basicLayout screen-xxl" index-of-type="0" index="0" />
+      </web>
+      <web x:name="section" x:selected="false">
+        <optional class="ant-layout sidemenu" index-of-type="0" index="1" />
+      </web>
+      <web x:name="main" x:selected="false">
+        <optional class="ant-layout-content ant-pro-basicLayout-content" index-of-type="0" index="1" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-pro-basicLayout-children-content-wrap" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-pro-grid-content" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-pro-page-header-wrap" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-pro-grid-content" index-of-type="1" index="1" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-pro-page-header-wrap-children-content" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-card" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-card-body" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="table-page-search-wrapper" index-of-type="0" index="0" />
+      </web>
+      <web x:name="form">
+        <optional class="ant-form ant-form-inline" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-row" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional innerText="商品名称" class="ant-col ant-col-sm-24 ant-col-md-8" index-of-type="1" index="1" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional innerText="商品名称" class="ant-row ant-form-item" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-col ant-form-item-control-wrapper" index-of-type="1" index="1" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-form-item-control" index-of-type="0" index="0" />
+      </web>
+      <web x:name="span" x:selected="false">
+        <optional class="ant-form-item-children" index-of-type="0" index="0" />
+      </web>
+      <web x:name="input">
+        <optional type="text" class="ant-input" index-of-type="0" placeholder="商品名称" index="0" />
+      </web>
+      <anchor text="商品名称" targetRectangle="[841,201,335,32]" anchorRectangle="[764,208,69,19]" version="1" threshold="0.6" />
+    </selector>
+    <selector id="8a51fcf0-f984-4e3b-bf8d-8770160f9417" name="查 询" type="simple" framework="edge" processName="msedge" productName="Microsoft Edge" winTitle="订单管理 - title" screenshot=".dev\screenshot\f1994986-7503-44af-913d-d8a1dbc3c337.jpg" version="2">
+      <web x:name="div" x:selected="false">
+        <optional id="app" index-of-type="0" index="1" />
+      </web>
+      <web x:name="section" x:selected="false">
+        <optional class="ant-layout ant-layout-has-sider ant-pro-basicLayout screen-xxl" index-of-type="0" index="0" />
+      </web>
+      <web x:name="section" x:selected="false">
+        <optional class="ant-layout sidemenu" index-of-type="0" index="1" />
+      </web>
+      <web x:name="main" x:selected="false">
+        <optional class="ant-layout-content ant-pro-basicLayout-content" index-of-type="0" index="1" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-pro-basicLayout-children-content-wrap" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-pro-grid-content" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-pro-page-header-wrap" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-pro-grid-content" index-of-type="1" index="1" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-pro-page-header-wrap-children-content" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-card" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-card-body" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="table-page-search-wrapper" index-of-type="0" index="0" />
+      </web>
+      <web x:name="form">
+        <optional class="ant-form ant-form-inline" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional class="ant-row" index-of-type="0" index="0" />
+      </web>
+      <web x:name="div" x:selected="false">
+        <optional innerText="查 询" class="ant-col ant-col-sm-24 ant-col-md-8" index-of-type="2" index="2" />
+      </web>
+      <web x:name="button">
+        <optional innerText="查 询" type="button" class="ant-btn ant-btn-primary" index-of-type="0" index="0" />
+      </web>
+      <anchor text="查 询" targetRectangle="[1199,201,63,32]" anchorRectangle="[1215,207,32,21]" version="1" threshold="0.6" />
+    </selector>
+  </group>
+</repository>

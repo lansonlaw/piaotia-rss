@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<root>
+    <config>
+		<item id="1" process="屏录专家.exe" /> <!--屏幕录像专家-->
+		<item id="2" process="KK.exe" /> <!--KK录像机-->
+		<item id="3" process="CaptureShow.exe" /> <!--超级捕快-->
+		<item id="4" process="gifcam.exe" /> <!--GifCam-->
+		<item id="5" process="FSRecorder.exe" /> <!--FastStone Capture-->
+		<item id="6" process="Sub.exe" /> <!--游戏录像专家-->
+		<item id="7" process="Screen2Exe.exe" /> <!--Screen2Exe-->
+		<item id="8" process="screencap.exe" /> <!--QQ视频录像大师-->
+		<item id="9" process="CamRecorder.exe" /> <!--Camtasia Studio-->
+		<item id="10" process="V.17173.Client.exe" /> <!--17173视频助手-->
+		<item id="11" process="LedStudio.exe" /> <!--LED演播室-->
+		<item id="12" process="tblive.exe" /> <!--钉钉视频-->
+    </config>
+</root>

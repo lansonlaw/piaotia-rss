@@ -1,0 +1,7 @@
+<file_component checkvalue="C504DD89310728315180CBD706934B8A" signature="MGYCMQCOhbnXvPgoni7MOK4sN9xK9z4AwPUoTY9dUYIMDvRWkEa1oD0ShtZ+7sFu6SFnU50CMQC1pCwwVYH7c7IN9G4nkQtJdLwMVNI37/iy01P1znjy+N+sZLmAS9YU3MfsZXAmO2w=">
+	<filters>
+		<filter appClientId="UniWeChatWin" appClientVerMin="0xF2510201" sdkMin="240401" runtimeAbis="x64" deviceAbis="x64" version="9013" /> 
+	</filters>
+	<file md5="b378acf2c869504ed685c6c711a27d53" length="2569264">WeixinUpdate.exe</file>
+	<file md5="8a9da7865483c5fd359f3acef178d26d" length="3">x86.config</file>
+</file_component>

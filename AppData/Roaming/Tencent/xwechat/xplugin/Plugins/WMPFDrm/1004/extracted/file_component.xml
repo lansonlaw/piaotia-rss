@@ -1,0 +1,11 @@
+<file_component checkvalue="01B87B874EEF5AC4319271A9ADBC0581" signature="MGUCMA45LQa13ExzGjbQMjfqRED3/Qac9s6mvbhtgJYATWaHOFOT4qLDKZ5WKu4nOdQA1gIxAL3xtQOLSp1Wv9JYis1W8Geq/lbeaCZxiP2yHLoUhBdxKphwzvHIgdeQMSlOpOIzFQ==">
+	<filters>
+		<filter appClientId="UniWeChatWin" appClientVerMin="0xF2540101" sdkMin="240401" runtimeAbis="x64" deviceAbis="x64" version="1004" /> 
+	</filters>
+	<mainPlugin name="RadiumWMPF" pluginMin="9129"/>
+	<file md5="9c16d991c79c6330e655aa29ea623492" length="3">x64.config</file>
+	<file md5="7406820f5d56fda6baffa951c60679d2" length="473">WidevineCdm\LICENSE</file>
+	<file md5="98c0db5a3e2b9b17ab10218ec6351125" length="938">WidevineCdm\manifest.json</file>
+	<file md5="34cf07ae6e23cbacd6c332f32a281041" length="19853464">WidevineCdm\_platform_specific\win_x64\widevinecdm.dll</file>
+	<file md5="6ce1f49e94aecae870ede44dfe1cfe44" length="1427">WidevineCdm\_platform_specific\win_x64\widevinecdm.dll.sig</file>
+</file_component>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<R Id="340013" V="0" DC="SM" EN="Office.Experimentation.OptGateExpNotInitedError" ATT="e6e58d16cfb94942b795b4918258153a-765be17b-66ea-435e-8b55-5a128f3decd3-6873" DCa="PSU" xmlns="">
+  <S>
+    <UTS T="1" Id="9lvor" />
+  </S>
+  <C T="U8" I="0" O="false" N="TeamEnum">
+    <S T="1" F="TeamEnum" />
+  </C>
+  <C T="W" I="1" O="false" N="FeatureName">
+    <S T="1" F="FeatureName" />
+  </C>
+  <T>
+    <S T="1" />
+  </T>
+</R>

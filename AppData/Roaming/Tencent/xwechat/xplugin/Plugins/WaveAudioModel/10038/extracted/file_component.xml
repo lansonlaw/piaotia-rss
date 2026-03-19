@@ -1,0 +1,12 @@
+<file_component checkvalue="2B2CFE929169549BAC861DF60668A975" signature="MGUCMAbr/iJCxf4tsBkh0oOAIw/16/KDlVG/C5BMhTNswWXEFRwCRUbYnSOipb35urvUrgIxAI8ag8gxQrA4pfrpxs14MhrW2jwgeThAMi0IjBkH/4y0wubHXYxT+qUq99EHTdb+Pg==">
+	<filters>
+		<filter appClientId="UniWeChatWin" appClientVerMin="0xf2540601" sdkMin="240401" runtimeAbis="x64" deviceAbis="x64" version="10038" /> 
+	</filters>
+	<file md5="706457e4fca61cd92b96edbdb878e808" length="326">md5.txt</file>
+	<file md5="b6abe3433ff6a232d0972abd6b3b565c" length="2527896">cldnnhowlsup_16k.bin</file>
+	<file md5="10724b3f7e4b1569e5b1ce115a59d38f" length="2527744">cldnn_dereverb_16k.bin</file>
+	<file md5="883cbfaec7d042008851dd488697d328" length="2527744">cldnn_ns_16k.bin</file>
+	<file md5="d140e8b56eb6b924f276da4d66c26e0f" length="2527744">cldnn_ns_48k.bin</file>
+	<file md5="af385a8799e3ec1922ab93a6314e37de" length="2527896">cldnnhowlsup_48k.bin</file>
+	<file md5="d2ac2b983e96f582277e81807d62bc08" length="2527744">cldnn_dereverb_48k.bin</file>
+</file_component>

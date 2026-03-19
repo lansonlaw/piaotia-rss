@@ -1,0 +1,25 @@
+<file_component checkvalue="CC96E4F0A307449247F06D038BCDAD65" signature="MGYCMQDzEtRm2KG2N9go7jDR76+LFfGdfN7tI/YcTPtxuAqf5QDPMG93Q7EFgL9PZwSeNzQCMQDI2O6Ii3bNM1Fo622bhP9S6uaESCdj3AgYzFqtBMuX/lhrZ17Whq8IUDZzGThZWKs=">
+	<filters>
+		<filter appClientId="WeChatWin" appClientVerMin="0x6308010A" sdkMin="210501" runtimeAbis="x64|x86" deviceAbis="x64" /> 
+	</filters>
+	<file md5="2249da74e3a0d8cc2b3147f23767798c" length="14840424">avcodec-58.dll</file>
+	<file md5="dc602a040c6c77164f86505ca9c150bd" length="755816">avdevice-58.dll</file>
+	<file md5="165310eeb14b668331920a9f5829deff" length="3518568">avfilter-7.dll</file>
+	<file md5="19f37fca59bec2470898ebe2f3431589" length="3227752">avformat-58.dll</file>
+	<file md5="fca978e5daf95f0b632b5c2c9010f1c4" length="1201256">avutil-56.dll</file>
+	<file md5="9d6429f410597750b2dc2579b2347303" length="276832">d3dx11_43.dll</file>
+	<file md5="7160fc226391c0b50c85571fa1a546e5" length="2401112">D3DX9_43.dll</file>
+	<file md5="b48d3e82d3a24de675cb9e63a021d0fa" length="449128">pthread.dll</file>
+	<file md5="e16d2dee33d67e7ad3b896991523e09b" length="658024">swresample-3.dll</file>
+	<file md5="0e9fa41bdf57b9cefae60046aaccd5a4" length="1161832">swscale-5.dll</file>
+	<file md5="1d126a8c023fe1b6ee19bcf21557461d" length="893032">tinyxml.dll</file>
+	<file md5="5ca63c33eabd706307d6600db438d42e" length="584296">TPCommon.dll</file>
+	<file md5="c325bcfe1aa47bde270970b8c4f76c4a" length="5184104">TPCore.dll</file>
+	<file md5="ec6d25dac80eef1a7bf4fbd583f0c891" length="499816">TPDX11Renderer.dll</file>
+	<file md5="70bf0791942fbb01ac26b11aa906f743" length="1091688">TPMultiProcess.dll</file>
+	<file md5="7549a31ab42628b2aba763273a68e6c4" length="1225320">TPThumbPlayer.dll</file>
+	<file md5="995c15f27ee5942d0ea1374d2c60e0bd" length="5276776">TVKDownloadProxy.dll</file>
+	<file md5="1693ec6b9172f769440a61f39dc4ec23" length="549992">TxBugReport.exe</file>
+	<file md5="5650298d6519b4148018708e8d1e8d3d" length="3404392">WeChatPlayer.exe</file>
+	<file md5="9c16d991c79c6330e655aa29ea623492" length="3">x64.config</file>
+</file_component>

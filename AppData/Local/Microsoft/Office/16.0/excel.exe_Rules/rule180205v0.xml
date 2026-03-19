@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<R Id="180205" V="0" DC="SM" EN="Office.Excel.DiagnosticPaneCreationCallback" ATT="19eb5e37de684ce38ce5cf3d5842d3f7-e8722941-bde5-4b98-9cd5-2775ec51482c-6873" DCa="PSU" xmlns="">
+  <S>
+    <UTS T="1" Id="8vwm2" />
+  </S>
+  <C T="B" I="0" O="false" N="NuiDocumentValid">
+    <S T="1" F="IsNuiDocumentValid" />
+  </C>
+  <C T="B" I="1" O="false" N="HwndValid">
+    <S T="1" F="IsHwndValid" />
+  </C>
+  <C T="I32" I="2" O="false" N="MsoTbid">
+    <S T="1" F="MsoTbid" />
+  </C>
+  <T>
+    <S T="1" />
+  </T>
+</R>

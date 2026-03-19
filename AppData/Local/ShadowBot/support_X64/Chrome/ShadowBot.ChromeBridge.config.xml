@@ -1,0 +1,9 @@
+<configuration>
+  <appSettings>
+    <add key="Oversea" value="false" />
+    <add key="Culture" value="Zh_CN" />
+  </appSettings>
+  <logSettings>
+    <level value="info" />
+  </logSettings>
+</configuration>

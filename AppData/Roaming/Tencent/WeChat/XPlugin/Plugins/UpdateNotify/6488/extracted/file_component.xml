@@ -1,0 +1,7 @@
+<file_component checkvalue="89FAB4E404C844962B7868075A69513E" signature="MGQCMF9L6udrxwra4HjfpaHyYvsjjmSYM5RBMer9DXnHX9eTRGv0TGJxkVTlMK1EqiT56AIwGoutLCIMEeLcIbizQnfsD/uhS+dr7AArOsIK5e5tdG36SWLNzKBVFJZtuQ3A1lw+">
+	<filters>
+		<filter appClientId="WeChatWin" appClientVerMin="0x63050001" sdkMin="211101" runtimeAbis="x64|x86" deviceAbis="x64|x86" /> 
+	</filters>
+	<file md5="ab6aef908fdb2882ccb18dde52976e63" length="1360">update.dat</file>
+	<file md5="8a9da7865483c5fd359f3acef178d26d" length="3">x86.config</file>
+</file_component>

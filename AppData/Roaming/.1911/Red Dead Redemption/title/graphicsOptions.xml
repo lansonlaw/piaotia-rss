@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<rage__GraphicsOptions v="70.0">
+	<Fullscreen value="true"/>
+	<Monitor value="1"/>
+	<ResolutionX value="2560"/>
+	<ResolutionY value="1600"/>
+	<RefreshRate value="0.000000"/>
+	<FrameRateLimit value="4"/>
+	<Vsync value="1"/>
+	<TripleBuffer value="true"/>
+	<DynamicResolution value="false"/>
+	<DynamicResolutionTargetFramerate value="1"/>
+	<DynamicResolutionMinScale value="0.800000"/>
+	<MinAnisotropicFiltering value="4"/>
+	<MotionBlurStyle value="2"/>
+	<MotionBlurStrength value="1.000000"/>
+	<ShadowQuality value="1"/>
+	<ShadowSoftness value="3"/>
+	<ShadowBlend value="2"/>
+	<WorldStreamingRadius value="100.000000"/>
+	<TerrainStreamingFactor value="1.000000"/>
+	<TreeLevelOfDetail value="1.000000"/>
+	<TreeImposterHighLodStreamingDistance value="0.000000"/>
+	<GrassStreamingDistance value="0.000000"/>
+	<bFocusPaused value="true"/>
+	<bConstrainMouse value="false"/>
+	<HDR value="false"/>
+	<PeakBrightness value="900.000000"/>
+	<PaperWhite value="300.000000"/>
+	<aaAntiAliasing value="0"/>
+	<FSR3UpscalingQuality value="0"/>
+	<FSR3AdditionalSharpness value="0.000000"/>
+	<NVIDIAReflex value="0"/>
+	<DLSSUpscalingQuality value="0"/>
+	<DLSSFrameGeneration value="0"/>
+</rage__GraphicsOptions>

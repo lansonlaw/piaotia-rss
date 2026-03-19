@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Settings xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/Monitorian.Models">
+  <AdjustsSdrContent xmlns="http://schemas.datacontract.org/2004/07/Monitorian.Core.Models">false</AdjustsSdrContent>
+  <DefersChange xmlns="http://schemas.datacontract.org/2004/07/Monitorian.Core.Models">false</DefersChange>
+  <EnablesContrast xmlns="http://schemas.datacontract.org/2004/07/Monitorian.Core.Models">true</EnablesContrast>
+  <EnablesRange xmlns="http://schemas.datacontract.org/2004/07/Monitorian.Core.Models">true</EnablesRange>
+  <EnablesUnison xmlns="http://schemas.datacontract.org/2004/07/Monitorian.Core.Models">true</EnablesUnison>
+  <InvertsScrollDirection xmlns="http://schemas.datacontract.org/2004/07/Monitorian.Core.Models">MouseHorizontalWheel TouchpadVerticalSwipe TouchpadHorizontalSwipe</InvertsScrollDirection>
+  <MonitorCustomizations xmlns:d2p1="http://schemas.datacontract.org/2004/07/Monitorian.Core.Collections" xmlns="http://schemas.datacontract.org/2004/07/Monitorian.Core.Models">
+    <d2p1:InnerList xmlns:d3p1="http://schemas.datacontract.org/2004/07/System.Collections.Generic">
+      <d3p1:KeyValuePairOfstringMonitorCustomizationItemrMxEHgX8>
+        <d3p1:key>DISPLAY\BOE2775\5&amp;267bb8ac&amp;0&amp;UID4356</d3p1:key>
+        <d3p1:value>
+          <Highest>100</Highest>
+          <Lowest>0</Lowest>
+          <Name i:nil="true" />
+          <Unison>true</Unison>
+        </d3p1:value>
+      </d3p1:KeyValuePairOfstringMonitorCustomizationItemrMxEHgX8>
+    </d2p1:InnerList>
+  </MonitorCustomizations>
+  <OrdersArrangement xmlns="http://schemas.datacontract.org/2004/07/Monitorian.Core.Models">true</OrdersArrangement>
+  <RecordsOperationLog xmlns="http://schemas.datacontract.org/2004/07/Monitorian.Core.Models">false</RecordsOperationLog>
+  <SelectedDeviceInstanceId xmlns="http://schemas.datacontract.org/2004/07/Monitorian.Core.Models">DISPLAY\BOE0B87\5&amp;267bb8ac&amp;0&amp;UID4357</SelectedDeviceInstanceId>
+  <ShowsAdjusted xmlns="http://schemas.datacontract.org/2004/07/Monitorian.Core.Models">true</ShowsAdjusted>
+  <UsesAccentColor xmlns="http://schemas.datacontract.org/2004/07/Monitorian.Core.Models">false</UsesAccentColor>
+  <UsesLargeElements xmlns="http://schemas.datacontract.org/2004/07/Monitorian.Core.Models">true</UsesLargeElements>
+  <EnablesKeys>false</EnablesKeys>
+  <ExpandsKeyWindow>false</ExpandsKeyWindow>
+  <HotKeys xmlns:d2p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+  <InformsAnyUpdate>false</InformsAnyUpdate>
+  <KeyInterval>10</KeyInterval>
+  <RestoresReconnection>false</RestoresReconnection>
+  <ShortcutKeys xmlns:d2p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+  <ShowsForMoment>false</ShowsForMoment>
+  <WheelInterval>5</WheelInterval>
+</Settings>

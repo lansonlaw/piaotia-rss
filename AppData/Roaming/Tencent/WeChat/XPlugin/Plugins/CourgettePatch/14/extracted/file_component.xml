@@ -1,0 +1,7 @@
+<file_component checkvalue="930B7E4F3560D2735500C713115F91A9" signature="MGQCMCmQk0Y2FlFgTE/DhtC59Rfw5DknTxdjXIsbb2fOfo6me59g5depylAgkSFgluYvMwIwXgG1v169jrGsNkzwO+0tSca45vJAL39ToBQkTpl/ZzvAeFJlBEioLlfFSbcK1DlY">
+	<filters>
+		<filter appClientId="WeChatWin" appClientVerMin="0x63030000" sdkMin="210501" runtimeAbis="x64|x86" deviceAbis="x64|x86" /> 
+	</filters>
+	<file md5="14743d5a219cbecf2cd1f2cf3209e70e" length="797264">courgette.exe</file>
+	<file md5="8a9da7865483c5fd359f3acef178d26d" length="3">x86.config</file>
+</file_component>

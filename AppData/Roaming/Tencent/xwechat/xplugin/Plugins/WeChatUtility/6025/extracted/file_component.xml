@@ -1,0 +1,9 @@
+<file_component checkvalue="6B232F3269D0378ECFC3CFB347BBFCBF" signature="MGUCMHbj7objb0CZPoe00SDkvU5nmVuGfMD2R0nktQlA4uAbMn4wKi3drnQwnHJXqN8BnAIxAIccOJ9fIdGAFREiQ5v18wRZJMGO5V+2EAVhL5Gaadj/Bwbvq2kHcXoNifELUPz52g==">
+	<filters>
+		<filter appClientId="UniWeChatWin" appClientVerMin="0xF2540101" sdkMin="240401" runtimeAbis="x64" deviceAbis="x64" version="6025" /> 
+	</filters>
+	<file md5="c02298f95d8dda2bfb9af2d8824387cf" length="18133032">libFFmpeg.dll</file>
+	<file md5="57b5808de1c4c5409d2cf5fdf341ed65" length="8245800">libwxcodec.dll</file>
+	<file md5="61a1e19d213490a3228713123173838f" length="1500200">wxutility.dll</file>
+	<file md5="9c16d991c79c6330e655aa29ea623492" length="3">x64.config</file>
+</file_component>

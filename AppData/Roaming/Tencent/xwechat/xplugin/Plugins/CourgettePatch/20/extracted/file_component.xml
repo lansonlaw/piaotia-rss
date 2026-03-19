@@ -1,0 +1,8 @@
+<file_component checkvalue="EBABA6B445D6B54A9408726460A6DBF0" signature="MGUCMQCQ7RcVbgvpSnMiHVMtUMCFfItyyaPy7NZ3gdwB4xKQIOnU8l+0R6lXBpYJFoDYUIMCMAZgxdBBl+TVSExnqfNNoTGztrbqJG4/vPwde+RObwlQJCDJBnvp0w+P2Xto9pyfNg==">
+	<filters>
+		<filter appClientId="UniWeChatWin" appClientVerMin="0xF2510100" sdkMin="240401" runtimeAbis="x64" deviceAbis="x64" /> 
+	</filters>
+	<file md5="10f15cdef67b54df6fff2a623b8485e5" length="571496">7z.exe</file>
+	<file md5="7a12d80958396e4cabf9238b7edbc053" length="792680">courgette.exe</file>
+	<file md5="9c16d991c79c6330e655aa29ea623492" length="3">x64.config</file>
+</file_component>

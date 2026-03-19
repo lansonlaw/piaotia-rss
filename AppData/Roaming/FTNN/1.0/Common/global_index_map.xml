@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Root>
+    <CityList>
+        <!--亚洲-->
+        <City name="上海" textid="154879" posx="1284" posy="356" textpos="top"/>
+        <City name="深圳" textid="154880" posx="1235" posy="398" textpos="left"/>
+        <City name="香港" textid="154881" posx="1248" posy="407" textpos="bottom"/>
+        <City name="新加坡" textid="154899" posx="1208" posy="493" textpos="bottom"/>
+        <City name="台北" textid="154883" posx="1288" posy="391" textpos="right"/>
+        <City name="吉隆坡" textid="154882" posx="1203" posy="476" textpos="top"/>
+        <!--北美洲-->
+        <City name="纽约" textid="154885" posx="404" posy="325" textpos="right"/>
+        <!--欧洲-->
+        <City name="伦敦" textid="154886" posx="742" posy="244" textpos="top"/>
+        <City name="法兰克福" textid="154887" posx="783" posy="254" textpos="right"/>
+        <City name="巴黎" textid="154888" posx="753" posy="269" textpos="left"/>
+        <City name="米兰" textid="154889" posx="786" posy="285" textpos="bottom"/>
+		<!--澳洲-->
+		<City name="悉尼" textid="207052" posx="1421" posy="639" textpos="bottom"/>
+		<!--日本-->
+		<City name="东京" textid="218444" posx="1364" posy="336" textpos="right"/>
+    </CityList>
+    <IndexList>
+        <!--亚洲-->
+        <Index name="上证指数" textid="154896" stockid="1000001" posx="1274" posy="231" diameter="96"/>
+        <Index name="深证成指" textid="154897" stockid="2399001" posx="1182" posy="334" diameter="86"/>
+        <Index name="恒生指数" textid="154898" stockid="800000" posx="1323" posy="498" diameter="96"/>
+        <Index name="富时海峡" textid="154899" stockid="80075374267516" posx="1212" posy="593" diameter="96"/>
+        <Index name="富时台湾50" textid="154900" stockid="3500005" posx="1414" posy="405" diameter="80"/>
+        <Index name="富时马来西亚" textid="154901" stockid="3500006" posx="1102" posy="464" diameter="80"/>
+        <!--北美洲-->
+        <Index name="道琼斯" textid="154902" stockid="200001" posx="339" posy="291" diameter="96"/>
+        <Index name="纳斯达克" textid="154903" stockid="200002" posx="496" posy="265" diameter="86"/>
+        <Index name="标普500指数" textid="154904" stockid="200003" posx="463" posy="402" diameter="86"/>
+        <!--欧洲-->
+        <Index name="富时100" textid="154905" stockid="3500002" posx="751" posy="163" diameter="96"/>
+        <Index name="德国DAX30" textid="154906" stockid="3500001" posx="943" posy="258" diameter="96"/>
+        <Index name="法国CAC" textid="154907" stockid="3500007" posx="651" posy="273" diameter="86"/>
+        <Index name="富时MIB" textid="169171" stockid="3500003" posx="790" posy="373" diameter="80"/>
+		<!--澳洲-->
+		<Index name="ASX 200" textid="207051" stockid="81046046875522" posx="1477" posy="569" diameter="86"/>
+		<!--日本-->
+		<Index name="日经225" textid="218443" stockid="82669546513412" posx="1422" posy="248" diameter="96"/>
+    </IndexList>
+</Root>

@@ -1,0 +1,15 @@
+<file_component checkvalue="9E21C9BE2F0C4BE2B41B7F6D910CBF24" signature="MGQCMFoRGiEHOLGm/Ca/fwM/qMAtIeGOMR1Vbb+Xgifml7TaadE694r6b8sjKW5XqMCo+wIwbIrKTWIyGrVPTEi4c8ywBp73Um9scmrUU7QYBaOa9mHw822FwgU14Zvot4cY2NmO">
+	<filters>
+		<filter appClientId="WeChatWin" appClientVerMin="0x6308010A" sdkMin="210501" runtimeAbis="x64|x86" deviceAbis="x64" /> 
+	</filters>
+	<file md5="3c8f11a91f4775ce8c5a21ecb382e1ae" length="45388">DeepSR_REPSR_R_M4C16_Flip_ep24.xnet</file>
+	<file md5="bec5b066810b8956d101f191d144a3c3" length="1604697">OCRDetFP32.xnet.nas</file>
+	<file md5="a8b4d456577f93937cfdcda03537e149" length="7642697">OCRRecogFP32V1.1.0.26.xnet</file>
+	<file md5="71269de4750511e0d5dd7a03cac7c98c" length="407012">QBarDetV1.1.0.26.xnet</file>
+	<file md5="ff8305fcb1c7dba3118555c7e53d37a2" length="224449">QBarSegV1.1.0.26.xnet</file>
+	<file md5="c88e427b98acb262859907818eaea2d6" length="24950">sohu_simp.txt</file>
+	<file md5="1d126a8c023fe1b6ee19bcf21557461d" length="893032">tinyxml.dll</file>
+	<file md5="1693ec6b9172f769440a61f39dc4ec23" length="549992">TxBugReport.exe</file>
+	<file md5="42bfc7731e4acaecdfcf050727def8f3" length="39846504">WeChatUtility.exe</file>
+	<file md5="9c16d991c79c6330e655aa29ea623492" length="3">x64.config</file>
+</file_component>

@@ -1,0 +1,13 @@
+<file_component checkvalue="62A2CB72E7043687EB144480F51113DB" signature="MGYCMQD7lvnQNoz6zgKifCb0ee/AKeEdCs91bNo76fh9UOJSITJ79CMVtiOKxiqpZrEH0b8CMQDzwhuBPt/BDmTQtPi3XqWs3T73TCb2ntbcFD6SXDug4oDWDafmKrUaoeQIzrNB6BY=">
+	<filters>
+		<filter appClientId="WeChatWin" appClientVerMin="0x63090801" sdkMin="211101" runtimeAbis="x64|x86" deviceAbis="x64|x86" /> 
+	</filters>
+	<file md5="8a9da7865483c5fd359f3acef178d26d" length="3">x86.config</file>
+	<file md5="706457e4fca61cd92b96edbdb878e808" length="326">md5.txt</file>
+	<file md5="b6abe3433ff6a232d0972abd6b3b565c" length="2527896">cldnnhowlsup_16k.bin</file>
+	<file md5="10724b3f7e4b1569e5b1ce115a59d38f" length="2527744">cldnn_dereverb_16k.bin</file>
+	<file md5="883cbfaec7d042008851dd488697d328" length="2527744">cldnn_ns_16k.bin</file>
+	<file md5="d140e8b56eb6b924f276da4d66c26e0f" length="2527744">cldnn_ns_48k.bin</file>
+	<file md5="af385a8799e3ec1922ab93a6314e37de" length="2527896">cldnnhowlsup_48k.bin</file>
+	<file md5="d2ac2b983e96f582277e81807d62bc08" length="2527744">cldnn_dereverb_48k.bin</file>
+</file_component>

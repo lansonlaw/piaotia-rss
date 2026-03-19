@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<R Id="224082" V="1" DC="SM" EN="Office.Licensing.OfficeClientLicensing.Session.ReportLicenseMessage" ATT="c1a0db0127964674a0d62fde5ab0fe62-6ec4ac45-cebc-4f80-aa83-b6b9d3a86ed7-7719" DCa="PSU" xmlns="">
+  <S>
+    <UTS T="1" Id="a2zcw" />
+    <UTS T="2" Id="4gj9e" />
+  </S>
+  <C T="I64" I="0" O="false" N="PopulateLicenseError">
+    <O T="COALESCE">
+      <L>
+        <S T="2" F="MessageIDS" />
+      </L>
+      <R>
+        <S T="1" F="MessageIDS" />
+      </R>
+    </O>
+  </C>
+  <C T="I64" I="1" O="false" N="ResultCode">
+    <O T="COALESCE">
+      <L>
+        <S T="2" F="Error" />
+      </L>
+      <R>
+        <S T="1" F="Error" />
+      </R>
+    </O>
+  </C>
+  <T>
+    <S T="1" />
+    <S T="2" />
+  </T>
+</R>

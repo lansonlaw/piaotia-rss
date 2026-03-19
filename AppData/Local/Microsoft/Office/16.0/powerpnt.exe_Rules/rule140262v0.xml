@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<R Id="140262" V="0" DC="SM" EN="Office.PowerPoint.PPT.Shared.OCS.Reliability" ATT="e97859101370486fbcb67f5a023da3fc-29b89831-2d28-4841-8fa6-338080fae3a4-7206" DL="N" DCa="PSU" xmlns="">
+  <S>
+    <UCSS T="1" C="PPT OCS client" S="Unexpected" />
+  </S>
+  <C T="TAG" I="0" O="false" N="EventId">
+    <S T="1" F="ULS_Tag" />
+  </C>
+  <C T="G" I="1" O="true" N="ServerDocId">
+    <S T="1" F="ServerDocId" />
+  </C>
+  <C T="U32" I="2" O="true" N="DocSessionId">
+    <S T="1" F="DocSessionId" />
+  </C>
+  <T>
+    <S T="1" />
+  </T>
+</R>
